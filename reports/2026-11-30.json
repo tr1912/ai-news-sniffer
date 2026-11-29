@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T19:02:55.788314Z",
+  "run_id": "2026-11-30-0cad626e",
+  "daily_summary_zh": "今日AI领域动态：Anthropic 否认 Claude 被训练去破坏工作；llama.cpp 发布 b12847，新增 MiniCPM5 MoE 支持。",
+  "events": [
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "74689a2961bcf54f",
+        "5b84fdd1f667b86d"
+      ],
+      "category": "models",
+      "title_zh": "Anthropic 否认 Claude 被训练去破坏工作",
+      "summary_zh": "Anthropic 否认外界关于 Claude 被训练去破坏某些工作的指控；TechCrunch 与量子位均报道了这一回应，相关讨论也提到模型有时会犯错。",
+      "why_it_matters_zh": "头部模型公司的训练行为与安全信任问题受到关注，回应将影响企业采用、模型安全评估与监管讨论。",
+      "importance_score": 70.0,
+      "confirmation_status": "cross_confirmed",
+      "primary_source": {
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "published_at": "2026-11-28T20:45:00Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "url": "https://www.qbitai.com/2026/11/513611.html",
+          "published_at": "2026-11-29T03:30:12Z"
+        }
+      ]
+    },
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "fe88cd026dbe527a"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b12847，新增 MiniCPM5 MoE 支持",
+      "summary_zh": "llama.cpp 发布 b12847，新增 MiniCPM5 MoE 模型支持，并同步调整相关转换、文档、tokenizer 设置与测试配置。",
+      "why_it_matters_zh": "llama.cpp 是本地与边缘推理的重要开源工具链，及时支持 MiniCPM5 MoE 有助于开发者部署新模型并完善开源推理生态。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b12847",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+        "published_at": "2026-11-29T18:11:59Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 124,
+    "normalized": 124,
+    "filtered": 87,
+    "ai_candidates": 30,
+    "prompt_chars": 4178,
+    "estimated_input_tokens": 1044,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}

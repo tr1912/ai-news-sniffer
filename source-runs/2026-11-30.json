@@ -1,0 +1,841 @@
+{
+  "enabled_source_ids": [
+    "openai-news",
+    "anthropic-news",
+    "deepmind-news",
+    "google-research",
+    "microsoft-research",
+    "nvidia-genai",
+    "huggingface-blog",
+    "deepseek-updates",
+    "kimi-platform-blog",
+    "arxiv-ai",
+    "hf-daily-papers",
+    "vllm-releases",
+    "transformers-releases",
+    "llama-cpp-releases",
+    "36kr",
+    "mit-tech-review-ai",
+    "infoq-cn",
+    "qbitai",
+    "techcrunch-ai",
+    "hacker-news"
+  ],
+  "fetched_count": 124,
+  "normalized_count": 124,
+  "filtered_count": 87,
+  "budgeted": {
+    "articles": [
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "url": "https://www.qbitai.com/2026/11/513753.html",
+        "published_at": "2026-11-29T14:27:14Z",
+        "fetched_at": "2026-11-29T19:03:15.857801Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "Jay",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "25e10f0c4c2f1ccc",
+        "canonical_url": "https://www.qbitai.com/2026/11/513753.html",
+        "normalized_title": "无需agent manifold ai流形空间登顶robodojo主榜 物理ai开始创造生产力",
+        "fingerprint": "25e10f0c4c2f1cccf35dcd082fa200b1bea6432d549e1f55b9eca4f78c28bf89",
+        "rule_score": 55.445388888888886
+      },
+      {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "source_group": "research",
+        "independence_group": "llama-cpp-releases",
+        "title": "llama.cpp Releases: b12847",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+        "published_at": "2026-11-29T18:11:59Z",
+        "fetched_at": "2026-11-29T19:03:11.566352Z",
+        "language": "unknown",
+        "excerpt": "<details open>\n\nmodels : add MiniCPM5 MoE support (#32644)\n\n* models: add MiniCPM5 MoE support\n\nAssisted-by: Codex\n(cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4)\n\n* docs: clarify MiniCPM5 MoE DSpark startup options\n\nAssisted-by: Codex\n\n* models: preserve MiniCPM5 MoE HF BOS setting\n\n* convert: use the released MiniCPM5 MoE tokenizer settings\n\nAssisted-by: Codex\n\n* tests: remove MiniCPM5 MoE conversion tests\n\nAssisted-by: Codex\n\n* models: address MiniCPM5 MoE converter and graph review\n\nAssisted-by: Codex\n\n* models: default unset MiniCPM5 MoE gating to sigmoid\n\nAssisted-by: Codex\n\n* tests: update the MiniCPM5 MoE Metal fusion baseline\n\nDrop the model and speculative decoding documentation changes from this PR.\n\nAssisted-by: Codex\n\n---------\n\nCo-authored-by: xuchengyang <xuchengyang@modelbest.cn>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/73748149>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-macos-arm64.tar.gz)\n- macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.",
+        "categories": [
+          "open-source",
+          "inference"
+        ],
+        "author": "github-actions[bot]",
+        "upstream_urls": [],
+        "raw_metadata": {
+          "release_id": 462557423
+        },
+        "id": "fe88cd026dbe527a",
+        "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+        "normalized_title": "llama cpp releases b12847",
+        "fingerprint": "fe88cd026dbe527ad370bf863e57857bb951da63a5fe8861b4b438f6b7e8dac5",
+        "rule_score": 54.81997222222222
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+        "published_at": "2026-11-29T10:00:00Z",
+        "fetched_at": "2026-11-29T19:03:13.927603Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "AICon 全球人工智能开发与应用大会",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "a00fb72ec253984d",
+        "canonical_url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+        "normalized_title": "如何构建并实践生产级 sre agent aicon北京",
+        "fingerprint": "a00fb72ec253984dbb1ff2698d0a00c81965e0b10f8579ed6d2ad18137568e6e",
+        "rule_score": 53.0
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "url": "https://www.qbitai.com/2026/11/513767.html",
+        "published_at": "2026-11-29T14:27:27Z",
+        "fetched_at": "2026-11-29T19:03:15.857751Z",
+        "language": "unknown",
+        "excerpt": "辍学并加入AI实验室",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "Jay",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "4d9f98d00059b97b",
+        "canonical_url": "https://www.qbitai.com/2026/11/513767.html",
+        "normalized_title": "o1之父劝优秀学生抓紧辍学 等毕业再来搞ai就晚了",
+        "fingerprint": "4d9f98d00059b97b5094bdbdcee8460da5f6b5a32175c693a2c9b9a8fbef943a",
+        "rule_score": 51.44575
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
+        "published_at": "2026-11-29T06:48:54Z",
+        "fetched_at": "2026-11-29T19:03:15.857813Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "林, 方舟",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "440decb9ea54a557",
+        "canonical_url": "https://www.qbitai.com/2026/11/513721.html",
+        "normalized_title": "腾讯ai赛马 workbuddy已立",
+        "fingerprint": "440decb9ea54a557a20acd37ccc71a288de6cc018bd7f59e906fe81dc48f30c4",
+        "rule_score": 50.6815
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "url": "https://www.qbitai.com/2026/11/513695.html",
+        "published_at": "2026-11-29T06:37:47Z",
+        "fetched_at": "2026-11-29T19:03:15.857823Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "林, 方舟",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "5a9f11b15ab7bef3",
+        "canonical_url": "https://www.qbitai.com/2026/11/513695.html",
+        "normalized_title": "ai股神 167页内部信曝光 a社之外 皆为输家",
+        "fingerprint": "5a9f11b15ab7bef3442fb98725e54f5ffb92105364df477928bd0cde6cb468e0",
+        "rule_score": 50.66297222222222
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "url": "https://www.qbitai.com/2026/11/513611.html",
+        "published_at": "2026-11-29T03:30:12Z",
+        "fetched_at": "2026-11-29T19:03:15.857859Z",
+        "language": "unknown",
+        "excerpt": "马斯克：亟需反内鬼机制",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "Jay",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "5b84fdd1f667b86d",
+        "canonical_url": "https://www.qbitai.com/2026/11/513611.html",
+        "normalized_title": "刚刚 a社否认 投毒ai研究 恩 claude有时会犯错",
+        "fingerprint": "5b84fdd1f667b86d42359e88b954946c6636cdda9001f8d42e24c1b65960fd12",
+        "rule_score": 50.35033333333333
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+        "published_at": "2026-11-29T10:00:00Z",
+        "fetched_at": "2026-11-29T19:03:13.927593Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "作者：Craig Risi",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "b0b5130bccf6a2dc",
+        "canonical_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+        "normalized_title": "datadog 将生产环境实验能力引入 ai 智能体可观测性",
+        "fingerprint": "b0b5130bccf6a2dce90c7388a5d25499682440e059953772b486b5e5e7787680",
+        "rule_score": 49.0
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+        "published_at": "2026-11-29T08:00:00Z",
+        "fetched_at": "2026-11-29T19:03:13.927622Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "Steef-Jan Wiggers",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "4301b96d015b3451",
+        "canonical_url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+        "normalized_title": "微软给 ai 编码智能体配上 权威命令行 但本地运行也可能改动云端",
+        "fingerprint": "4301b96d015b345141bfc318a9143d52165a13a58d68d2933122ecac24e9df4e",
+        "rule_score": 48.8
+      },
+      {
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_group": "media",
+        "independence_group": "techcrunch-ai",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "published_at": "2026-11-28T20:45:00Z",
+        "fetched_at": "2026-11-29T19:03:15.958961Z",
+        "language": "unknown",
+        "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "categories": [
+          "business",
+          "products"
+        ],
+        "author": "Anthony Ha",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "74689a2961bcf54f",
+        "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+        "normalized_title": "anthropic denies that claude is trained to sabotage work",
+        "fingerprint": "74689a2961bcf54ff311d00ef67402fbcda7a6bb264b5ef5aebfec7b5a3bd849",
+        "rule_score": 48.675
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "机器人也有“三折叠”了！明年量产进家庭",
+        "url": "https://www.qbitai.com/2026/11/513654.html",
+        "published_at": "2026-11-29T04:53:48Z",
+        "fetched_at": "2026-11-29T19:03:15.857832Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "林, 方舟",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "5f0efd0aad182748",
+        "canonical_url": "https://www.qbitai.com/2026/11/513654.html",
+        "normalized_title": "机器人也有 三折叠 了 明年量产进家庭",
+        "fingerprint": "5f0efd0aad182748f3d940a1711dfad7f8f0f8636fa84040dc3d6886736cc384",
+        "rule_score": 46.489666666666665
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+        "url": "https://www.qbitai.com/2026/11/513642.html",
+        "published_at": "2026-11-29T04:23:23Z",
+        "fetched_at": "2026-11-29T19:03:15.857841Z",
+        "language": "unknown",
+        "excerpt": "让安全训练持续获得新的挑战与反馈",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "Jay",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "e93591a268e4e65d",
+        "canonical_url": "https://www.qbitai.com/2026/11/513642.html",
+        "normalized_title": "98 2 成功率暴降至0 2 360 北大点破安全训练 刷分 现状 acl 26",
+        "fingerprint": "e93591a268e4e65d160b1564a720595d0410f1c4afdda9bc63646cef49958f5b",
+        "rule_score": 46.43897222222222
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+        "url": "https://www.qbitai.com/2026/11/513627.html",
+        "published_at": "2026-11-29T04:20:03Z",
+        "fetched_at": "2026-11-29T19:03:15.857850Z",
+        "language": "unknown",
+        "excerpt": "怕是要被Claude给搅黄了",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "Jay",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "4e49f7fa9ddb2255",
+        "canonical_url": "https://www.qbitai.com/2026/11/513627.html",
+        "normalized_title": "审稿人匿名的时代结束了 claude一句话就能找出谁是谁",
+        "fingerprint": "4e49f7fa9ddb22554e4c7276cb03c9a14c739ee7fb4c820bfbffe73685a1ebcd",
+        "rule_score": 46.433416666666666
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+        "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+        "published_at": "2026-11-29T21:52:37Z",
+        "fetched_at": "2026-11-29T19:03:13.927521Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "四月",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "9d3af34bc236a3b4",
+        "canonical_url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ",
+        "normalized_title": "估值430亿 明年1月量产 何小鹏详谈人形机器人何以反向颠覆车企",
+        "fingerprint": "9d3af34bc236a3b46b9f89aab815a3e296f3b99e038f294e332078de980ad053",
+        "rule_score": 46.187694444444446
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article",
+        "published_at": "2026-11-29T11:00:00Z",
+        "fetched_at": "2026-11-29T19:03:13.927579Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "作者：Daniel Curtis",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "4b5db03cda4822e0",
+        "canonical_url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+        "normalized_title": "qwik 2 0 rc 替换 html 注释标记 实现更快的响应速度和无序流式传输",
+        "fingerprint": "4b5db03cda4822e0188198c9ff2906627e964bf51c3cf8077b4fc15e393f30da",
+        "rule_score": 45.1
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article",
+        "published_at": "2026-11-29T10:00:00Z",
+        "fetched_at": "2026-11-29T19:03:13.927613Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "作者：Daniel Curtis",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "e54ea51c06b5993b",
+        "canonical_url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+        "normalized_title": "dropbox 给 cookie 审计器又配了一个 审计器 200 多个页面一个都不能漏",
+        "fingerprint": "e54ea51c06b5993be8694197661ce7d586b7e9daf663eac2420dca94d959e7fd",
+        "rule_score": 45.0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "An open-source version of z-biotics",
+        "url": "https://www.oliviali.me/freebiotics",
+        "published_at": "2026-11-27T18:17:17Z",
+        "fetched_at": "2026-11-29T19:03:17.727518Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "nharada",
+        "upstream_urls": [
+          "https://www.oliviali.me/freebiotics"
+        ],
+        "raw_metadata": {
+          "hn_id": 50669961,
+          "score": 15
+        },
+        "id": "3a7c5c37d716a666",
+        "canonical_url": "https://www.oliviali.me/freebiotics",
+        "normalized_title": "an open source version of z biotics",
+        "fingerprint": "3a7c5c37d716a666a618aca97b4d0edd189dfa8ca41c3997619cdb7e594725a0",
+        "rule_score": 45.0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "published_at": "2026-11-29T15:19:14Z",
+        "fetched_at": "2026-11-29T19:03:19.332523Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "bazzmt",
+        "upstream_urls": [
+          "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+        ],
+        "raw_metadata": {
+          "hn_id": 50688743,
+          "score": 16
+        },
+        "id": "9c90bbc44b2cf156",
+        "canonical_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "normalized_title": "google deepmind chief recent leap in ai capabilities is from self improvement",
+        "fingerprint": "9c90bbc44b2cf15635941fa6bf3d2ac9ba7a051ff8024cda026c0332627e1643",
+        "rule_score": 43.53205555555556
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "published_at": "2026-11-29T13:43:04Z",
+        "fetched_at": "2026-11-29T19:03:20.697230Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "whatisthiseven",
+        "upstream_urls": [
+          "https://pequalnp.com/pnp"
+        ],
+        "raw_metadata": {
+          "hn_id": 50687817,
+          "score": 88
+        },
+        "id": "08448bbc18334969",
+        "canonical_url": "https://pequalnp.com/pnp",
+        "normalized_title": "crowdsourcing ai agents to solve p equals np",
+        "fingerprint": "08448bbc18334969f3f926cc389044a486828e19e8a1a129ee63703c58696db7",
+        "rule_score": 43.37177777777778
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "published_at": "2026-11-29T18:35:02Z",
+        "fetched_at": "2026-11-29T19:03:16.459330Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "amaccuish",
+        "upstream_urls": [
+          "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+        ],
+        "raw_metadata": {
+          "hn_id": 50690685,
+          "score": 7
+        },
+        "id": "83ab202f3ec4c997",
+        "canonical_url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+        "normalized_title": "why i can t sell you a 1 email inbox",
+        "fingerprint": "83ab202f3ec4c997366867a586971bf5dc8c84b0f4f959b7a6d31e118fe5bfe2",
+        "rule_score": 39.85838888888889
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Advertisement urging end of US Military aid to Israel dropped by NBC",
+        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+        "published_at": "2026-11-29T18:25:25Z",
+        "fetched_at": "2026-11-29T19:03:19.429034Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "unitedfirmware",
+        "upstream_urls": [
+          "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports"
+        ],
+        "raw_metadata": {
+          "hn_id": 50690609,
+          "score": 10
+        },
+        "id": "fda7f4af1623a849",
+        "canonical_url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+        "normalized_title": "advertisement urging end of us military aid to israel dropped by nbc",
+        "fingerprint": "fda7f4af1623a8499f40a513475cc93bb201c277e416649999ca71a21a1da66c",
+        "rule_score": 39.84236111111111
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "published_at": "2026-11-29T17:02:54Z",
+        "fetched_at": "2026-11-29T19:03:16.177868Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "madflojo",
+        "upstream_urls": [
+          "https://bencane.com/posts/2026-11-25-failover-often/"
+        ],
+        "raw_metadata": {
+          "hn_id": 50689816,
+          "score": 98
+        },
+        "id": "20d4fe58589adc3e",
+        "canonical_url": "https://bencane.com/posts/2026-11-25-failover-often",
+        "normalized_title": "if you want failover to work well use it often",
+        "fingerprint": "20d4fe58589adc3ef1f8c31fc7053c6345c5c25a29d48f7dfe36bc6c914c6b7e",
+        "rule_score": 39.70483333333333
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Lausd blocks Google AI features",
+        "url": "https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/",
+        "published_at": "2026-11-29T17:02:19Z",
+        "fetched_at": "2026-11-29T19:03:20.280500Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "lxm",
+        "upstream_urls": [
+          "https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/"
+        ],
+        "raw_metadata": {
+          "hn_id": 50689809,
+          "score": 3
+        },
+        "id": "8daf148ef1d8ffdc",
+        "canonical_url": "https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041",
+        "normalized_title": "lausd blocks google ai features",
+        "fingerprint": "8daf148ef1d8ffdc2f6e8d6a1a404ab540269d11af64125c7e4258423dd5eb97",
+        "rule_score": 39.70386111111111
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Democrats to target tax loophole beloved by US tech billionaires",
+        "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+        "published_at": "2026-11-29T16:18:01Z",
+        "fetched_at": "2026-11-29T19:03:21.018577Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "Betelbuddy",
+        "upstream_urls": [
+          "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408"
+        ],
+        "raw_metadata": {
+          "hn_id": 50689321,
+          "score": 20
+        },
+        "id": "7591bf57286d64fc",
+        "canonical_url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+        "normalized_title": "democrats to target tax loophole beloved by us tech billionaires",
+        "fingerprint": "7591bf57286d64fc0e7f9eb8546f5c82a5c617333780727af12758f0f4ff7cc9",
+        "rule_score": 39.63002777777778
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "url": "https://danilafe.com/blog/verifiable_language/",
+        "published_at": "2026-11-29T11:37:24Z",
+        "fetched_at": "2026-11-29T19:03:17.427337Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "mpweiher",
+        "upstream_urls": [
+          "https://danilafe.com/blog/verifiable_language/"
+        ],
+        "raw_metadata": {
+          "hn_id": 50687017,
+          "score": 69
+        },
+        "id": "c748a6d408634abe",
+        "canonical_url": "https://danilafe.com/blog/verifiable_language",
+        "normalized_title": "so you want to build a mainstream formally verifiable language",
+        "fingerprint": "c748a6d408634abe4adcac5b67eecdad7ac8f3b6c61e08fa5be46bd806027ff3",
+        "rule_score": 39.162333333333336
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "AI judges men more harshly: Gender bias in artificial intelligence",
+        "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
+        "published_at": "2026-11-29T11:09:56Z",
+        "fetched_at": "2026-11-29T19:03:19.732841Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "popularai",
+        "upstream_urls": [
+          "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias"
+        ],
+        "raw_metadata": {
+          "hn_id": 50686815,
+          "score": 6
+        },
+        "id": "ef4ae232bc7cde06",
+        "canonical_url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
+        "normalized_title": "ai judges men more harshly gender bias in artificial intelligence",
+        "fingerprint": "ef4ae232bc7cde065c278b177abe76509f4847e852f3a0e9b2b10083c63bc324",
+        "rule_score": 39.11655555555556
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "published_at": "2026-11-29T10:46:31Z",
+        "fetched_at": "2026-11-29T19:03:16.268747Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "bloopernova",
+        "upstream_urls": [
+          "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        ],
+        "raw_metadata": {
+          "hn_id": 50686688,
+          "score": 501
+        },
+        "id": "b875fbe3b5e53acc",
+        "canonical_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "normalized_title": "google antigravity acp using custom agent consumes 4x quota per token",
+        "fingerprint": "b875fbe3b5e53acc32dad80f24aad3cdd8bb1d8713e25670384a6a5bafd15918",
+        "rule_score": 39.077527777777775
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Get a Cable Modem Go to Jail (1999)",
+        "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+        "published_at": "2026-11-29T08:37:49Z",
+        "fetched_at": "2026-11-29T19:03:17.235913Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "romania1",
+        "upstream_urls": [
+          "http://telecom.csail.mit.edu/judy-sammel.html"
+        ],
+        "raw_metadata": {
+          "hn_id": 50686078,
+          "score": 148
+        },
+        "id": "2a552927618d91a3",
+        "canonical_url": "http://telecom.csail.mit.edu/judy-sammel.html",
+        "normalized_title": "get a cable modem go to jail 1999",
+        "fingerprint": "2a552927618d91a3b419122f0658aafcfd3e5373e629529ca790efef4a6c70bd",
+        "rule_score": 38.86302777777778
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "AI wiki clones are hurting your favourite wiki",
+        "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+        "published_at": "2026-11-29T08:25:26Z",
+        "fetched_at": "2026-11-29T19:03:19.263395Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "enews01",
+        "upstream_urls": [
+          "https://wiki.arenatech.dev/ai-wiki-clones/"
+        ],
+        "raw_metadata": {
+          "hn_id": 50686027,
+          "score": 17
+        },
+        "id": "fcc883bb4f9f5760",
+        "canonical_url": "https://wiki.arenatech.dev/ai-wiki-clones",
+        "normalized_title": "ai wiki clones are hurting your favourite wiki",
+        "fingerprint": "fcc883bb4f9f57609536975edae927b64a0cfdd5494b2bd323a489e9e359bfbd",
+        "rule_score": 38.84238888888889
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Learning Smalltalk with AI after reading a 1981 paper",
+        "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+        "published_at": "2026-11-29T04:05:39Z",
+        "fetched_at": "2026-11-29T19:03:20.326745Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "g_host56",
+        "upstream_urls": [
+          "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html"
+        ],
+        "raw_metadata": {
+          "hn_id": 50684898,
+          "score": 23
+        },
+        "id": "85d961300ddce676",
+        "canonical_url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+        "normalized_title": "learning smalltalk with ai after reading a 1981 paper",
+        "fingerprint": "85d961300ddce676c1420f1d375de52bb2571f3a1b29cccc7f524c56dfbb6c30",
+        "rule_score": 38.409416666666665
+      }
+    ],
+    "prompt_chars": 4178,
+    "estimated_input_tokens": 1044
+  },
+  "failures": {},
+  "newly_auto_paused_source_ids": []
+}
