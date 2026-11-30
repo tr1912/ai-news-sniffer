@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-11-30T23:57:19.684876Z",
+  "run_id": "2026-12-01-aecff880",
+  "daily_summary_zh": "今日开源与技术侧信号集中在“小模型 + 端侧 + 可复现训练配方”：Allen AI 开放构建小型混合模型 Olmicro，IBM 推出紧凑文档转换视觉语言模型 Granite Docling V2，NVIDIA 同时给出 AutoFA 的定向改进思路与 Nemotron 3.5 Super VL 用于 computer-use agent 的后训练教程；llama.cpp 继续优化 Hexagon 端侧推理后端。研究侧，微软研究院对机器遗忘的压力测试提示“遗忘”可能只是“隐藏”，直接关系到合规口径。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "919a2c589175361d"
+      ],
+      "category": "models",
+      "title_zh": "Allen AI 发布 Olmicro：在开放中构建的小型高效混合模型",
+      "summary_zh": "Allen AI 在 Hugging Face 官方博客发布 Olmicro，将其定位为“小型、高效的混合（hybrid）模型”，并强调整个构建过程在开放中进行。",
+      "why_it_matters_zh": "小参数 hybrid 模型是算力受限场景和端侧部署的重要路线，开放构建过程也便于外部复现与审查，对开源小模型生态有直接参考价值。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "published_at": "2026-11-30T16:17:39Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "69e74e62efed7749"
+      ],
+      "category": "developer-tools",
+      "title_zh": "NVIDIA 公布 Nemotron 3.5 Super VL 的 computer-use agent 后训练教程",
+      "summary_zh": "NVIDIA 开发者博客给出完整流程：使用 NeMo Gym 与 NeMo RL，在浏览器工作流上对 Nemotron 3.5 Super VL 做后训练，并测量模型行为在哪些环节发生变化。",
+      "why_it_matters_zh": "computer-use agent 的训练与评测长期缺少公开配方，该教程把后训练与行为评测串成可复现流程，对做 GUI/浏览器智能体的团队具有直接工程价值。",
+      "importance_score": 75.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "nvidia-genai",
+        "source_name": "NVIDIA Generative AI Blog",
+        "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+        "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+        "published_at": "2026-11-30T17:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "75a645819edd84cf"
+      ],
+      "category": "models",
+      "title_zh": "IBM 发布 Granite Docling V2：面向端到端文档转换的紧凑视觉语言模型",
+      "summary_zh": "IBM Granite 团队在 Hugging Face 官方博客发布 Granite Docling V2，定位为用于端到端文档转换的紧凑型视觉语言模型。",
+      "why_it_matters_zh": "文档解析是企业知识库与 RAG 流水线的上游瓶颈，紧凑 VLM 意味着更低的推理成本与更可行的私有化部署。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "published_at": "2026-11-30T15:10:01Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "9b3dccd196b30c92"
+      ],
+      "category": "research",
+      "title_zh": "NVIDIA 在 Hugging Face 发布 AutoFA：面向“定向 AI 改进”的方法",
+      "summary_zh": "NVIDIA 在 Hugging Face 官方博客发布 AutoFA 技术文章，主题为“Towards Targeted AI Improvement”（面向定向的 AI 改进），属于模型改进与训练方法方向。",
+      "why_it_matters_zh": "若该方法可复用，模型能力提升可能从“堆数据、堆算力”转向更有针对性的优化，值得关注后续公开的细节与评测结果。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "published_at": "2026-11-30T13:56:10Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "fe1e13d76a53cd58"
+      ],
+      "category": "research",
+      "title_zh": "微软研究院：机器遗忘可能只是“隐藏”，标准测试会高估遗忘效果",
+      "summary_zh": "微软研究院公布一项受控研究：当研究者改变提问方式并使用策略性提示后，此前在标准测试中被判定为已“遗忘”的信息仍可被恢复。研究指出“看起来忘了”和“真正难以恢复”之间存在明显差距。",
+      "why_it_matters_zh": "机器遗忘是数据删除权与模型合规的关键技术前提，该结果说明现有评测口径可能系统性高估遗忘效果，会直接影响合规声明与审计方法。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "microsoft-research",
+        "source_name": "Microsoft Research Blog",
+        "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "published_at": "2026-11-30T17:00:54Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "79b6ab07088f8f9e"
+      ],
+      "category": "open-source",
+      "title_zh": "Hugging Face 发布 2026 年秋季开源生态报告",
+      "summary_zh": "Hugging Face 官方博客发布《State of Open Source on Hugging Face: Fall 2026》，对平台上开源模型与生态的整体状况进行阶段性盘点。",
+      "why_it_matters_zh": "作为平台方发布的周期性官方口径，该报告为判断开源模型家族的采用重心与生态走向提供了基准参考。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "published_at": "2026-11-30T22:15:02Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "bc0c5ef6d7fe2f14"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b12870：Hexagon 后端新增量化与融合算子支持",
+      "summary_zh": "llama.cpp 发布构建 b12870，更新集中在 Hexagon 后端：新增在线 FWHT-32 旋转与量化 scale 支持、支持 F8_E4M3、将 rms_norm 融合进 mul_mat，并把 matmul 相关代码拆分为 HMX-F16、HMX-W8A8 与 HVX 文件。",
+      "why_it_matters_zh": "Hexagon 对应手机等端侧 NPU 推理路径，这类底层算子与量化支持决定了本地大模型能否在移动设备上跑得动、跑得省电。",
+      "importance_score": 58.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b12870",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12870",
+        "published_at": "2026-11-30T21:26:54Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 169,
+    "normalized": 169,
+    "filtered": 136,
+    "ai_candidates": 30,
+    "prompt_chars": 7895,
+    "estimated_input_tokens": 1973,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
