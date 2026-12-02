@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:34:07.058612Z",
+  "run_id": "2026-12-02-1850857a",
+  "daily_summary_zh": "今日焦点集中在开源模型与基础设施：亚马逊发布首个开放权重模型 Ergo（1.1T MoE、55B 激活、1M 上下文），并已被 Transformers v5.25.0 收录；OpenAI 与 AWS 在 re:Invent 上扩大合作，同时 OpenAI 提出共享 AI 安全标准的起点框架。研究与开源侧，AllenAI 的 DR Tulu 2 开源深度研究智能体、Sage 系列多模态交互与医疗智能体框架、RoMA 机器人策略、LegoReview 代码评审数据管线以及 llama.cpp 推理框架更新值得关注。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "a3310716d2772719",
+        "d896e38e50ee581c"
+      ],
+      "category": "models",
+      "title_zh": "亚马逊发布首个开放权重模型 Ergo，主打软件工程与 Agent 工作流",
+      "summary_zh": "亚马逊发布其首个自研开放权重模型 Ergo，定位为面向软件工程与智能体工作流的前沿开放权重模型，参数规模 1.1 万亿（MoE 架构，550 亿激活参数），支持 100 万 token 上下文，强调处理复杂长任务时的速度与成本效率。AWS 方面表示，该模型旨在避免企业把提示词与数据交给闭源模型厂商。同期 Hugging Face Transformers v5.25.0 已加入 Ergo 的模型支持，并同时新增 Aleph Alpha Kolibri 1.1。",
+      "why_it_matters_zh": "这是 AWS 首个内部自研的开放权重模型，标志着云厂商从“模型托管方”转向“模型供给方”，并把企业数据主权作为核心卖点，可能改变企业选择开源模型时的默认选项与议价结构。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "published_at": "2026-12-01T17:45:00Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "transformers-releases",
+          "source_name": "Transformers Releases",
+          "title": "Transformers Releases: Release v5.25.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+          "published_at": "2026-12-01T18:05:19Z"
+        }
+      ]
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "2f3870a51d4ffbc2"
+      ],
+      "category": "business",
+      "title_zh": "OpenAI 与 AWS 在 re:Invent 上宣布扩大合作",
+      "summary_zh": "OpenAI 与 AWS 宣布扩大双方合作，目标是帮助企业在网络安全防御方面增强能力，并推动 AI 进入生产环境落地。具体合作范围与商业条款在摘要信息中未进一步披露。",
+      "why_it_matters_zh": "头部模型厂商与头部云厂商的绑定加深，意味着企业级 AI 的分发渠道与合规路径正在向少数云平台集中，也影响多云部署与采购策略。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "published_at": "2026-12-01T16:30:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "968de6a504b546f6"
+      ],
+      "category": "policy",
+      "title_zh": "OpenAI 提出共享 AI 安全标准的起点框架",
+      "summary_zh": "OpenAI 发文提出一套共享 AI 安全标准的“起点”方案，主张在 AI 能力不断增强的过程中，确保人始终保有对系统的控制权。文章定位为对行业共同标准的倡议，而非单方面的产品发布。",
+      "why_it_matters_zh": "在监管机构与厂商各自为政的背景下，由前沿实验室主动提出可对话的标准框架，会影响后续监管采纳路径与跨厂商的评估口径。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "published_at": "2026-11-30T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "76276c19261b8a94"
+      ],
+      "category": "open-source",
+      "title_zh": "AllenAI 开源 DR Tulu 2：在多样模拟环境中训练的深度研究智能体",
+      "summary_zh": "Hugging Face 博客介绍了 AllenAI 的 DR Tulu 2，这是一个开放的“深度研究”智能体，在多种模拟环境中进行训练。官方称其为开放模型，并在 HF 上发布。",
+      "why_it_matters_zh": "深度研究类智能体此前多为闭源产品能力，开源版本配合多样化模拟训练环境，为研究社区复现与二次开发提供了可用的基座。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "published_at": "2026-12-01T15:56:55Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "64d293ad9708bc31"
+      ],
+      "category": "research",
+      "title_zh": "RoMA：让 VLM 通过环境扩展成为通用机器人策略",
+      "summary_zh": "研究提出 RoMA，使视觉语言模型同时充当智能体式世界模型与端到端机器人策略：VLM 编码智能体合成 5000 个可执行仿真环境，每个环境带自动校验的成功判定，使 RoMA-27B 无需外部机器人数据或人类示范即可训练；在闭环中结合 2D 定位、对相机与机器人数值输入的计算以及迭代反馈来规划基础动作。环境池从 100 扩展到 5000 时，LIBERO-Pro 成功率由 11.07% 提升至 56.07%，Spatial 任务达到 70.8%，并可零样本迁移到未见过的模拟器与真实世界。",
+      "why_it_matters_zh": "用“合成环境规模化”替代昂贵真机数据采集，是机器人基础模型降本的关键路线，零样本迁移结果对通用机器人策略的可行性给出了较强证据。",
+      "importance_score": 63.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+        "url": "https://huggingface.co/papers/2611.41797",
+        "published_at": "2026-11-29T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "cf273bb52657ea0a"
+      ],
+      "category": "research",
+      "title_zh": "Sage-Interaction：支持异步任务委派的 Omni 交互模型",
+      "summary_zh": "研究提出 Sage-Interaction，一个把全双工实时交互与智能体式任务委派结合的交互 Omni 模型：前端负责实时对话，将耗时任务异步交给后端执行，并在结果返回后融入正在进行的对话。训练数据由角色扮演多智能体系统从旅行规划、科学计算等真实场景生成，并针对音频信号稠密、视频信号稀疏的特点引入非对称监督目标。在 FD-Bench V1.5 上取得 80.73 的综合得分，轮次切换延迟 1.29 秒，流式视频理解在开源视频模型中领先。",
+      "why_it_matters_zh": "实时对话与长任务执行长期是两套架构，该工作给出了统一的“前台交互＋后台代理”范式，为语音助手类产品的工程实现提供了可参考的技术路径。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "url": "https://huggingface.co/papers/2612.02084",
+        "published_at": "2026-11-30T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "f420cd2f5e4779c9"
+      ],
+      "category": "research",
+      "title_zh": "Sage-Med-Harness：用可共演组件生态扩展医疗智能体",
+      "summary_zh": "研究提出 Sage-Med-Harness 开放框架，通过标准化 10000 余个医疗组件（开源领域资源与从已发表研究中提取的运行时控制），并对组件做可运行性与安全性审计、在关系图中链接依赖与替代项，由 harness 组合器按任务查询关系图组装候选智能体，再由独立评估器审查试运行结果并指导修订。该框架在癌症靶点优先级排序、临床试验分析、病毒基因组学、临床诊断与数字病理五个案例中进行了验证。",
+      "why_it_matters_zh": "把医疗智能体从“手工配置”转为“按需组装＋自动评估复用”，是垂直领域 Agent 走向规模化与可审计的关键工程化尝试。",
+      "importance_score": 60.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+        "url": "https://huggingface.co/papers/2612.02356",
+        "published_at": "2026-11-30T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "6c7ec89519d46727"
+      ],
+      "category": "research",
+      "title_zh": "LegoReview：用 PR 历史验证信号规模化代码评审数据",
+      "summary_zh": "研究提出 LegoReview 数据管线，从已合并的 GitHub PR 中重建被评审的代码快照，利用讨论与代码修订等信息构造可验证的评审任务并校验训练轨迹。从 55.6 万个已合并 PR 中构建了 16.8 万个评审任务与 6 万条已验证轨迹，覆盖 8 种编程语言与 8 类问题类型。仅用 1000 条验证轨迹微调 Qwen3.5-35B-A3B-Base，即可将 LegoReview-Bench 上的 F1 从 5.7 提升至 43.1，扩展到 6 万条后进一步提升至 56.1。",
+      "why_it_matters_zh": "随着编码智能体产出越来越多代码，评审能力成为瓶颈；该工作证明了 PR 历史可作为天然的验证信号，为自动化代码评审的规模化训练提供了可复用方法。",
+      "importance_score": 58.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+        "url": "https://huggingface.co/papers/2612.00862",
+        "published_at": "2026-11-30T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-9",
+      "candidate_ids": [
+        "6d224b67759776fc"
+      ],
+      "category": "developer-tools",
+      "title_zh": "llama.cpp 发布 b12921：重构 decision model API",
+      "summary_zh": "llama.cpp 发布构建版本 b12921，主要变更为重构 decision model API（PR #33305），并同步提供 macOS、iOS、Linux 各平台预编译包。",
+      "why_it_matters_zh": "作为本地推理的主流开源实现，其 API 重构会影响下游集成方的适配成本，也是观察端侧推理能力演进的一个常规信号。",
+      "importance_score": 50.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b12921",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12921",
+        "published_at": "2026-12-02T07:05:33Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [
+    "source arxiv-ai failed: SourceFetchError: arxiv-ai: RSS fetch failed"
+  ],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 225,
+    "normalized": 225,
+    "filtered": 182,
+    "ai_candidates": 30,
+    "prompt_chars": 15687,
+    "estimated_input_tokens": 3921,
+    "failed_source_ids": [
+      "arxiv-ai"
+    ],
+    "newly_auto_paused_source_ids": []
+  }
+}
