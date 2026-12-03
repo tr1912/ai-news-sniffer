@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T13:09:55.638878Z",
+  "run_id": "2026-12-03-4e50b136",
+  "daily_summary_zh": "今日高信号集中在开放视觉/端侧模型、开源推理栈与 Agent 可靠性：MolmoWeb 2 与 VisionPsy2 分别推进开放视觉 Web Agent 和亚 1B 端侧 VLM；llama.cpp 新版扩展 OpenVINO 与多模态输入；研究侧覆盖少步扩散 RL、空间推理 harness 自动演化、Agent 多表面攻击、推测解码延迟公平性、LLM 潜在推理动态、多智能体交接稳健性，以及面向昇腾 NPU 和游戏开发的全流程 Agent 基准。商业侧，OpenAI 与 Salesforce 扩大合作，把企业工作流接入 ChatGPT 与 dots。",
+  "events": [
+    {
+      "id": "event-molmoweb2",
+      "candidate_ids": [
+        "775c3598dc00c7cc"
+      ],
+      "category": "models",
+      "title_zh": "MolmoWeb 2：用强化学习推进开放视觉 Web Agent",
+      "summary_zh": "Hugging Face 博客发布 MolmoWeb 2，介绍以强化学习推进开放视觉 Web Agent 的工作。",
+      "why_it_matters_zh": "开放视觉 Web Agent 是智能体在真实网页上执行任务的关键能力；以强化学习改进开放模型，可能推动可复现的 Agent 模型与工具生态。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "published_at": "2026-12-02T15:59:23Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-visionpsy2",
+      "candidate_ids": [
+        "d97caf4448cb3077"
+      ],
+      "category": "models",
+      "title_zh": "VisionPsy2：面向端侧 VLM 的亚 1B 前沿",
+      "summary_zh": "Hugging Face 博客发布 VisionPsy2，聚焦把视觉语言模型推进到亚 1B 参数规模的端侧方向。",
+      "why_it_matters_zh": "端侧 VLM 对隐私、延迟和成本敏感场景很重要；若亚 1B 规模能保持可用性能，将扩展离线与边缘多模态应用。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "published_at": "2026-12-03T05:01:31Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-llamacpp-b12948",
+      "candidate_ids": [
+        "949b17611f43ebcb"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b12948：更新 OpenVINO 并扩展多模态支持",
+      "summary_zh": "llama.cpp 发布 b12948，包含 OpenVINO 2026.5 更新、CI 修复、模型支持与 mtmd 支持；ggml-openvino 启用 Qwen3.5 和 Gemma4 图像输入，并调整 recurrent cache 与并行 serving 相关实现。",
+      "why_it_matters_zh": "llama.cpp 是本地与开源推理的重要基础设施；新后端和多模态支持会影响开发者在不同硬件上的部署能力。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b12948",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12948",
+        "published_at": "2026-12-03T10:25:55Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-openai-salesforce",
+      "candidate_ids": [
+        "8952b366e223a2e1"
+      ],
+      "category": "products",
+      "title_zh": "OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流接入 ChatGPT 和 dots",
+      "summary_zh": "OpenAI 与 Salesforce 扩大合作，通过更新插件把销售、营销和营收运营工作流带入 ChatGPT 与 dots。",
+      "why_it_matters_zh": "这显示企业 SaaS 与 AI 助手/Agent 的深度集成，可能影响企业工作流入口和 Agent 分发。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "published_at": "2026-12-02T01:05:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-diffusionpond",
+      "candidate_ids": [
+        "c85e6cfc4d72d761"
+      ],
+      "category": "research",
+      "title_zh": "DiffusionPOND：面向少步扩散模型的在线强化学习",
+      "summary_zh": "论文提出 DiffusionPOND，一种仅基于 rollout 分布匹配的少步生成器在线 RL 框架，使用黑盒奖励将 rollout 排序为正负分布并匹配混合分布，无需预训练教师、复合训练目标、奖励梯度或显式策略似然。在 SD3.5-M-Turbo 的 NFE=4 文生图实验中，该方法在七项指标中的六项领先少步基线，并在五项指标中进入对比 40 步 RL 基线的前二；在 Wan2.1 文生视频 NFE=4 上，1.3B 模型取得 84.25 VBench 分数并扩展到 14B。",
+      "why_it_matters_zh": "减少少步扩散 RL 对教师和奖励代理的依赖，可能让少步生成模型的后训练更简单、更可扩展。",
+      "importance_score": 75.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+        "url": "https://huggingface.co/papers/2612.03900",
+        "published_at": "2026-12-01T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-spatialdarwin",
+      "candidate_ids": [
+        "f309ef9540648838"
+      ],
+      "category": "research",
+      "title_zh": "SpatialDarwin：用 harness 自动演化提升空间推理",
+      "summary_zh": "论文研究 VLM coding agent 能否在冻结策略周围自动演化空间推理 harness，覆盖仅提示、提示加工具、提示加工具加代码三种条件；演化在每种条件下都提升留出集表现。演化出的 harness 收敛到多视角流程，工具出现 SIFT 匹配和光流等经典视觉方法；在 MMSI-Bench 上三次运行均值 69.3%，接近专家 harness 的 70.6%，且每题推理 token 少 12 倍以上，并零样本迁移到五个未见基准。",
+      "why_it_matters_zh": "这表明空间推理差距部分来自程序性组合而非感知；自动演化 harness 可在更低 token 成本下接近专家设计。",
+      "importance_score": 73.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+        "url": "https://arxiv.org/abs/2612.04338v1",
+        "published_at": "2026-12-02T18:55:16Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-multi-surface-attack",
+      "candidate_ids": [
+        "d140f3f38d9d83e9"
+      ],
+      "category": "research",
+      "title_zh": "多表面攻击：Agent 安全性取决于最弱表面",
+      "summary_zh": "论文系统研究同一恶意提示通过 Agent 不同攻击面投递时的成功率，覆盖用户消息、系统提示、工具输出、环境状态等九种表面、五个 LLM 和四个基准。结果显示，将同一恶意提示路由到更脆弱的表面可使攻击成功率相对基线最高提升 100%；聊天 LLM 在伪造 Agent 上下文载荷下同样易受多表面攻击。",
+      "why_it_matters_zh": "Agent 安全不能只防单一入口；多表面联合评估应成为部署 Agent 的基线要求。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+        "url": "https://arxiv.org/abs/2612.04309v1",
+        "published_at": "2026-12-02T18:40:59Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-cadence",
+      "candidate_ids": [
+        "bca4256299ed06af"
+      ],
+      "category": "research",
+      "title_zh": "Cadence：调节 LLM 服务中的推测解码外部性",
+      "summary_zh": "论文指出推测解码虽提升平均吞吐，但一个请求的草稿 token 会拉长同批所有请求的解码步，形成“推测外部性”。在 112 个请求的单步实验中，SGLang 默认推测解码较自回归解码吞吐提升 13%，但 26% 请求出现回退。Cadence 提出按步控制器，为每个请求限制相对自回归步的额外延迟。",
+      "why_it_matters_zh": "随着推测解码普及，服务系统需要同时优化吞吐与尾延迟/公平性；该工作提供请求级延迟约束思路。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+        "url": "https://arxiv.org/abs/2612.04294v1",
+        "published_at": "2026-12-02T18:31:39Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-latent-reasoning-dynamics",
+      "candidate_ids": [
+        "87248804b73679b2"
+      ],
+      "category": "research",
+      "title_zh": "刻画 LLM 中的潜在推理动态",
+      "summary_zh": "论文将基于 token 的推理形式化为 KV-cache 前缀上的状态转移，并用 KV-cache VAE 压缩高维状态空间。分析发现标准自回归 LLM 隐含进行潜在推理，轨迹类似在误差盆地上的下降；特定 token 分别快速利用误差梯度或跳出局部极小值。轨迹较稳定，能在 off-policy 扰动后恢复下降路径；作者据此优化 token 预算以改进推理时扩展。",
+      "why_it_matters_zh": "把推理过程可视化为连续状态动态，有助于解释 test-time compute 并指导推理预算分配。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+        "url": "https://huggingface.co/papers/2612.02425",
+        "published_at": "2026-11-30T19:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 258,
+    "normalized": 258,
+    "filtered": 208,
+    "ai_candidates": 30,
+    "prompt_chars": 18185,
+    "estimated_input_tokens": 4546,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
