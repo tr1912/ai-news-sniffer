@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T19:38:34.304522Z",
+  "run_id": "2026-12-05-2fdaf91d",
+  "daily_summary_zh": "今日重点集中在开源模型与工具链同步推进：Qwen 4 发布后，Transformers 与 llama.cpp 迅速跟进支持，端侧与本地推理生态进一步成熟；开放视觉语言模型 Molmo 3 将 3D 理解与 grounding 纳入开源 VLM。研究侧出现多项高信号工作，包括无需标注推理过程的 commitment tuning、低于 50 GPU 小时的视频扩散世界模型训练配方、从零训练语言 flow model 的可扩展方案，以及面向长程智能体和几何感知的新环境与方法。企业与政策侧，OpenAI 公布与 Intuit 的安全工作流合作，并向加州公共机构扩展 ChatGPT Enterprise 优惠。",
+  "events": [
+    {
+      "id": "event-qwen4",
+      "candidate_ids": [
+        "d8f20b8799f73b8c",
+        "f812d1887574590f",
+        "a0a16d9a46ccaeeb"
+      ],
+      "category": "models",
+      "title_zh": "Qwen 4 发布，Transformers 与 llama.cpp 同步支持",
+      "summary_zh": "Hugging Face Blog 发布“Welcome Qwen 4: Cutting-edge intelligence on-device”。Transformers v5.26.0 新增 Qwen4 与 Qwen4 MoE 支持，文档示例使用 Qwen/Qwen4-27B 检查点；llama.cpp v1.1.1 增加 Qwen4-35B-A3B 等模型支持。",
+      "why_it_matters_zh": "开源模型发布后，主流训练与推理框架同日跟进，意味着本地和端侧部署路径快速可用，Qwen 生态的模型覆盖与工具链成熟度进一步提升。",
+      "importance_score": 94.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
+        "published_at": "2026-12-04T00:00:00Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "transformers-releases",
+          "source_name": "Transformers Releases",
+          "title": "Transformers Releases: Release v5.26.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+          "published_at": "2026-12-04T02:09:29Z"
+        },
+        {
+          "source_id": "llama-cpp-releases",
+          "source_name": "llama.cpp Releases",
+          "title": "llama.cpp Releases: v1.1.1",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+          "published_at": "2026-12-04T08:21:49Z"
+        }
+      ]
+    },
+    {
+      "id": "event-molmo3",
+      "candidate_ids": [
+        "25ecce83d5ef9856"
+      ],
+      "category": "models",
+      "title_zh": "Molmo 3：为开放视觉语言模型引入 3D 理解与 grounding",
+      "summary_zh": "AllenAI 在 Hugging Face Blog 发布 Molmo 3，将 3D 理解与 grounding 能力引入开放视觉语言模型。",
+      "why_it_matters_zh": "开源 VLM 从二维识别走向三维空间理解与定位，有助于机器人、具身智能和空间推理应用的开放研究。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "published_at": "2026-12-03T15:55:32Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-commitment-tuning",
+      "candidate_ids": [
+        "06076a5f40b1b83a"
+      ],
+      "category": "research",
+      "title_zh": "Google Research 提出 commitment tuning，无需标注推理解释训练推理模型",
+      "summary_zh": "Google Research Blog 介绍 commitment tuning，用于在没有人工标注推理过程的情况下训练推理模型。",
+      "why_it_matters_zh": "若能减少对昂贵推理链标注的依赖，将降低推理模型训练数据门槛，并影响后续推理能力后训练流程。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "google-research",
+        "source_name": "Google Research Blog",
+        "title": "Commitment tuning: Training reasoning models without annotated rationales",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "published_at": "2026-12-04T16:05:12Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-nvidia-nim",
+      "candidate_ids": [
+        "031ec5caa84c0291"
+      ],
+      "category": "infrastructure",
+      "title_zh": "NVIDIA NIM Tuning 为开放模型带来 2 倍吞吐",
+      "summary_zh": "NVIDIA 开发者博客介绍 NIM Tuning 如何帮助开放模型实现 2 倍吞吐，并讨论在新模型发布后选择兼容检查点、快速投入生产等推理部署问题。",
+      "why_it_matters_zh": "开放模型的生产部署不仅取决于模型能力，也取决于推理调优与兼容性；更高吞吐可直接降低服务成本。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "nvidia-genai",
+        "source_name": "NVIDIA Generative AI Blog",
+        "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+        "published_at": "2026-12-04T17:49:23Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-sagevla",
+      "candidate_ids": [
+        "3f2725f66bd41775"
+      ],
+      "category": "models",
+      "title_zh": "SageVLA-A2：统一自回归推理的零样本具身模型",
+      "summary_zh": "研究提出 SageVLA-A2，在单一自回归视觉-语言骨干中共享建模长视觉历史、多模态具身推理和离散动作，并配合轻量 flow-matching 解码器进行低延迟连续控制。模型使用约 18,000 小时机器人演示和 300 万多模态问答对训练，单检查点可在预训练机器人上零样本执行新操作任务。",
+      "why_it_matters_zh": "将视觉历史、推理与动作放入统一自回归框架，并向零样本新任务迁移，是具身基础模型的重要方向。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+        "url": "https://huggingface.co/papers/2612.06090",
+        "published_at": "2026-12-02T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-wddq",
+      "candidate_ids": [
+        "02fffd82fec50c71"
+      ],
+      "category": "research",
+      "title_zh": "WDDQ：不到 50 GPU 小时从零训练视频扩散世界模型",
+      "summary_zh": "研究提出 WDDQ，一种面向 Minecraft 的计算高效世界模型训练配方，包含高压缩潜空间自编码器、高保真因果扩散解码器，以及结合掩码预测器与扩散模型的架构。该配方从零训练的世界模型在少于 50 GPU 小时内优于现有开源模型。",
+      "why_it_matters_zh": "大幅降低视频扩散世界模型的训练成本，有望让更多开放研究团队参与世界模型训练，而非仅做微调或推理时方法。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "url": "https://arxiv.org/abs/2612.06312v1",
+        "published_at": "2026-12-03T18:59:23Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-flung",
+      "candidate_ids": [
+        "5ae680dba573b781"
+      ],
+      "category": "research",
+      "title_zh": "FLUNG 8B：从零训练语言 flow model 的可扩展配方",
+      "summary_zh": "研究给出从零训练语言 flow model 的可扩展配方，并使用 variational flow matching 在约 1T 开源文本 token 上训练 FLUNG 8B。在 1B 规模受控对比中，flow model 在并行解码下保持质量的能力优于离散扩散；8B 模型可蒸馏实现最高 13 倍加速。",
+      "why_it_matters_zh": "语言 flow model 从概念验证走向通用语言建模，并行解码与蒸馏加速对推理效率有直接意义。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Towards Training Your Language Flow Model from Scratch",
+        "url": "https://huggingface.co/papers/2612.06003",
+        "published_at": "2026-12-02T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-agentic-geometric",
+      "candidate_ids": [
+        "aaa55d7b2d8330bd"
+      ],
+      "category": "research",
+      "title_zh": "Agentic Geometric Perception：用编码智能体搜索几何感知流程",
+      "summary_zh": "研究提出 Agentic Geometric Perception，将几何感知中的推理过程本身作为搜索对象：现成编码智能体根据图像或视频、自然语言任务描述和已有方法工具，为每个样本编写并执行定制程序，无需任务特定训练。该方法在 12 项相机/物体位姿估计、点跟踪和视图合成任务上评估。",
+      "why_it_matters_zh": "把测试时计算用于组合和改写推理流程，而非固定前向或优化流程，为几何感知和通用智能体工具使用提供新范式。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Agentic Geometric Perception",
+        "url": "https://arxiv.org/abs/2612.06322v1",
+        "published_at": "2026-12-03T18:59:57Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-prevision",
+      "candidate_ids": [
+        "0ddc5b06f28b82e0"
+      ],
+      "category": "research",
+      "title_zh": "PreVision：让编码智能体预测产品级结果而非仅预测观察",
+      "summary_zh": "研究提出 PreVision，训练编码智能体世界模型预测产品级状态，例如代码是否通过官方测试、渲染程序如何表现，并在训练关键决策点把经验证的产品预测写入智能体推理。在 ProWM-Bench 上，相对仅智能体训练，trial-level 任务成功率在 SWE-MM 提升 10.4 个百分点，在 SWE-rebench V2 + ScaleSWE 提升 7.7 个百分点。",
+      "why_it_matters_zh": "编码智能体的观察常无法反映真实程序行为；转向产品级世界模型有望改进行动选择和长程软件任务成功率。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+        "url": "https://huggingface.co/papers/2612.04946",
+        "published_at": "2026-12-02T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-nightfalcon",
+      "candidate_ids": [
+        "acd8c6e99d0fa88d"
+      ],
+      "category": "products",
+      "title_zh": "Intuit 与 OpenAI 构建 NightFalcon 保障复杂工作流安全",
+      "summary_zh": "OpenAI 新闻室介绍 Intuit 与 OpenAI 合作构建 NightFalcon，结合 Intuit 的业务上下文与 OpenAI 的网络安全能力，自动化调查并指导修复。",
+      "why_it_matters_zh": "企业安全运营是 AI 智能体落地的高价值场景；该合作展示了模型能力与行业业务上下文结合的产品化路径。",
+      "importance_score": 64.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "published_at": "2026-12-03T14:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-california-chatgpt",
+      "candidate_ids": [
+        "3652a8f65b772561"
+      ],
+      "category": "policy",
+      "title_zh": "OpenAI 向加州公共机构扩展 ChatGPT Enterprise 优惠",
+      "summary_zh": "OpenAI 宣布符合条件的加州州和地方机构可获得 ChatGPT Enterprise，无需每月平台费，使用费享受 50% 折扣。",
+      "why_it_matters_zh": "公共部门获取企业级 AI 工具的门槛降低，反映 AI 厂商在政府与公共服务市场的渠道和政策合作推进。",
+      "importance_score": 63.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "published_at": "2026-12-04T16:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-nethack-plus",
+      "candidate_ids": [
+        "ec82706c6d3ed933"
+      ],
+      "category": "developer-tools",
+      "title_zh": "NetHack+：面向长程智能体研究的可配置环境",
+      "summary_zh": "研究发布 NetHack+，提供 17 个游戏难度设置，在每线程 64 局下达到 NLE 的 2.1 倍吞吐，并集成 Gym 与 Prime Intellect Verifiers。该环境还引入 BAL_min 指标，奖励地牢深度和经验等级的均衡推进。",
+      "why_it_matters_zh": "长程决策智能体研究长期受基础设施限制；更高吞吐、可配置机制和现代 LLM 工具链集成有助于可复现实验。",
+      "importance_score": 61.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+        "url": "https://huggingface.co/papers/2612.06161",
+        "published_at": "2026-12-02T19:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 244,
+    "normalized": 244,
+    "filtered": 204,
+    "ai_candidates": 30,
+    "prompt_chars": 24179,
+    "estimated_input_tokens": 6044,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
