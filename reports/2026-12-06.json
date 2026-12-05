@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T19:09:00.285608Z",
+  "run_id": "2026-12-06-d79e0c3b",
+  "daily_summary_zh": "今日高置信事件集中在开源推理工具、企业级 Codex 落地与模型/机器人研究：llama.cpp 连续发布两个构建，Sierra 披露用 Codex 加速内部 AI 平台；研究侧关注按 token 路由注意力的 Ark、Diffusion 缓存加速 LiteCa、API-first 手机 Agent 框架 FireAnt，以及残差网络 ODE 动力学、自强化创意生成和多任务机器人梯度对齐。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "621fdc5b2f1175f5"
+      ],
+      "category": "models",
+      "title_zh": "Ark：按 token 路由 Softmax 与线性注意力，降低 KV 缓存",
+      "summary_zh": "论文提出 Attention Routing Kernels（Ark），在每层和每个 KV group 中为每个 token 单独选择指数核或线性核：需要指数核的 token 留在 KV cache，其余折叠进固定大小循环状态；每个 query 同时读取两种记忆。400M–2B 参数规模下，Ark 与 Transformer 及 softmax/线性注意力混合架构有竞争力，并降低存储。",
+      "why_it_matters_zh": "按 token 自适应分配注意力计算与记忆，可能为长上下文推理降低 KV cache 成本提供新路线。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Not Every Token Deserves Softmax",
+        "url": "https://arxiv.org/abs/2612.06276v1",
+        "published_at": "2026-12-03T18:52:12Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "610a4155852fd5ad"
+      ],
+      "category": "research",
+      "title_zh": "LiteCa：用低秩 AdaLN 缓存降低 DiT 特征缓存内存",
+      "summary_zh": "LiteCa 是免训练、即插即用的 DiT 特征缓存框架；利用 AdaLN 调制参数的低秩结构构建可调秩紧凑缓存，并加入 Test-Time Correction。论文称相比模块级缓存减少 90–99% 特征缓存内存，同时提升推理速度和生成质量，达到 SOTA。",
+      "why_it_matters_zh": "Diffusion 推理加速的关键在缓存内存开销，LiteCa 的低秩压缩思路对实际部署高分辨率生成模型有直接价值。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "url": "https://arxiv.org/abs/2612.06318v1",
+        "published_at": "2026-12-03T18:59:52Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "1572351b02c9a012"
+      ],
+      "category": "research",
+      "title_zh": "FireAnt：API-first 的端侧手机 Agent 控制框架",
+      "summary_zh": "FireAnt 将手机 Agent 的效率视为环境与 Agent 的联合属性：把目标应用 mock 成轻量 FastAPI 服务，Agent 只通过结构化 API 规划和行动，不读取像素；该 substrate 用于低成本、可扩展的数据生成与训练。",
+      "why_it_matters_zh": "从 GUI-first 转向 API-first，可能让端侧手机 Agent 在数据、训练和推理效率上同时受益。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "FireAnt: Efficient on-device agentic phone control",
+        "url": "https://arxiv.org/abs/2612.06285v1",
+        "published_at": "2026-12-03T18:54:57Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "6472c17d684a76bb"
+      ],
+      "category": "research",
+      "title_zh": "额外 Euler 步揭示残差网络：每个 block 更像独立 ODE",
+      "summary_zh": "研究在不重训练的情况下，于推理时把每个残差 block 重复 R 次、步长 1/R，以保持积分跨度并细化分辨率。ConvNeXt、Swin、ResNet 上 128 倍细化损失不到 1 个 ImageNet top-1 点；改变积分跨度准确率降至约 1%，插值相邻 block 权重损失 8–23 点。作者据此认为训练后的 stage 是逐 block 的 ODE 序列，而非深度上权重平滑变化的单一 ODE；权重绑定后同一 stage 变成单一平滑流，参数少 34%，损失 1.40 top-1 点。",
+      "why_it_matters_zh": "为残差网络与 ODE 视角的关系提供可检验证据，影响对深度网络动力学与权重共享设计的理解。",
+      "importance_score": 66.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+        "url": "https://arxiv.org/abs/2612.06303v1",
+        "published_at": "2026-12-03T18:58:53Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "4a7d62c8d7825287"
+      ],
+      "category": "products",
+      "title_zh": "Sierra 用 Codex 两天完成原需三个月内部 AI 平台工作",
+      "summary_zh": "OpenAI 客户案例称，Sierra 使用 Codex 构建并扩展内部 AI 平台，帮助员工查找答案、准备会议和交付代码；标题称其两天完成原本三个月的工作。",
+      "why_it_matters_zh": "展示 Codex 在企业内部知识、会议和工程流程中的落地方式，是编码 Agent 向企业工作流扩展的案例。",
+      "importance_score": 64.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Sierra completes 3 months of work in 2 days with Codex",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "published_at": "2026-12-04T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "1e0e1804f236302c",
+        "43dece3c1ec24aa9"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 连续发布 b13019 与 b12999",
+      "summary_zh": "b12999 在 qwen3-coder parser 中应用 named tool_choice；b13019 修复 ggml-et softmax 与 ssm_scan 的内联汇编 clobbers/constraints，并发布 macOS/Linux 等二进制。",
+      "why_it_matters_zh": "本地推理工具链持续迭代，工具调用解析与底层汇编修复影响开发者在本地部署和调用模型的稳定性。",
+      "importance_score": 60.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13019",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+        "published_at": "2026-12-05T18:27:09Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "llama-cpp-releases",
+          "source_name": "llama.cpp Releases",
+          "title": "llama.cpp Releases: b12999",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999",
+          "published_at": "2026-12-04T21:39:35Z"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 200,
+    "normalized": 200,
+    "filtered": 157,
+    "ai_candidates": 30,
+    "prompt_chars": 16479,
+    "estimated_input_tokens": 4119,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
