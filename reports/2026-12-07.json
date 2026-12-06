@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T19:06:28.265898Z",
+  "run_id": "2026-12-07-f6e1824a",
+  "daily_summary_zh": "今日AI领域动态：黄仁勋国会作证与 Nvidia 调查持续发酵；llama.cpp 发布 b13033，改进 CUDA 后端跳过槽位处理。",
+  "events": [
+    {
+      "id": "event-nvidia-huang-probe",
+      "candidate_ids": [
+        "a847f8fd227a3e14",
+        "837f1fdcb210ca6c",
+        "6e4b0226afacb068",
+        "8b1adc0061a694ad"
+      ],
+      "category": "business",
+      "title_zh": "黄仁勋国会作证与 Nvidia 调查持续发酵",
+      "summary_zh": "TechCrunch 报道，Nvidia CEO 黄仁勋在闭门国会作证后，围绕芯片走私与公司治理的调查进一步升温；报道统计其在作证中多次表示“不记得”或“不知道”。另一篇 TechCrunch 报道称，Nvidia 在 SEC 文件中将季度报告延迟归因于“高层基调”问题，黄仁勋相关调查仍在继续。量子位文章则从公司危机角度评论黄仁勋面临的压力。",
+      "why_it_matters_zh": "Nvidia 是 AI 算力核心供应商，CEO 作证、SEC 文件与调查进展会影响市场对治理、合规和供应链风险的判断。",
+      "importance_score": 78.0,
+      "confirmation_status": "cross_confirmed",
+      "primary_source": {
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "published_at": "2026-12-04T18:52:15Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "title": "Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "published_at": "2026-12-05T16:45:11Z"
+        },
+        {
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "published_at": "2026-12-05T01:29:08Z"
+        },
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+          "url": "https://www.qbitai.com/2026/12/515585.html",
+          "published_at": "2026-12-06T04:01:42Z"
+        }
+      ]
+    },
+    {
+      "id": "event-llamacpp-b13033",
+      "candidate_ids": [
+        "702e2c4ec52cea04"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13033，改进 CUDA 后端跳过槽位处理",
+      "summary_zh": "llama.cpp 发布 b13033，CUDA 后端在 MUL_MAT_ID 和 ADD_ID 中跳过 id 为 -1 的槽位，并移除测试中的相关排除；同时包含 MUL_MAT_ID 清零块上限、排序回退路径和性能回归修复。",
+      "why_it_matters_zh": "这类底层推理框架更新直接影响本地与自托管模型在多后端上的正确性和性能，是开发者工具链的重要维护信号。",
+      "importance_score": 50.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13033",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+        "published_at": "2026-12-06T18:53:07Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 137,
+    "normalized": 137,
+    "filtered": 94,
+    "ai_candidates": 30,
+    "prompt_chars": 6077,
+    "estimated_input_tokens": 1519,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
