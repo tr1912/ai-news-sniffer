@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T22:15:29.142985Z",
+  "run_id": "2026-12-09-aeb6430e",
+  "daily_summary_zh": "今日高信号集中在模型与推理基础设施两侧：MiniMax 公开 2.74T 参数的开源多模态 MoE 模型 M4，主打算力受限下的系统级协同设计；vLLM v0.35.0 一次性并入 1709 个提交，新增 Kimi K3.1 Pro、腾讯 HY4、Thinking Machines Inkling 2 等模型支持并升级到 Python 3.14/CUDA 13.2。产品与商业侧，OpenAI 披露用 Codex 协同漏洞响应，并与 Millennium 扩大多年期合作。研究侧值得关注的是幻觉严重性评估框架，它指出大量幻觉其实是合理且无害的，并会改变模型排名；此外还有 1080p 智能体视频生成框架 LynnReal-Omni 2.0、机器人控制器进化框架 GigaEvo-Robotics，以及 AllenAI 的 SPECTER3 科学/专利检索嵌入模型。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "5bd59539f08e5109"
+      ],
+      "category": "models",
+      "title_zh": "MiniMax 发布开源多模态 MoE 模型 M4：2.74T 总参数、66B 激活、1M 上下文",
+      "summary_zh": "MiniMax 公开 MiniMax-M4，这是一个开放权重的原生多模态混合专家模型，总参数 2.74T、每 token 激活 66B，支持 100 万 token 上下文。论文称其通过模型与系统的深度协同设计提升算力效率，并把训练与推理负载推到硬件功耗墙附近；为缓解不同硬件的 HBM 容量限制，提出 MiniMax Sparse Attention 2（MSA2）与 MFlashKV，可将运行时 KV cache 直接卸载到 SSD 而不显著牺牲延迟。训练上采用先 scale-out 后 scale-in 的强化学习策略：先在多个集群与领域专家并行训练专用模型，再通过多教师同策略蒸馏（MOPD）合并为统一模型。",
+      "why_it_matters_zh": "在算力受限成为常态的背景下，M4 给出了一条“以系统协同换智能上限”的开源超大 MoE 路线，KV cache 落盘与稀疏注意力对长上下文推理的工程成本有直接影响，也为开源权重模型的能力边界提供了新基准。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+        "url": "https://huggingface.co/papers/2612.11484",
+        "published_at": "2026-12-06T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "d9304a02ac316386"
+      ],
+      "category": "open-source",
+      "title_zh": "vLLM 发布 v0.35.0：新增 Kimi K3.1 Pro、腾讯 HY4、Inkling 2 等模型支持",
+      "summary_zh": "vLLM v0.35.0 包含来自 571 位贡献者（其中 193 位新贡献者）的 1709 个提交。新模型支持包括：Kimi K3.1 Pro 在 NVIDIA Blackwell 与 AMD MI355X 上完整可服务，并带有专门解码、DCP、P/D 分离与 GQA DSpark 草稿；腾讯 HY4 与 HY4 Flash 支持多模态、DFly 投机解码与 ROCm MI355X；Thinking Machines 的 Inkling 2 Small（594B-A17B、1M 上下文、DSpark）与 Inkling 2 Mini 覆盖 Blackwell、Hopper、Ada、Ampere 与 Rubin；另有 NVIDIA Nemotron Shortcut、Liquid AI LFM3-Omni、MiniCPM5-15B-A2.5B、IBM Granite Docling、ShieldGemma 2，以及 DeepSeek-V4.1 在 A100（SM80）与 H100（SM90）上的支持。所有发布镜像默认从 Python 3.12 升级至 3.14，并升级到 CUDA 13.2 与 ROCm 10.1。",
+      "why_it_matters_zh": "作为主流开源推理引擎，vLLM 的版本节奏基本等同于新模型的“可部署清单”。本次更新同时覆盖 NVIDIA 与 AMD 多代硬件、新模型与新 Python/CUDA 工具链，直接影响开发者上线新模型的时间与成本。",
+      "importance_score": 79.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "vllm-releases",
+        "source_name": "vLLM Releases",
+        "title": "vLLM Releases: v0.35.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+        "published_at": "2026-12-08T11:07:57Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "ad06c51902aa3c5b"
+      ],
+      "category": "products",
+      "title_zh": "OpenAI 披露用 Codex 协同关键漏洞响应与补丁前防御测试",
+      "summary_zh": "OpenAI 发布文章介绍其如何用 Codex 协调漏洞响应流程：跨软件产品评估风险，并在补丁可用之前测试防御手段。",
+      "why_it_matters_zh": "这把 AI 编程代理从“写代码提速”推进到安全运营核心流程——漏洞分级、影响面评估与补丁前验证，若形成可复用的工程范式，将影响企业安全团队的工具链与责任边界。",
+      "importance_score": 66.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "published_at": "2026-12-08T18:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "32ced38a4998194f"
+      ],
+      "category": "research",
+      "title_zh": "研究提出幻觉“严重性”评估框架：并非所有幻觉都有害",
+      "summary_zh": "该论文指出，以往摘要事实性评估把幻觉当作二分类（有依据/无依据），但现代 LLM 生成的摘要常包含部分有依据的推断与含义推导。作者提出沿两个可解释维度量化幻觉严重性：不合理性（在给定源文或常识下该片段有多不合理）与影响（若被当真可能造成多大误导或伤害）。在跨领域模型生成结果上标注后发现，许多幻觉既合理又无害；采用严重性感知评估会改变模型排名，倾向于奖励产生良性幻觉的模型。",
+      "why_it_matters_zh": "它直接挑战当前事实性评测的二分假设，为“幻觉可接受度”提供了可操作的度量维度，可能改变模型选型与评测榜单的排序逻辑。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+        "url": "https://arxiv.org/abs/2612.11636v1",
+        "published_at": "2026-12-07T18:30:18Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "41e292c214733813"
+      ],
+      "category": "research",
+      "title_zh": "LynnReal-Omni 2.0：面向 1080p 影片生产的智能体式多模态视频框架",
+      "summary_zh": "该工作提出 LynnReal-Omni 2.0，一个用于原生 1080p 影片生产与世界交互的智能体式多模态视频框架。规划侧将社区后训练的 Qwen3.8-27B 检查点经 SFT 与 RLOO 改造为 27B 的 Omni-Director，负责视觉接地、分镜、白盒 3D 创作与闭环扩散工具调用；渲染侧 32B 的 Omni-Base 与 27B 的 Omni-Flash 共享一条端到端多模态扩散流水线，覆盖文本、图像/视频/音频参考、身体与手部姿态、白盒 3D 代理、编辑、原生首 pass 修复与带模拟历史误差回放的双向流式生成。Omni-Refiner 可在一次前向中把 756p 草稿升到 1080p 并修复结构缺陷。",
+      "why_it_matters_zh": "把“导演 LLM + 扩散渲染”拆成统一流水线，是视频生成从短片演示走向长时长、可控、高清生产的关键工程尝试，对影视与内容生产工具形态有直接参考价值。",
+      "importance_score": 58.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+        "url": "https://huggingface.co/papers/2612.11071",
+        "published_at": "2026-12-06T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "bb7775b52e71aa34"
+      ],
+      "category": "models",
+      "title_zh": "AllenAI 在 Hugging Face 发布 SPECTER3 科学检索与专利检索嵌入模型",
+      "summary_zh": "Hugging Face 博客发布 AllenAI 的 SPECTER3，定位为面向科学搜索与专利检索的嵌入模型。",
+      "why_it_matters_zh": "科学文献与专利是检索增强与科研智能体的核心语料，专用嵌入模型的迭代会直接影响文献发现、专利检索与科研工作流的召回质量。",
+      "importance_score": 55.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "published_at": "2026-12-08T20:06:21Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "a28ccd16fb360ea0"
+      ],
+      "category": "research",
+      "title_zh": "GigaEvo-Robotics：把失败 rollout 转化为可复用技能的长程机器人框架",
+      "summary_zh": "该框架提出用智能体式进化方法自动开发、改进与复用机器人控制器，结合编码智能体、基于 rollout 的程序精修与质量-多样性搜索，演化出在 RGB 或 RGB-D 观测与本体感知上运行的闭环控制器。对每个子代与父代在相同任务配置上评估，得到配对 rollout 以识别改进与退化；搜索中积累的经验被蒸馏为可执行技能库、文本洞见与完整规划器。在长程移动操作评测中，进化出的规划器在 14 个 BEHAVIOR-1K 任务上平均任务级 Q-score 为 0.689，并在未见过的 RoboCasa365 厨房中无需额外适配完成操作任务。",
+      "why_it_matters_zh": "它把“失败轨迹”变成可复用资产，缓解长程机器人任务中反复调试与经验无法沉淀的问题，是机器人基础模型之外一条值得关注的自动化工程路线。",
+      "importance_score": 54.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "url": "https://huggingface.co/papers/2612.02290",
+        "published_at": "2026-12-06T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "92294a99011a7ce0"
+      ],
+      "category": "business",
+      "title_zh": "Millennium 扩大 OpenAI 模型与技术接入，签多年期协议",
+      "summary_zh": "Millennium 依据一项多年期协议扩大对 ChatGPT 与 Codex 的接入，OpenAI 工程师将继续与该投资机构团队合作。",
+      "why_it_matters_zh": "金融机构是 AI 落地的高价值场景，此类深度绑定协议显示头部客户正从“采购 API”转向“联合工程共建”，也反映 OpenAI 在企业侧的渠道策略。",
+      "importance_score": 50.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "published_at": "2026-12-08T05:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 218,
+    "normalized": 218,
+    "filtered": 177,
+    "ai_candidates": 30,
+    "prompt_chars": 23778,
+    "estimated_input_tokens": 5944,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
