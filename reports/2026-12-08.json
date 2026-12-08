@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:22:48.641755Z",
+  "run_id": "2026-12-08-d3d5b89a",
+  "daily_summary_zh": "今日可确认的高信号事件较少，共筛选出4个事件：蚂蚁链开源零知识证明虚拟机zkDTVM，强调单卡实时证明；Cohere ASR v2进入Transformers并推出nano版本；Hugging Face开放Harness Adapters；llama.cpp修复CUDA CUMSUM非连续行问题。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "ea887510a97f0cce",
+        "cc80475a5c34aaad"
+      ],
+      "category": "security",
+      "title_zh": "蚂蚁数科/蚂蚁链开源零知识证明虚拟机zkDTVM，单卡可实现实时证明",
+      "summary_zh": "InfoQ报道称，在传统密码算法受到AI冲击的背景下，蚂蚁数科开源了高安全零知识证明虚拟机；量子位进一步报道，蚂蚁数科旗下蚂蚁链开源自研零知识证明虚拟机zkDTVM，并称一张显卡即可实现实时证明。",
+      "why_it_matters_zh": "零知识证明是可验证计算与隐私保护的重要基础设施。若单张GPU可实现实时证明，将降低ZK应用的部署门槛，也显示AI时代对密码学安全与新型证明系统的需求正在上升。",
+      "importance_score": 82.0,
+      "confirmation_status": "cross_confirmed",
+      "primary_source": {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+        "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-07T18:50:17Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+          "url": "https://www.qbitai.com/2026/12/515845.html",
+          "published_at": "2026-12-07T09:22:45Z"
+        }
+      ]
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "d50dee08d0b2b706",
+        "7a300062b45f8382"
+      ],
+      "category": "models",
+      "title_zh": "Transformers v5.27.0新增Cohere ASR v2，Cohere同步推出nano版转写模型",
+      "summary_zh": "Hugging Face Transformers发布v5.27.0，新增Cohere ASR v2：这是一个Conformer编码器-解码器语音识别模型，提供2.15B和0.45B两个版本，支持14种语言转写、可选语言检测、长音频分块和词级时间戳。TechCrunch报道，Cohere同步更新其开源转写模型并推出nano版本，提供适合听写的clean模式。",
+      "why_it_matters_zh": "Cohere的语音识别模型进入Transformers主线，意味着开发者可以用统一接口调用多语言ASR；nano版本也有利于端侧或低成本部署，并加剧开源语音模型竞争。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "transformers-releases",
+        "source_name": "Transformers Releases",
+        "title": "Transformers Releases: Release v5.27.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+        "published_at": "2026-12-07T17:05:26Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "title": "Cohere updates its open source transcription model, launches a nano version",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "published_at": "2026-12-07T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "503397a7ee53bd5d"
+      ],
+      "category": "developer-tools",
+      "title_zh": "Hugging Face发布Harness Adapters，向所有用户开放",
+      "summary_zh": "Hugging Face博客发布《Harness Adapters for All, Now!》，宣布Harness Adapters面向所有用户开放。",
+      "why_it_matters_zh": "官方开放适配能力有助于降低模型接入不同工具链与评测流程的集成成本，提升开发者体验和互操作性，但具体能力仍需结合文档评估。",
+      "importance_score": 60.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Harness Adapters for All, Now!",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "published_at": "2026-12-07T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "127bc4c3bd881849"
+      ],
+      "category": "inference",
+      "title_zh": "llama.cpp b13056修复CUDA CUMSUM非连续行步长问题",
+      "summary_zh": "llama.cpp发布b13056，修复CUDA后端CUMSUM在行带步长视图下的偏移计算问题，避免读写越界；同时将supports_op限制为仅支持F32，并为非连续行CUMSUM增加后端测试。",
+      "why_it_matters_zh": "这类底层修复提升本地推理框架在非连续张量和视图操作下的正确性，对依赖llama.cpp的长上下文与量化推理稳定性有实际价值。",
+      "importance_score": 48.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13056",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13056",
+        "published_at": "2026-12-07T21:54:10Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 151,
+    "normalized": 151,
+    "filtered": 115,
+    "ai_candidates": 30,
+    "prompt_chars": 7367,
+    "estimated_input_tokens": 1841,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
