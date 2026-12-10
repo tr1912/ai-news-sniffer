@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T01:20:56.124509Z",
+  "run_id": "2026-12-10-9cd2d630",
+  "daily_summary_zh": "今日高信号集中在全双工语音交互、可控视频生成、Agent 编排与评测基础设施；OpenAI 公布汽车设计与安全干预合作，研究侧出现面向部署的量化、机器人可解释性和评测方法学工作。",
+  "events": [
+    {
+      "id": "event-amphionlive",
+      "candidate_ids": [
+        "d25101c1fdb9e16b"
+      ],
+      "category": "models",
+      "title_zh": "AmphionLive：开源全双工语音交互 Agent",
+      "summary_zh": "论文介绍 AmphionLive：一个开源全双工语音交互 agent，释放数据、模型和实时 agent harness。它用常开的语音前端搭配异步后端 LLM agent，处理对话与工具调用，并允许用户听到进度、打断或调整任务。EmiliaDuplex 提供 55.8k 小时生成的多语种双通道对话数据；AmphionLive-1.0 含 1.7B、4B、9B，基于公开文本 LLM 通过单节点 LoRA 训练成 Thinker-Talker 前端，每 80ms 做 turn-taking 和 barge-in 决策。评测覆盖 Full-Duplex-Bench v1.0/v1.5/v3、τ-Voice、VoiceBench、OpenAudioBench，9B 版本低延迟并在所评估开源全双工模型中工具使用领先。",
+      "why_it_matters_zh": "同时开放数据、模型与 harness，并把实时语音交互与异步工具调用结合，对语音 agent 研究和开发有直接复用价值。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "url": "https://arxiv.org/abs/2612.13684v1",
+        "published_at": "2026-12-08T18:56:50Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-sophon-realtime-v2",
+      "candidate_ids": [
+        "e9f6cd556ca0a80d"
+      ],
+      "category": "models",
+      "title_zh": "Sophon-Realtime v2：边想边说且受承诺策略约束的全双工语音模型",
+      "summary_zh": "论文提出 Sophon-Realtime v2 的 Anchor-Producer 架构：在单卡单个 27B 全双工音频语言模型内，模型一边判断用户何时说完、私下推理，一边像主播逐句说话；承诺策略允许主播自由表达，但在 EP 支持前不给出结论或数字。相同权重和 1000 道 Big Bench Audio 问题上，该策略把口头答案准确率从 83.1% 提升到 97.6%，撤回从 11.6% 降到 2.2%，首音延迟增加 0.34 秒。",
+      "why_it_matters_zh": "把“边想边说”的延迟优势与答案承诺控制结合，为实时语音助手在难题上降低错误输出提供可测方案。",
+      "importance_score": 85.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+        "url": "https://huggingface.co/papers/2612.12517",
+        "published_at": "2026-12-07T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-program2video",
+      "candidate_ids": [
+        "30f3618e79591ee6"
+      ],
+      "category": "models",
+      "title_zh": "Program2Video：用视觉程序统一控制视频生成",
+      "summary_zh": "论文提出 Program2Video，用 DSL 编写的紧凑视觉程序作为统一控制词汇，编译器把程序计算成可预览、可编辑的控制视频，再调用视频模型生成。该表示统一编码身份、位置、运动、时序、堆叠顺序和相机运动等异质控制，用户或 LLM agent 可直接编辑程序；训练数据来自增强的专业动效模板关键帧。",
+      "why_it_matters_zh": "把视频控制从难以精确编辑的文本/图像提示推进到可编译、可组合的程序空间，有利于创意视频生成和 agent 可控创作。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+        "url": "https://arxiv.org/abs/2612.13678v1",
+        "published_at": "2026-12-08T18:55:21Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-lore",
+      "candidate_ids": [
+        "18297e25aa301596"
+      ],
+      "category": "research",
+      "title_zh": "LOrE：训练语言模型自主编排多智能体探索",
+      "summary_zh": "论文观察到长链式思考中的“探索收缩”：越来越多计算用于重复已有方向而非探索新方向。作者提出 LOrE 两阶段方法，训练 orchestrator LLM 显式推理要探索哪些方向，并让多个 agent 并行执行。现有 LLM 直接做多 agent 编排常自己解题、提出冗余方向或过早终止，且这些问题不随模型规模扩大而消失。",
+      "why_it_matters_zh": "针对 test-time compute 的探索效率问题，给出训练编排器的路线，影响多 agent 推理系统设计。",
+      "importance_score": 79.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Training Language Models to Orchestrate Their Own Exploration",
+        "url": "https://arxiv.org/abs/2612.13552v1",
+        "published_at": "2026-12-08T17:24:48Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-qscientist",
+      "candidate_ids": [
+        "13c43147d40920f5"
+      ],
+      "category": "research",
+      "title_zh": "QScientist：Agent 自动发现部署专用量化方案",
+      "summary_zh": "论文提出 QScientist，一个全自动 agentic 框架，为具体部署发现量化方案，并与底层 GPU kernel 协同设计。无需人工干预，它在 4 小时探索中发现的方案在匹配下游准确率时，于 RTX PRO 6000 上优于 SoTA MACaQ 1.26 倍、于 H200+vLLM 上优于 NVIDIA NVFP4 1.23 倍。",
+      "why_it_matters_zh": "量化收益高度依赖部署，自动搜索部署专用方案和 kernel 协同可提升 LLM serving 效率，降低对人工专家先验的依赖。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+        "url": "https://huggingface.co/papers/2612.12957",
+        "published_at": "2026-12-07T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-openai-mazda-astra",
+      "candidate_ids": [
+        "c964b58006627895"
+      ],
+      "category": "products",
+      "title_zh": "OpenAI 与马自达用 Astra 探索汽车设计",
+      "summary_zh": "OpenAI 与马自达合作，用 Astra 探索汽车设计中的 AI agent：通过仿真测试碰撞部件、改进空气动力学，并支持未来研究。",
+      "why_it_matters_zh": "展示 AI agent 进入工业设计与仿真流程，而不仅是内容生成，对汽车研发和工程 agent 落地有参考意义。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "published_at": "2026-12-09T16:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-openai-moonshot-safety",
+      "candidate_ids": [
+        "fd814700f150d9b7"
+      ],
+      "category": "policy",
+      "title_zh": "OpenAI 与 Moonshot 合作加强 ChatGPT 暴力风险干预",
+      "summary_zh": "OpenAI 与 Moonshot 合作，在 ChatGPT 中引入聊天内警告和临时账户暂停等更早干预措施，以帮助防止暴力相关伤害。",
+      "why_it_matters_zh": "把安全干预前移到对话过程中，体现模型产品与外部机构协作处理高风险行为。",
+      "importance_score": 75.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "published_at": "2026-12-09T18:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-sae-vla-steering",
+      "candidate_ids": [
+        "62d10864711128c9"
+      ],
+      "category": "research",
+      "title_zh": "SAE 权重空间 Steering 用于 VLA 机器人行为控制",
+      "summary_zh": "论文把基于 SAE 的推理时 steering 用于 Vision Language Action 模型，直接操作权重向量而非激活，解耦多义特征并放大目标概念，无需额外训练数据。在 OpenVLA-Libero10 长时任务上，针对“fast”概念，该方法减少执行时间 0.5–1.42 秒，并在部分 steering 强度下提升 LIBERO-10 任务成功率。",
+      "why_it_matters_zh": "VLA 可解释性和可控性直接关系机器人安全部署；权重空间 steering 提供无需数据采集的推理时控制手段。",
+      "importance_score": 73.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+        "url": "https://arxiv.org/abs/2612.13645v1",
+        "published_at": "2026-12-08T18:28:55Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-recall-eval",
+      "candidate_ids": [
+        "936f0e5a875a7f61"
+      ],
+      "category": "developer-tools",
+      "title_zh": "recall-eval：评估 Agent 记忆能否找到答案",
+      "summary_zh": "Hugging Face 博客发布 recall-eval，主题是评估 Agent 的记忆能否找到答案。",
+      "why_it_matters_zh": "Agent 记忆是长任务和工具调用的关键组件，专门评测其能否找回答案有助于诊断记忆系统。",
+      "importance_score": 63.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "url": "https://huggingface.co/blog/recall-eval",
+        "published_at": "2026-12-09T00:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 227,
+    "normalized": 227,
+    "filtered": 183,
+    "ai_candidates": 30,
+    "prompt_chars": 20295,
+    "estimated_input_tokens": 5073,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
