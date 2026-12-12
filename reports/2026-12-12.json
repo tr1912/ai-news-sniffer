@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T03:59:58.162591Z",
+  "run_id": "2026-12-12-d55866b3",
+  "daily_summary_zh": "今日重点：OpenAI 发布 GPT-6.3 Astra 旗舰模型，全开放数学模型 FM-Pochi-32B 宣称达到 IMO 奖牌级；研究侧集中评估 Agent 在搜索系统、多图检索、流式视频、科研自动化和技能复用上的真实能力边界；开源侧有 Transformers 与 llama.cpp 维护更新，Hugging Face 还发布 PB 级 S3 流式复制方案。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "53b3454f197bd750"
+      ],
+      "category": "models",
+      "title_zh": "OpenAI 发布 GPT-6.3 Astra 旗舰模型",
+      "summary_zh": "OpenAI 在新闻稿中发布 GPT-6.3 Astra，称其为面向最困难工作的新旗舰模型。候选信息仅给出发布定位，未披露具体参数、基准分数或开放范围。",
+      "why_it_matters_zh": "旗舰模型更新通常会直接影响开发者选型、产品能力边界和竞争对手节奏，是当日最值得关注的模型发布事件。",
+      "importance_score": 92.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "published_at": "2026-12-11T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "1dccbc1685c3f86f"
+      ],
+      "category": "models",
+      "title_zh": "FM-Pochi-32B：全开放 IMO 奖牌级数学模型",
+      "summary_zh": "arXiv 论文提出 FM-Pochi-32B，基于 Olmo-3.1-32B-Think 构建，论文称其为首个同时开放权重、训练数据、代码和中间检查点并达到 IMO 奖牌级专家评估的完全开放语言模型。完整六题 IMO26 评估得 21/42，P1、P4、P5 获满分，超过 16/42 的铜牌线；IMO 2025 在专家人工核验下得 28/42，相当于银牌。方法结合监督微调、多智能体 on-policy 全词表蒸馏，以及生成—验证—改进—选择的证明搜索流程。",
+      "why_it_matters_zh": "全开放训练数据和检查点让社区能研究数学能力如何涌现，而不仅是使用权重；对开放模型和可复现研究有较高价值。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+        "url": "https://arxiv.org/abs/2612.17241v1",
+        "published_at": "2026-12-10T18:21:41Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "32a63bcdea1d5d38"
+      ],
+      "category": "research",
+      "title_zh": "Imago：用在线强化学习提升组合式文生图",
+      "summary_zh": "Hugging Face Daily Papers 收录的 Imago 提出面向组合式文本到图像生成的在线强化学习后训练配方。作者先审计现有基准与美学指标，构建长度分层且含独立视觉吸引力指标的评测；在受控协议下发现偏好训练奖励可能导致 reward hacking，而来自紧凑多模态大模型的零样本概率加权评分 ProbScore 更有效。方法还把提示语料当作 RL 环境，构建场景图控制语料，并采用短到长两阶段课程；rollout 侧用前缀共享树采样、免训练特征调制和速度范数正则降低计算与梯度方差。",
+      "why_it_matters_zh": "该工作同时给出 RL 后训练配方、奖励函数和评测协议的系统性分析，对提升 T2I 组合生成与避免奖励投机有参考价值。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2612.16496",
+        "published_at": "2026-12-09T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "eca48e3a69b44e8c"
+      ],
+      "category": "research",
+      "title_zh": "Mini-Frontier-Lab：智能体能否自动化 AI 研究与从零训练语言模型",
+      "summary_zh": "arXiv 论文提出 Mini-Frontier-Lab（MFL）基准，模拟前沿模型研发闭环。它包含 29 个长时程开放式研究任务，覆盖大规模架构、真实 LLM 训练栈和 8 卡 GPU 节点；采用 chain-of-environments，让智能体把交付物从一个任务带到下一个任务。full-loop 设置选取预训练、中训、SFT、RL、RLHF 五类任务，评估智能体从零构建 LLM；每项任务设有人类专家给出的 frontier bar。结果显示该基准对当前模型极具挑战，8 个前沿模型中最优者也只能在部分任务达到门槛。",
+      "why_it_matters_zh": "它把递归自我改进和智能体自动化 AI 研究变成可测量基准，揭示当前智能体在真实研发长链路中的能力边界。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "url": "https://arxiv.org/abs/2612.17333v1",
+        "published_at": "2026-12-10T18:59:30Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "d38963e8888f0639"
+      ],
+      "category": "research",
+      "title_zh": "Search-Engine Bench：编码智能体能否自主构建搜索引擎",
+      "summary_zh": "Hugging Face Daily Papers 收录的论文提出 Search-Engine Bench，用于评估编码智能体在真实场景中开发和优化搜索引擎的能力。基准包含 47 个覆盖现代搜索栈的任务，包括构建和优化搜索流水线、训练骨干模型、开发 RAG 系统；每个任务把公开验证数据上的交互式开发与私有留出查询上的隔离评测分开。作者评估了代表性闭源和开放权重模型搭配常用编码智能体框架，发现多数运行能产出可执行方案，但在适配任务需求、平衡搜索质量与延迟/资源约束、利用验证反馈和泛化到未见查询方面仍有明显局限。",
+      "why_it_matters_zh": "它把编码智能体评测从单点编程题推进到多组件、可运行、带私有留出集的搜索系统开发，对衡量自主软件工程能力更有现实意义。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Can Coding Agents Build Search Engines?",
+        "url": "https://huggingface.co/papers/2612.16984",
+        "published_at": "2026-12-09T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "066b55037a2598c7"
+      ],
+      "category": "research",
+      "title_zh": "B-MEM：用信念状态约束 LLM Agent 的技能复用",
+      "summary_zh": "Hugging Face Daily Papers 收录的论文提出 B-MEM，用显式信念状态为 LLM Agent 的技能使用提供依据。B-MEM 根据过去动作和观察维护关于环境与任务进展的自然语言信念，并据此评估检索到的程序性技能是否适用、是否有用，再把有用内容适配为执行指导。作为推理框架，它在 ALFWorld 和 WebShop 上取得对比方法中最高的成功率，同时平均使用最少的环境步数；用于 RL 训练时达到 ALFWorld 平均 98.8% 成功率和 WebShop 90.3 分；集成到生产级 CLI Agent 后也在 SkillsBench 上带来提升。",
+      "why_it_matters_zh": "它针对 Agent 复用技能时容易照搬无效流程的问题，提出可解释的信念门控机制，兼顾成功率与执行效率。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+        "url": "https://huggingface.co/papers/2612.16400",
+        "published_at": "2026-12-09T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "dda2034c605bc282"
+      ],
+      "category": "research",
+      "title_zh": "EfficientStream：面向移动端的实时流式视频理解 LLM",
+      "summary_zh": "Hugging Face Daily Papers 收录的论文提出 EfficientStream，面向移动端和智能眼镜的实时流式视频理解 LLM。它不在每一步重建上下文，而是每个视频块只存储一次；在混合模型中只从注意力层驱逐旧块，被驱逐的 K/V 放到磁盘，过去问题需要时再放回且不重新编码任何帧。作者还把训练流延长到答案之后，并在模型 rollout 上只对错误答案重标注，做时序纠正，使 OVO-Timing F1 提升 7.8%。",
+      "why_it_matters_zh": "它同时处理实时性、长历史记忆和“该不该开口”的时序问题，对端侧流式视频助手有直接工程价值。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+        "url": "https://huggingface.co/papers/2612.17232",
+        "published_at": "2026-12-09T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-11",
+      "candidate_ids": [
+        "8cb90073a3a8d5ec"
+      ],
+      "category": "infrastructure",
+      "title_zh": "Hugging Face 发布 S3 到 HF Buckets 的 PB 级流式复制方案",
+      "summary_zh": "Hugging Face 官方博客介绍从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制能力。候选摘要未展开实现细节，但主题指向大规模数据集/模型工件在对象存储与 Hugging Face 存储之间高效迁移。",
+      "why_it_matters_zh": "大规模模型与数据集工作流常受数据搬运瓶颈限制，官方提供 PB 级流式复制方案对训练数据准备和跨云协作有基础设施意义。",
+      "importance_score": 64.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "published_at": "2026-12-11T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-13",
+      "candidate_ids": [
+        "1b1db832e1510f08"
+      ],
+      "category": "open-source",
+      "title_zh": "Hugging Face Transformers 发布 v5.27.1 补丁",
+      "summary_zh": "Transformers 发布 v5.27.1 补丁，修复 Inkling 2 相关问题和若干小问题：把 Inkling 2 Loop 消息门控的 down_proj 排除出量化、将 Inkling 2 的相对偏置和动态卷积移入命名函数，并为 gpt-oss、AFMoE、GraniteMoeHybrid、OPT、XGLM、BioGPT 的注意力掩码传递 position_ids；同时修复 Trainer 在 IterableDataset 与梯度累积下跨 epoch 泄漏梯度的问题。",
+      "why_it_matters_zh": "补丁直接影响使用这些模型结构和 Trainer 的训练/推理稳定性，属于开发者需要跟进的工具链维护更新。",
+      "importance_score": 63.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "transformers-releases",
+        "source_name": "Transformers Releases",
+        "title": "Transformers Releases: Patch release v5.27.1",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+        "published_at": "2026-12-11T15:38:15Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-14",
+      "candidate_ids": [
+        "dcd2dbedf6622531"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13171：改进 Vulkan 后端 Lightning Indexer",
+      "summary_zh": "llama.cpp 发布 b13171，Vulkan 后端为不支持 fp16 的设备增加 LIGHTNING_INDEXER 支持，精确计算共享内存大小，并在着色器中使用 FLOAT16/FLOAT_TYPEV4；同时把 k_tile 改为 1D 布局，避免二维索引在 RADV（Radeon 890M、RX 580 等）上导致内核慢 2–3 倍。",
+      "why_it_matters_zh": "这类后端优化扩大本地推理在 Vulkan 设备上的可用性并改善性能，对端侧和消费级 GPU 推理社区有实际价值。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13171",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+        "published_at": "2026-12-11T06:49:18Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-15",
+      "candidate_ids": [
+        "fef872d4dd454fe5"
+      ],
+      "category": "products",
+      "title_zh": "NVIDIA 介绍用 Nemotron 扩展零售 AI 助手并发服务",
+      "summary_zh": "NVIDIA 开发者博客发布文章，介绍如何用 NVIDIA Nemotron 扩展零售 AI 助手，以同时服务更多购物者。文章指出第三方 AI Agent 为零售商打开新触达渠道，但这些 Agent 位于零售商与购物者之间，带来新的服务与架构需求。",
+      "why_it_matters_zh": "它给出基于 Nemotron 的零售 Agent 生产化思路，反映 AI 助手正从单次问答走向高并发、面向业务渠道的部署。",
+      "importance_score": 60.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "nvidia-genai",
+        "source_name": "NVIDIA Generative AI Blog",
+        "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+        "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+        "published_at": "2026-12-11T22:35:56Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 228,
+    "normalized": 228,
+    "filtered": 186,
+    "ai_candidates": 30,
+    "prompt_chars": 23593,
+    "estimated_input_tokens": 5898,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
