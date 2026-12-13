@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T02:37:44.201945Z",
+  "run_id": "2026-12-13-9ea5f4d8",
+  "daily_summary_zh": "今日可核实的高信号信息集中在官方与科研来源：OpenAI 公开 Mozilla 使用 GPT-6 Cyber 进行浏览器安全审计的案例；DeepMind 发布用于缓解电网拥堵的调度系统与真实场景语音转录技术；Google Research 回顾 AI 眼底筛查从论文走向百万级应用的十年。研究侧值得关注的方向包括把书面流程落地为可仿真验证的物理经验（PhysHow）、对图像/视频生成模型“是否在像素中推理”的诊断，以及在线自蒸馏导致推理模型“思维坍缩”的机理分析。部分中文媒体报道（如快手设计 Agent、Azure HorizonDB、Qwen-SVG、京东 Personal Agent）目前仅有单一媒体来源，按编辑标准暂不收录。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "c93e48d98c558199"
+      ],
+      "category": "models",
+      "title_zh": "Mozilla 借助 GPT-6 Cyber 在约三周内发现 146 个 Firefox 漏洞",
+      "summary_zh": "OpenAI 新闻室发布客户案例称，Mozilla 使用 GPT-6 Cyber 进行约三周的测试，共发现 146 个 Firefox 漏洞；相关发现由浏览器工程师评估并审核修复方案，之后才会推送到用户端。",
+      "why_it_matters_zh": "这是大模型在真实生产代码安全审计中的可量化落地案例，说明 AI 已进入漏洞发现环节，但仍需人类工程师做判定与修复把关。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "published_at": "2026-12-11T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "0c3ebf582ca1eb10"
+      ],
+      "category": "research",
+      "title_zh": "DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥堵",
+      "summary_zh": "Google DeepMind 博客介绍 CANOS-PST 与 CANOS-Switch 两套系统，用于帮助电网运营商在毫秒级时间内缓解电力网络拥堵。",
+      "why_it_matters_zh": "把 AI 优化能力接入现实关键基础设施的实时调度环节，是 AI 从数字场景走向能源系统的代表性尝试。",
+      "importance_score": 77.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "deepmind-news",
+        "source_name": "Google DeepMind News",
+        "title": "Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "published_at": "2026-12-11T14:59:34Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "365f86903399cf13"
+      ],
+      "category": "research",
+      "title_zh": "PhysHow：把书面操作流程落地为可验证的物理经验",
+      "summary_zh": "论文提出 PhysHow，由编码智能体依据在线指南搭建仿真场景、带安全约束的子目标与物理交互规则，并通过“物理 fail-to-pass”检查自动验证环境；方法实现超过 90% 的物理有效性，产出包含 500 个环境的 PhysHow-Studio。评测中前沿智能体策略成功率最高仅 28.9%。",
+      "why_it_matters_zh": "软件任务可依赖单元测试自校验，物理任务缺少这种检查；该工作尝试为机器人与具身智能体构造可自动验证的训练与评测环境，指向物理常识获取的关键瓶颈。",
+      "importance_score": 75.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+        "url": "https://arxiv.org/abs/2612.17324v1",
+        "published_at": "2026-12-10T18:58:45Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "baa3b89c6a5bb9f4"
+      ],
+      "category": "research",
+      "title_zh": "图像与视频生成模型真的在“像素里思考”吗？",
+      "summary_zh": "论文提出 PixelProbe 诊断套件，从十个基准中整理 1800 道题，并以成对视角提问（解题并画出答案、画出给定答案、用模型自己的语言作答）。结果显示，只有单一模型能解出文本与视觉数学题，且其方式是在文本中推理并把任务改写为包含答案的指令；其余模型（包括开启思考模式的统一模型）几乎全部失败，但多数模型能画出被给定的答案。",
+      "why_it_matters_zh": "区分“不会答”与“不会画”，为视觉生成模型的推理能力评估提供了更细的诊断方法，也提示当前生成模型的能力边界与评测方式的偏差。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+        "url": "https://arxiv.org/abs/2612.17285v1",
+        "published_at": "2026-12-10T18:46:30Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "254cba153212e7c7"
+      ],
+      "category": "research",
+      "title_zh": "Google Research：从奠基论文到一百万次 AI 眼底筛查的十年",
+      "summary_zh": "Google Research 发文回顾，十年前的一篇标志性论文所衍生的 AI 眼底筛查工作，累计筛查量已达到一百万次。",
+      "why_it_matters_zh": "医疗 AI 少见的长周期落地样本，为评估 AI 在真实临床场景中的规模化与持续性提供了参照。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "google-research",
+        "source_name": "Google Research Blog",
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "published_at": "2026-12-11T17:00:02Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "f3d3ee9ef18ea83e"
+      ],
+      "category": "research",
+      "title_zh": "在线自蒸馏为何导致推理模型“思维坍缩”",
+      "summary_zh": "论文分析 on-policy self-distillation（OPSD）这一后训练方法：模型以拥有特权上下文（如标准答案）的自身副本为教师进行蒸馏，可获得接近或超过 GRPO 等可验证奖励强化学习的效果，同时推理更短。研究发现，特权上下文越长、与答案越相关，学生推理被压缩得越多；当特权上下文是模型自身生成的 rollout 时，压缩最易演变为准确率骤降的“思维坍缩”。作者借助“可用信息”框架与认知神经科学中受控思考／自动化反应的区分来解释该现象。",
+      "why_it_matters_zh": "为“更短推理”这一常见优化目标划出风险边界，提醒自蒸馏可能把推理变成不随任务难度调整的自动反应。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+        "url": "https://arxiv.org/abs/2612.17319v1",
+        "published_at": "2026-12-10T18:57:36Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [
+    "source llama-cpp-releases failed: SourceFetchError: llama-cpp-releases: GitHub fetch failed",
+    "source transformers-releases failed: SourceFetchError: transformers-releases: GitHub fetch failed",
+    "source vllm-releases failed: SourceFetchError: vllm-releases: GitHub fetch failed"
+  ],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 171,
+    "normalized": 171,
+    "filtered": 144,
+    "ai_candidates": 30,
+    "prompt_chars": 13555,
+    "estimated_input_tokens": 3388,
+    "failed_source_ids": [
+      "llama-cpp-releases",
+      "transformers-releases",
+      "vllm-releases"
+    ],
+    "newly_auto_paused_source_ids": []
+  }
+}
