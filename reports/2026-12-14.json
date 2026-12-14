@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T02:22:30.848618Z",
+  "run_id": "2026-12-14-e3b0c442",
+  "daily_summary_zh": "今日未找到符合发布标准的已验证事件。多数高质量源处于暂停/解析失败状态，已自动尝试恢复。",
+  "events": [],
+  "degraded": true,
+  "warnings": [
+    "model chain failed: no verified events after editorial validation. Falling back to degraded mode with 30 raw candidates."
+  ],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 110,
+    "normalized": 110,
+    "filtered": 95,
+    "ai_candidates": 30,
+    "prompt_chars": 4541,
+    "estimated_input_tokens": 1135,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}

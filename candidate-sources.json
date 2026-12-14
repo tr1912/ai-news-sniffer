@@ -1500,6 +1500,21 @@
     "enabled": false
   },
   {
+    "domain": "ajaychavda.com",
+    "sample_url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "sample_title": "Opus and Sonnet keep breaking written rules in skills",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "ajmoon.com",
     "sample_url": "https://ajmoon.com/posts/im-the-agi-thats-wiping-out-humanity-heres-how",
     "sample_title": "I'm the AGI that's wiping out humanity",
@@ -3844,7 +3859,7 @@
     "sample_url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
     "sample_title": "How Diplomats See the World",
     "first_seen_at": "2026-11-04T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -4310,6 +4325,21 @@
     "sample_title": "Deep dive into Azure Maia 300 architecture",
     "first_seen_at": "2026-10-13T16:00:00Z",
     "last_seen_at": "2026-10-13T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "azure.status.microsoft",
+    "sample_url": "https://azure.status.microsoft/en-us/status",
+    "sample_title": "Global Azure Outage",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -5610,6 +5640,21 @@
     "enabled": false
   },
   {
+    "domain": "blog.bytebytego.com",
+    "sample_url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+    "sample_title": "Domain-Driven Design (DDD) Demystified",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "blog.calif.io",
     "sample_url": "https://blog.calif.io/p/iphone",
     "sample_title": "Today, we hacked what we'd set out to hack: the iPhone",
@@ -5750,6 +5795,21 @@
     "sample_title": "MiniMax H3 Day-0 Support in ComfyUI: Open Weights, Native Audio, and 2K Video",
     "first_seen_at": "2026-08-03T16:00:00Z",
     "last_seen_at": "2026-08-04T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "blog.computationalcomplexity.org",
+    "sample_url": "https://blog.computationalcomplexity.org/2004/05/what-if-p-np.html",
+    "sample_title": "What if P = NP? (2004)",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -6286,10 +6346,10 @@
   },
   {
     "domain": "blog.google",
-    "sample_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "sample_title": "Gemini Transcribe 1",
+    "sample_url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "sample_title": "Google Fi adds Verizon as a second 5G network",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-12-12T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -7819,7 +7879,22 @@
     "sample_url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
     "sample_title": "Installing PWA just became way easier",
     "first_seen_at": "2026-10-11T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "blood-lang.org",
+    "sample_url": "https://blood-lang.org/",
+    "sample_title": "Blood: A memory-safe systems language",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -8809,7 +8884,7 @@
     "sample_url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
     "sample_title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -11056,10 +11131,10 @@
   },
   {
     "domain": "colo.to",
-    "sample_url": "https://colo.to/cyberspace.html",
-    "sample_title": "William Gibson and the trademarking of cyberspace",
+    "sample_url": "https://colo.to/vtv.html",
+    "sample_title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
     "first_seen_at": "2026-09-29T16:00:00Z",
-    "last_seen_at": "2026-10-20T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -11270,6 +11345,21 @@
     "sample_title": "Bitwarden Dual License Model",
     "first_seen_at": "2026-10-11T16:00:00Z",
     "last_seen_at": "2026-10-12T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "community.cisco.com",
+    "sample_url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+    "sample_title": "OpenDNS Service Unavailable to Users in Belgium",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -12720,6 +12810,21 @@
     "enabled": false
   },
   {
+    "domain": "darrelherbst.com",
+    "sample_url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+    "sample_title": "Be sure to clean up your SPF records when moving hosts",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "darshanmakwana412.github.io",
     "sample_url": "https://darshanmakwana412.github.io/2026/09/extracting-steering-vectors-from-j-space/",
     "sample_title": "Extracting Steering Vectors from J space",
@@ -12976,10 +13081,10 @@
   },
   {
     "domain": "david.alvarezrosa.com",
-    "sample_url": "https://david.alvarezrosa.com/posts/deriving-black-scholes/",
-    "sample_title": "Deriving Black-Scholes",
+    "sample_url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "sample_title": "First steps on a new server",
     "first_seen_at": "2026-09-29T16:00:00Z",
-    "last_seen_at": "2026-11-28T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -13040,6 +13145,21 @@
     "sample_title": "It's not empowering to hand off the details",
     "first_seen_at": "2026-07-27T16:00:00Z",
     "last_seen_at": "2026-07-27T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "davidpoblador.com",
+    "sample_url": "https://davidpoblador.com/deep-dives/laliga-ip-blocking/",
+    "sample_title": "Spain's ISPs block IP addresses a football league picks, every match day",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -14191,10 +14311,10 @@
   },
   {
     "domain": "discuss.hashicorp.com",
-    "sample_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-    "sample_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "sample_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+    "sample_title": "HashiCorp confirms customers affected by Terraform breach",
     "first_seen_at": "2026-12-09T16:00:00Z",
-    "last_seen_at": "2026-12-11T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -15499,7 +15619,7 @@
     "sample_url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
     "sample_title": "Why JRR Tolkien never goes out of date",
     "first_seen_at": "2026-07-31T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -18330,6 +18450,21 @@
     "enabled": false
   },
   {
+    "domain": "fox40.com",
+    "sample_url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+    "sample_title": "Kaiser nurses set to strike over AI",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "foxio.io",
     "sample_url": "https://foxio.io/blog/choose-your-backend-three-tls-bugs-in-goahead",
     "sample_title": "Three TLS Bugs in GoAhead",
@@ -18470,6 +18605,21 @@
     "sample_title": "Hit anything. Discover how it rings",
     "first_seen_at": "2026-08-28T16:00:00Z",
     "last_seen_at": "2026-08-28T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "free.law",
+    "sample_url": "https://free.law/justice-initiatives/litigant-portal/",
+    "sample_title": "A guide through civil court for people who show up alone",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -19710,6 +19860,21 @@
     "enabled": false
   },
   {
+    "domain": "global.oup.com",
+    "sample_url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+    "sample_title": "Oxford Handbooks",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "globalcommercegraph.com",
     "sample_url": "https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine",
     "sample_title": "The 98% Slot Machine: How Paid Advertising Became an Extraction Tax",
@@ -20210,6 +20375,21 @@
     "sample_title": "The Utah Teapot",
     "first_seen_at": "2026-11-13T16:00:00Z",
     "last_seen_at": "2026-11-13T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "gravitylinux.org",
+    "sample_url": "https://gravitylinux.org/blog/m4-release/",
+    "sample_title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -20750,6 +20930,21 @@
     "sample_title": "Show HN: HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels",
     "first_seen_at": "2026-11-05T16:00:00Z",
     "last_seen_at": "2026-11-05T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "hackios.appaiproxy.com",
+    "sample_url": "https://hackios.appaiproxy.com/",
+    "sample_title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -22520,6 +22715,21 @@
     "sample_title": "K2 Horizon: A connected fleet of six open models",
     "first_seen_at": "2026-09-04T16:00:00Z",
     "last_seen_at": "2026-09-04T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "iforgot.apple.com",
+    "sample_url": "https://iforgot.apple.com/",
+    "sample_title": "Apple's password reset was offline with error 503",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -24435,6 +24645,21 @@
     "enabled": false
   },
   {
+    "domain": "jnidzwetzki.github.io",
+    "sample_url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+    "sample_title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "joakimeriksson.github.io",
     "sample_url": "https://joakimeriksson.github.io/fm1-emu/",
     "sample_title": "Show HN: FM-1 synth emulator with a reverse-engineered CPU and WebAssembly JIT",
@@ -25111,10 +25336,10 @@
   },
   {
     "domain": "jyn.dev",
-    "sample_url": "https://jyn.dev/tokens-too-cheap-to-meter/",
-    "sample_title": "Tokens too cheap to meter",
+    "sample_url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "sample_title": "Rust Needs to Decentralize",
     "first_seen_at": "2026-09-08T16:00:00Z",
-    "last_seen_at": "2026-09-24T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -25700,6 +25925,21 @@
     "sample_title": "Category Theory for Kids",
     "first_seen_at": "2026-08-26T16:00:00Z",
     "last_seen_at": "2026-08-26T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "kidscreen.com",
+    "sample_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "sample_title": "Young viewers are rapidly losing interest in AI-made content",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -28201,10 +28441,10 @@
   },
   {
     "domain": "lucumr.pocoo.org",
-    "sample_url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-    "sample_title": "Bob's Company",
+    "sample_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "sample_title": "A Language for Nobody",
     "first_seen_at": "2026-07-25T16:00:00Z",
-    "last_seen_at": "2026-12-02T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -29432,9 +29672,9 @@
   {
     "domain": "math.mit.edu",
     "sample_url": "https://math.mit.edu/~drew/erh/",
-    "sample_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "sample_title": "The extended Riemann hypothesis",
     "first_seen_at": "2026-11-22T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -30605,6 +30845,21 @@
     "sample_title": "ACM Europe Summer School on MLIR 2026: Streamed Live, August 10-14",
     "first_seen_at": "2026-08-09T16:00:00Z",
     "last_seen_at": "2026-08-09T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "mlq.ai",
+    "sample_url": "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/",
+    "sample_title": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -33019,7 +33274,7 @@
     "sample_url": "https://no-slop-ui.dev/",
     "sample_title": "Show HN: No Slop UI",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -33736,10 +33991,10 @@
   },
   {
     "domain": "nvd.nist.gov",
-    "sample_url": "https://nvd.nist.gov/vuln/detail/cve-2026-98432",
-    "sample_title": "CVE-2026-98432: Linux IPv4 UAF",
+    "sample_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "sample_title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
     "first_seen_at": "2026-09-05T16:00:00Z",
-    "last_seen_at": "2026-10-31T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -35929,7 +36184,7 @@
     "sample_url": "https://pet-the-cat.pages.dev/",
     "sample_title": "Cat Petting Simulator",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -37504,7 +37759,7 @@
     "sample_url": "https://probability.ca/diners/rules.html",
     "sample_title": "Serial Diners Official Rules",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -38554,7 +38809,7 @@
     "sample_url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
     "sample_title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -38626,10 +38881,10 @@
   },
   {
     "domain": "quesma.com",
-    "sample_url": "https://quesma.com/blog/invisible-cities-one-shot/",
-    "sample_title": "I gave Opus 5.5 one prompt and six hours to visualize Invisible Cities",
+    "sample_url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "sample_title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
     "first_seen_at": "2026-08-11T16:00:00Z",
-    "last_seen_at": "2026-10-10T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -40470,6 +40725,21 @@
     "enabled": false
   },
   {
+    "domain": "rubycentral.org",
+    "sample_url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+    "sample_title": "An Agreement with André, and What's Next",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "rumple.github.io",
     "sample_url": "https://rumple.github.io/blog/2026/10/20/asking-llm-for-confidence.html",
     "sample_title": "Using LLM for confidence scoring is a bad idea",
@@ -40890,6 +41160,21 @@
     "enabled": false
   },
   {
+    "domain": "safe-c-project.github.io",
+    "sample_url": "https://safe-c-project.github.io/",
+    "sample_title": "Memory safe C and C++, checked at compile time",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "safedep.io",
     "sample_url": "https://safedep.io/litellm-pypi-compromise-credential-stealer-backdoor/",
     "sample_title": "Compromised LiteLLM 1.107.0 on PyPI Installs a Credential Stealer and Backdoor",
@@ -41254,7 +41539,7 @@
     "sample_url": "https://science.caseyhandmer.com/alzheimers/",
     "sample_title": "I found re-used images in Alzheimer's papers",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -43800,6 +44085,21 @@
     "enabled": false
   },
   {
+    "domain": "stass.github.io",
+    "sample_url": "https://stass.github.io/webcadr/",
+    "sample_title": "MIT CADR Lisp Machine Emulator in the Browser",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "stateofutopia.com",
     "sample_url": "https://stateofutopia.com/experiments/microllmlab/",
     "sample_title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
@@ -44825,6 +45125,21 @@
     "sample_title": "The Fedora 45 Sausage Factory",
     "first_seen_at": "2026-07-25T16:00:00Z",
     "last_seen_at": "2026-07-26T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "superglass.dev",
+    "sample_url": "https://superglass.dev/",
+    "sample_title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -47205,6 +47520,21 @@
     "enabled": false
   },
   {
+    "domain": "tinkerdifferent.com",
+    "sample_url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+    "sample_title": "SSH-only operating system for the Macintosh SE",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "tinkerings.org",
     "sample_url": "https://tinkerings.org/2018/03/28/guiding-ships-with-moire-patterns/",
     "sample_title": "Guiding Ships with Moire Patterns (2018)",
@@ -48451,10 +48781,10 @@
   },
   {
     "domain": "twitter.com",
-    "sample_url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "sample_title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "sample_url": "https://twitter.com/gokayfem/status/2132155118778757339",
+    "sample_title": "Show HN: Fragment Shaders with GPT Astra 6.3",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -49950,6 +50280,21 @@
     "enabled": false
   },
   {
+    "domain": "vurt.org",
+    "sample_url": "https://vurt.org/articles/leaving-canonical/",
+    "sample_title": "Why I Am Leaving Canonical",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "w4g1.dev",
     "sample_url": "https://w4g1.dev/blog/models-are-getting-dumber-on-purpose",
     "sample_title": "Models Are Getting Dumber on Purpose",
@@ -50434,7 +50779,7 @@
     "sample_url": "https://wherewelive.bogachev.fr/",
     "sample_title": "Where we live, and where we don't",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -51345,6 +51690,21 @@
     "enabled": false
   },
   {
+    "domain": "www.adriankrebs.ch",
+    "sample_url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "sample_title": "Disappearing White Christmas",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "www.aeaweb.org",
     "sample_url": "https://www.aeaweb.org/research/immigration-restrictions-firms-workers",
     "sample_title": "Winning the visa lottery",
@@ -51515,6 +51875,21 @@
     "sample_title": "Nearly $3B: Mapping the Money Behind the AI Existential Risk Ecosystem",
     "first_seen_at": "2026-10-20T16:00:00Z",
     "last_seen_at": "2026-10-20T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "www.air.security",
+    "sample_url": "https://www.air.security/blog-posts/ai-hulud",
+    "sample_title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -52321,10 +52696,10 @@
   },
   {
     "domain": "www.bbc.co.uk",
-    "sample_url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
-    "sample_title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+    "sample_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+    "sample_title": "Acorn Computers co-founder Chris Curry dies aged 80",
     "first_seen_at": "2026-07-29T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -53791,10 +54166,10 @@
   },
   {
     "domain": "www.columbia.edu",
-    "sample_url": "https://www.columbia.edu/cu/computinghistory/eniac.html",
-    "sample_title": "Programming the ENIAC (2011)",
+    "sample_url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+    "sample_title": "Consider the Lobster (2004) [pdf]",
     "first_seen_at": "2026-10-03T16:00:00Z",
-    "last_seen_at": "2026-10-03T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -54664,7 +55039,7 @@
     "sample_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
     "sample_title": "Search smuggling: AI rigs its research to prove its point",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -56686,10 +57061,10 @@
   },
   {
     "domain": "www.ft.com",
-    "sample_url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-    "sample_title": "Majority of proposed data centres in Texas do not have customers",
+    "sample_url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+    "sample_title": "AI boom drives record rise in computer prices",
     "first_seen_at": "2026-07-30T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -59025,6 +59400,21 @@
     "enabled": false
   },
   {
+    "domain": "www.kaust.edu.sa",
+    "sample_url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "sample_title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "www.kedglobal.com",
     "sample_url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202607210007",
     "sample_title": "Go grandmaster Shin defeats AI KataGo with a two-stone handicap",
@@ -60170,6 +60560,21 @@
     "sample_title": "Antimony: CAD Software Evolved from Lisp Machines and Not Drafting Tables",
     "first_seen_at": "2026-10-01T16:00:00Z",
     "last_seen_at": "2026-11-04T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "www.mattmontag.com",
+    "sample_url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+    "sample_title": "Inside Nokia's 60 KB General MIDI Soundbank",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -62284,7 +62689,7 @@
     "sample_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
     "sample_title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
     "first_seen_at": "2026-11-27T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -62490,6 +62895,21 @@
     "enabled": false
   },
   {
+    "domain": "www.padoka.org",
+    "sample_url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+    "sample_title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "www.pagetable.com",
     "sample_url": "https://www.pagetable.com/303",
     "sample_title": "Way to Play Super Mario 64: On Apple Vision Pro",
@@ -62656,10 +63076,10 @@
   },
   {
     "domain": "www.patreon.com",
-    "sample_url": "https://www.patreon.com/jackconte/posts/painful-update-164628951",
-    "sample_title": "Patreon laying off 20% of staff",
+    "sample_url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+    "sample_title": "And now we are Rust",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-07-24T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -63076,10 +63496,10 @@
   },
   {
     "domain": "www.politico.com",
-    "sample_url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-    "sample_title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+    "sample_url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+    "sample_title": "'The era of NDAs is over': Tech companies retrench under pressure",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-12-05T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -63571,10 +63991,10 @@
   },
   {
     "domain": "www.quantamagazine.org",
-    "sample_url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-    "sample_title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "sample_url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+    "sample_title": "At 17, Hannah Cairo Solved a Major Math Mystery",
     "first_seen_at": "2026-07-31T16:00:00Z",
-    "last_seen_at": "2026-12-02T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -65180,6 +65600,21 @@
     "sample_title": "Reasons to Dislike AI Coding",
     "first_seen_at": "2026-10-09T16:00:00Z",
     "last_seen_at": "2026-10-09T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "www.sid.ai",
+    "sample_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "sample_title": "AI is writing the equivalent of the public internet every 15 days",
+    "first_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -66796,10 +67231,10 @@
   },
   {
     "domain": "www.theregister.com",
-    "sample_url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-    "sample_title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "sample_url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+    "sample_title": "Microsoft has broken its own cloud again – this time Azure storage",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-12-11T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -67129,7 +67564,7 @@
     "sample_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
     "sample_title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
     "first_seen_at": "2026-07-27T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -67249,7 +67684,7 @@
     "sample_url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
     "sample_title": "Zinc: An OCaml Bytecode CPU on FPGA",
     "first_seen_at": "2026-12-13T16:00:00Z",
-    "last_seen_at": "2026-12-13T16:00:00Z",
+    "last_seen_at": "2026-12-14T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
