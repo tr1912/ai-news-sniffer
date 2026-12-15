@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:22:54.612557Z",
+  "run_id": "2026-12-15-77041774",
+  "daily_summary_zh": "今日重点：DeepSeek 上线 DeepSeek-V4.1-Flash-1214，宣称在 NVIDIA 与昇腾 950DT 上联合训练且 API 价格不变；OpenAI 发布可实时查看并操作 Mac 桌面的 Skydive，同时公开表态不追求完全递归自我改进。技术侧，NVIDIA 称 TensorRT LLM 在 MLPerf Training v6.1 的 RL 训练中于 Vera Rubin 上取得最快成绩，并展示用编码 agent 配合 cuOpt 发现可复用 MIP 算法；研究侧出现以 MCP 调用为核心的权重空间编程工具库 wsp_toolkit、面向长程 agent 的学习式 KV 驱逐 KV-Cheese、PDE 世界模型 OLM 等成果。国内，昇腾开源生态被报道进入“原生共建”阶段，CANN 社区涌入大量学生开发者。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "d0c05b578ae07385"
+      ],
+      "category": "models",
+      "title_zh": "DeepSeek 更新 V4.1-Flash-1214：NVIDIA 与昇腾联合训练，API 价格不变",
+      "summary_zh": "DeepSeek 官方文档宣布 DeepSeek V4.1 Flash 已更新至 DeepSeek-V4.1-Flash-1214，该模型在 NVIDIA 与昇腾 950DT GPU 上联合训练，现已在 Web、App 与 API 全量上线；API 调用方式与定价保持不变，继续使用 deepseek-flash 即可访问最新版本。",
+      "why_it_matters_zh": "一次不涨价的小版本迭代同时强调跨国产与国际算力的联合训练，说明国产加速卡已进入主力模型训练链路，对开发者的推理成本预期与国内部署选型有直接影响。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "deepseek-updates",
+        "source_name": "DeepSeek API Updates",
+        "title": "DeepSeek-V4.1-Flash-1214 Update",
+        "url": "https://api-docs.deepseek.com/updates/?entry=deepseek-v4-1-flash-1214-update#date-2026-12-14",
+        "published_at": "2026-12-14T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "862855ac575fd171"
+      ],
+      "category": "policy",
+      "title_zh": "OpenAI 承诺 AI 研究保持人类主导，不追求完全递归自我改进",
+      "summary_zh": "OpenAI 发文说明其如何确保 AI 研究始终处于人类指导之下，并明确表示不会追求完全的递归自我改进（RSI）。",
+      "why_it_matters_zh": "RSI 是当前最激进的能力路线之争，头部实验室公开划线，将影响后续安全评估口径、治理框架以及行业对“自动化 AI 研究”边界的讨论。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "published_at": "2026-12-14T12:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "cbbca2188d9257db"
+      ],
+      "category": "research",
+      "title_zh": "研究者开源 wsp_toolkit：给“权重空间编程”补上一套标准库",
+      "summary_zh": "arXiv 论文指出编码 agent 在不做前向传播的权重空间编程任务上容易失败，根源在于缺少对未观测激活进行编辑的基础原语。为此作者构建开源工具库 wsp_toolkit，覆盖对比画像、静态权重取证、外科式引导、硬件编译与补丁预检五类静态代数原语，并可通过 MCP、CLI 与 Python SDK 供 agent 调用。在 20 个未修改的 WeightBench 任务、222 次验证运行中，Sonnet 在 Reasoning-Loop Repair 上从 0.110 提升至 0.542，Haiku 在 Dead-Neuron Pruning 上从 0/3 超时变为 3/3 解出（比提示方式快 15 倍），Outlier Migration 达到零方差且成本比原始 Sonnet 低 13–15 倍，结果亦可迁移到 gpt-6-astra；调用过这些原语的运行未触发前向链隔离。",
+      "why_it_matters_zh": "把权重编辑抽象成可被 agent 通过 MCP/CLI 调用的标准原语，等于为“直接改模型”建立了工具层，可能催生不依赖前向传播的新一类自动化模型修复与优化工作流。",
+      "importance_score": 75.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Weight-Space Programming Needs a Standard Library",
+        "url": "https://arxiv.org/abs/2612.22773v1",
+        "published_at": "2026-12-14T17:43:06Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "571611afe9b996cd"
+      ],
+      "category": "infrastructure",
+      "title_zh": "NVIDIA 称 TensorRT LLM 在 MLPerf Training v6.1 强化学习训练中于 Vera Rubin 取得最快成绩",
+      "summary_zh": "NVIDIA 官方博客表示，在 MLPerf Training v6.1 中，以 NVIDIA TensorRT LLM 作为 rollout 引擎的提交在 NVIDIA Vera Rubin 平台上取得了最快的训练时间（原文列出 56、64 等数值，单位在摘要中被截断）。",
+      "why_it_matters_zh": "大规模后训练中 rollout 推理往往是瓶颈，推理引擎与训练栈的协同优化直接决定 RL 训练成本；这也是 MLPerf 首次系统衡量 RL 训练的重要信号。",
+      "importance_score": 73.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "nvidia-genai",
+        "source_name": "NVIDIA Generative AI Blog",
+        "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+        "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+        "published_at": "2026-12-14T17:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "012977d33855fd4b"
+      ],
+      "category": "research",
+      "title_zh": "Hugging Face 博客：将推理请求编译为可自我验证的程序",
+      "summary_zh": "Hugging Face 博客发布（IBM Research）关于“Programmatic Inference”的文章，主题是将推理请求编译为可自我验证的程序。",
+      "why_it_matters_zh": "若推理请求可以编译成自带校验的程序，模型输出的可靠性、可审计性与失败可定位性都会改善，这是把 LLM 推理工程化的一条新路径。",
+      "importance_score": 71.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "published_at": "2026-12-14T21:49:44Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "9abf501cb366f489"
+      ],
+      "category": "research",
+      "title_zh": "Operator Language Model：兼具数值求解器精度的 PDE 世界模型",
+      "summary_zh": "arXiv 论文提出 Operator Language Model（OLM），可从文字描述、稀疏测量或少量示例直接求解 30 类偏微分方程。模型在联合嵌入预测架构（JEPA）下训练，学到的算子隐空间会自动按方程特性组织、无需标签；凭借该空间识别控制方程，OLM 充当“预测—校正”器：先给出快速预测，再由经典求解器施加已识别方程进行校正，将误差从百分之几量级降至低至 10^-11，其过程可视为以算子隐空间为先验、求解器为后验的贝叶斯更新。",
+      "why_it_matters_zh": "把学习型世界模型与数值求解器的精度保证结合起来，意味着科学计算可能在不牺牲可靠性的前提下大幅降低“为每个问题写专用代码”的成本。",
+      "importance_score": 67.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+        "url": "https://arxiv.org/abs/2612.22806v1",
+        "published_at": "2026-12-14T17:57:26Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "206f98ff10055ad7"
+      ],
+      "category": "research",
+      "title_zh": "KV-Cheese：面向长程 Agent 的主动式学习 KV 驱逐",
+      "summary_zh": "arXiv 论文指出长程工具调用 agent 的探索性推理与工具观测常占据超过三分之二的常驻上下文，导致显存耗尽与前缀缓存抖动。作者提出 KV-Cheese，将主动式学习 KV 驱逐与低侵入稀疏服务运行时协同设计：轻量 Dual-Delta 控制器以恒定大小的循环记忆跟踪轨迹历史与已提交的删除，运行时保持逻辑前缀复用、无需重新预填充即可继续解码，并异步回收物理槽位。在 SWE-Bench Pro V2 上驱逐约 60% KV 缓存时，其通过率与全量 KV 相当，且避免了免训练驱逐启发式带来的额外轮次、工具调用与上下文膨胀。",
+      "why_it_matters_zh": "长程 agent 的成本瓶颈越来越多地来自 KV 缓存而非权重，能让“驱逐”不损伤任务通过率、又可继续复用前缀缓存，是本地多会话 agent 服务的关键工程改进。",
+      "importance_score": 66.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+        "url": "https://arxiv.org/abs/2612.22802v1",
+        "published_at": "2026-12-14T17:55:25Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-9",
+      "candidate_ids": [
+        "4ce72253aea9e9a4",
+        "256009e2ebb01132"
+      ],
+      "category": "open-source",
+      "title_zh": "昇腾开源生态进入“原生共建”阶段：90+ 社区、3500 万行代码，CANN 迎来大批学生开发者",
+      "summary_zh": "两篇报道分别指出，昇腾开源生态已汇聚 90 多个社区、3500 万行代码，正迈入原生共建阶段；同时已有 2 万多名大学生进入 CANN 开源社区参与开发，“不用现成库、自己写算子”成为新趋势。",
+      "why_it_matters_zh": "软件栈与算子生态是国产算力落地的最大短板，开发者从“调库”转向自研算子并形成社区共建机制，是判断其生态能否自持的重要观察指标。",
+      "importance_score": 65.0,
+      "confirmation_status": "cross_confirmed",
+      "primary_source": {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "title": "90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段",
+        "url": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-14T14:33:35Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "title": "2万+大学生涌入CANN开源社区搞开发",
+          "url": "https://www.qbitai.com/2026/12/517230.html",
+          "published_at": "2026-12-14T08:29:25Z"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "candidate_ids": [
+        "93615fe4d37318e0"
+      ],
+      "category": "developer-tools",
+      "title_zh": "NVIDIA 展示用编码 Agent 加 cuOpt 发现可复用 MIP 算法",
+      "summary_zh": "NVIDIA 开发者博客介绍，求解混合整数规划（MIP）问题通常需要尝试不同建模、调参并开发专用算法，而借助编码 agent 与 NVIDIA cuOpt 可以把这一探索过程自动化，产出可复用的 MIP 算法。",
+      "why_it_matters_zh": "把 agent 用于运筹优化算法本身的搜索与复用，而非仅生成代码片段，展示了 agent 在专业科学计算/优化领域落地的具体形态。",
+      "importance_score": 63.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "nvidia-genai",
+        "source_name": "NVIDIA Generative AI Blog",
+        "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+        "published_at": "2026-12-14T17:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-11",
+      "candidate_ids": [
+        "3bad0f7283e883e4"
+      ],
+      "category": "research",
+      "title_zh": "RSI-Audit：衡量前沿 Agent 审计 RL 环境的能力",
+      "summary_zh": "arXiv 论文提出 RSI-Audit，用于测量 agent 对基准与训练环境的自主审计能力。作者构建 40 个长程软件工程环境，要求 agent 输出“不公平测试”的精确集合——即在某个参考解下通过、却会错误拒绝其他合法解的测试，每个标签都由可执行的合法解支撑，不依赖 LLM 裁判或跨模型投票。在 26 个前沿 LLM 与其 agent 框架的组合中，Claude Fable 5.2 (max) 以 57.5% Pass@1 居首，但单次审计成本达 111 美元、消耗约 127 万输出 token。",
+      "why_it_matters_zh": "当模型开始自造基准与 RL 环境，验证其正确性成为递归自我改进的瓶颈；该工作提供了可执行的审计度量，也暴露出前沿模型做此事的成本仍然极高。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+        "url": "https://arxiv.org/abs/2612.22670v1",
+        "published_at": "2026-12-14T16:49:03Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [
+    "source llama-cpp-releases failed: SourceFetchError: llama-cpp-releases: GitHub fetch failed",
+    "source microsoft-research failed: SourceFetchError: microsoft-research: RSS fetch failed",
+    "source transformers-releases failed: SourceFetchError: transformers-releases: GitHub fetch failed",
+    "source vllm-releases failed: SourceFetchError: vllm-releases: GitHub fetch failed"
+  ],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 174,
+    "normalized": 174,
+    "filtered": 164,
+    "ai_candidates": 30,
+    "prompt_chars": 17088,
+    "estimated_input_tokens": 4272,
+    "failed_source_ids": [
+      "llama-cpp-releases",
+      "microsoft-research",
+      "transformers-releases",
+      "vllm-releases"
+    ],
+    "newly_auto_paused_source_ids": []
+  }
+}
