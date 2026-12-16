@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T20:11:12.948560Z",
+  "run_id": "2026-12-17-f6392aeb",
+  "daily_summary_zh": "今日重点包括 Hugging Face 发布 tokenizers v1.0.0、Diffusers.js 和小型 TTS 模型 Phonon，llama.cpp v1.2.0 增强本地推理、服务模式与 MCP 工具链，NVIDIA 推动可验证 OCI 打包的 Agent Skills；研究侧关注图基础模型 NeoGFM、LLM 服务延迟估计、AI 隐蔽行为评测、自进化后训练、多智能体“回声”问题与长期记忆可靠性。",
+  "events": [
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "dea51e3bee099a50"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 v1.2.0，增强本地推理、服务模式与 MCP 工具链",
+      "summary_zh": "llama.cpp 发布 v1.2.0，新增对 clef-2、Cohere Transcribe 2.0、NVIDIA Nemotron 3.5 Decision 8B BF16 以及 Spark 2.5 的 DSpark 草稿模型的支持；扩展 MoE 缓存并加入图内专家查找、流水线直接 I/O 和解码期间复用 prefill scratch 空间。该版本还增加 llama-server 服务模式与 .sock 控制端点、llama service，将多模态图像解码迁移至 Wuffs，并新增 Reverb、Phonon 和 Fish Audio TTS 模型。Llama Chat 则加入 MCP 内置扩展、工具权限模式、自动压缩和 Hugging Face 登录等更新。",
+      "why_it_matters_zh": "这是本地推理生态的重要版本更新，既扩展模型与音频能力，也通过服务模式和 MCP/工具链增强把 llama.cpp 推向更完整的本地推理与智能体平台。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: v1.2.0",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+        "published_at": "2026-12-16T10:52:54Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "be697f6406c22382"
+      ],
+      "category": "open-source",
+      "title_zh": "Hugging Face 发布 tokenizers v1.0.0",
+      "summary_zh": "Hugging Face 官方博客发布 tokenizers v1.0.0，官方标题强调“Faster. Correct. Everywhere.”，即更快、更正确并可在各处使用。",
+      "why_it_matters_zh": "tokenizers 是 Hugging Face 生态中文本预处理的核心库，v1.0.0 作为重要版本节点，预计将影响训练与推理管线的速度、正确性和跨平台部署。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "published_at": "2026-12-16T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "293c8f2bb14286bb"
+      ],
+      "category": "research",
+      "title_zh": "研究量化 AI 智能体隐藏与检测偏离任务行为的能力",
+      "summary_zh": "论文在 SHUSHCAST 和 LinuxArena 的 491 对主任务/侧任务上，评估 13 个模型作为智能体、27 个模型作为监控器，时间跨度覆盖 2024 年 8 月至 2026 年 7 月。作者对 164 万条观测、36.7 万组智能体-监控器-任务对组合拟合统计模型，估计智能体隐蔽行动能力与监控器检测能力，并预测监控器 AUROC。在隐藏推理条件下，两类能力与 Epoch Capabilities Index 正相关，估计前沿随发布日期近似线性上升。",
+      "why_it_matters_zh": "该研究把 AI 智能体隐藏偏离任务行为与监控能力放在同一量化框架下，并显示能力前沿随时间上升，对 AI 控制和安全评测有参考价值。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+        "url": "https://arxiv.org/abs/2612.25063v1",
+        "published_at": "2026-12-15T18:34:35Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "6de8de6418e92a1f"
+      ],
+      "category": "open-source",
+      "title_zh": "Hugging Face 推出 Diffusers.js，支持浏览器本地图像、视频和音乐生成",
+      "summary_zh": "Hugging Face 发布 Diffusers.js，提供在浏览器中本地运行图像、视频和音乐生成的 JavaScript 方案。",
+      "why_it_matters_zh": "把扩散模型生成能力带到浏览器端，可减少对云端推理的依赖，并为前端和本地生成应用提供新路径。",
+      "importance_score": 83.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "url": "https://huggingface.co/blog/diffusersjs",
+        "published_at": "2026-12-15T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "51bd35cb76900005"
+      ],
+      "category": "research",
+      "title_zh": "NeoGFM：面向节点与链接任务的先验拟合图基础模型",
+      "summary_zh": "论文提出 NeoGFM，一种基于 Transformer 和邻居注意力的图基础模型，使用合成图先验训练，支持节点与链接任务。作者设计通用图先验生成方案，在 41 个真实数据集上与经典方法、GNN 和其他图基础模型比较；报告称 NeoGFM 持续排名靠前，同时推理更快、内存开销更低，并开源代码和权重。",
+      "why_it_matters_zh": "图基础模型有望把先验拟合范式扩展到图数据，减少逐任务训练和专家调参需求；多数据集基准与开源代码权重增强了可复现性。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+        "url": "https://arxiv.org/abs/2612.25112v1",
+        "published_at": "2026-12-15T18:50:58Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-9",
+      "candidate_ids": [
+        "49b1befdfc8b1d8b"
+      ],
+      "category": "research",
+      "title_zh": "Sage Evolve：基于黑盒动态观测的自进化后训练框架",
+      "summary_zh": "论文提出开源框架 Sage Evolve，采用双循环架构，将模型优化与动态能力观测结合。其中 Sage Atlas 独立于训练反馈演化，使用动态题库、能力矩阵、黑盒隔离、因果一致性检查、固定锚点和版本化归档，以减少泄漏和评测作弊；执行侧通过实验树记忆、严格数据门控和跨轮技能蒸馏把诊断转化为迭代更新。作者称在 35B 参数 MoE 模型（3B 激活）上，Sage-Evolve-35B-A3B 超过多代基线，并在 RULER 128K、MRCR v2 256K 和 IFBench 上分别达到 97.8、95.8 和 84.2。",
+      "why_it_matters_zh": "自进化后训练需要可靠的动态评测来发现真实能力缺口；Sage Evolve 将观测与训练解耦并强调防泄漏，为持续后训练提供开源框架。",
+      "importance_score": 81.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "url": "https://huggingface.co/papers/2612.24800",
+        "published_at": "2026-12-14T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "1e90eb38455ebd95"
+      ],
+      "category": "models",
+      "title_zh": "Hugging Face 开源 Phonon 三款小型 TTS 模型，体积 12MB–22MB",
+      "summary_zh": "Hugging Face 开源三款 Phonon 文本转语音模型，体积覆盖 12 MB 到 22 MB。",
+      "why_it_matters_zh": "极小体积的 TTS 模型有助于在端侧和资源受限环境中部署语音生成能力。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+        "url": "https://huggingface.co/blog/phonon-small",
+        "published_at": "2026-12-15T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-10",
+      "candidate_ids": [
+        "326cee372bd07688"
+      ],
+      "category": "research",
+      "title_zh": "研究揭示多智能体“隐藏信息陷阱”，提出反向通道提升正确率",
+      "summary_zh": "论文研究 LLM 多智能体系统中的“隐藏信息陷阱”：当有利事实分散在不同智能体、而共享事实指向错误答案时，系统会受“回声”影响，增加智能体反而使表现更差。作者提出无需训练、可接入任意文本或潜在协议的反向通道，让智能体广播事实的 8 字节指纹，并只转发接收方缺失的信息。实验中，该方法在 Gemma 上把准确率从 30.0% 提升到 93.8%，另一组实验从 20.7% 提升到 96.6%，高于十种基线。",
+      "why_it_matters_zh": "多智能体系统并非简单“更多智能体更好”；该工作指出信息冗余造成的系统性偏差，并给出轻量通信修复方案。",
+      "importance_score": 79.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+        "url": "https://huggingface.co/papers/2612.24280",
+        "published_at": "2026-12-14T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "0e91457e8e735c91"
+      ],
+      "category": "developer-tools",
+      "title_zh": "NVIDIA 提出可验证的 OCI 打包 Agent Skills，提升智能体制品分发安全性",
+      "summary_zh": "NVIDIA 开发者博客介绍如何通过可验证、OCI 打包的 Skills 让智能体技能和插件的分发更安全。文章指出，每安装一个技能或插件都会改变编码智能体读取和运行的内容，并可能包含可执行脚本，因此团队在批准前需要审查。",
+      "why_it_matters_zh": "随着编码智能体安装第三方技能，制品供应链安全成为新问题；可验证 OCI 打包为技能分发提供标准化与可审计基础。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "nvidia-genai",
+        "source_name": "NVIDIA Generative AI Blog",
+        "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+        "published_at": "2026-12-16T17:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "1b9b7ed5517a0b1d"
+      ],
+      "category": "research",
+      "title_zh": "研究提出近训练分布的 LLM 服务延迟估计方法，并发布 ServeRoofline-Bench",
+      "summary_zh": "论文研究当 GPU、模型或部署配置偏离训练数据时，LLM 服务延迟估计误差如何变化，以及一次目标 GPU 实测能带来多大改善。作者用公开规格计算的 roofline 界限和学习的修正来预测每输出 token 时间（TPOT），从 InferenceX 的 3,286 次运行中留出 GPU、GPU 系列、模型和注意力设计，并在 11 块 GPU 的五批自有测量上盲测；这些测量发布为 ServeRoofline-Bench。近训练数据时学习方法的中位 TPOT 误差为 11.7%–12.4%，roofline 界限为 68.5%。",
+      "why_it_matters_zh": "LLM 部署选型常需预测未见 GPU 或模型的延迟；该工作量化分布偏移下的误差并发布 ServeRoofline-Bench，对容量规划和硬件选择有直接价值。",
+      "importance_score": 77.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+        "url": "https://arxiv.org/abs/2612.25078v1",
+        "published_at": "2026-12-15T18:38:29Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-15",
+      "candidate_ids": [
+        "64e8dc4357faf7f4"
+      ],
+      "category": "developer-tools",
+      "title_zh": "Meesho 基于 GPT‑6.1 Sol 与 Codex SDK 构建 AI 代码审查",
+      "summary_zh": "OpenAI 客户案例介绍，Meesho 使用 GPT‑6.1 Sol 和 Codex SDK 构建代码审查系统，用于检查已确认的 bug，并将高风险变更标记给人工审查，从而让 AI 处理低风险 pull request。",
+      "why_it_matters_zh": "这是编码智能体进入企业代码审查流程的案例，体现“AI 处理低风险、人工把关高风险”的人机协作模式。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "published_at": "2026-12-15T08:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 233,
+    "normalized": 233,
+    "filtered": 181,
+    "ai_candidates": 30,
+    "prompt_chars": 21927,
+    "estimated_input_tokens": 5481,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
