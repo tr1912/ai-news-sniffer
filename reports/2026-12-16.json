@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:57:58.923965Z",
+  "run_id": "2026-12-16-847c5235",
+  "daily_summary_zh": "今日摘要聚焦 agentic RL 训练范式、长上下文记忆、科研智能体记忆、桌表基础模型与 AI 安全评估。重点包括 ArtRL 在线重写任务以缓解 RL 训练信号枯竭、SpillKV 以分层记忆实现 O(1) GPU 缓存、Sage Evolve 的黑盒动态自演化框架，以及 OpenAI 用 GPT-6 Cyber 评估 NGINX HTTP/2 漏洞。另有 SWE-Quant 量化金融编码基准、NVIDIA 与 IBM 的表格基础模型进展、Ash 边缘机器人仿真到真机部署，以及 OpenAI 关于企业 AI 采用差距的报告。",
+  "events": [
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "db931dd6cd2cab9f"
+      ],
+      "category": "models",
+      "title_zh": "OpenAI 用 GPT-6 Cyber 与动态 Weird Machine 编程评估 NGINX HTTP/2 漏洞",
+      "summary_zh": "OpenAI 介绍其使用 GPT-6 Cyber 和动态 weird machine programming 对 NGINX HTTP/2 漏洞进行评估；文中指出部分缺陷可能比此前认为的更可靠地被利用。",
+      "why_it_matters_zh": "这体现了前沿模型在漏洞发现与可利用性评估中的应用，也凸显 AI 安全能力带来的双用途风险。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "published_at": "2026-12-15T18:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "ca3a2fd60591f9fa"
+      ],
+      "category": "research",
+      "title_zh": "ArtRL：为 Agentic RL 在线自适应重写任务",
+      "summary_zh": "ArtRL 针对长程 agentic RL 中任务随策略提升而饱和或无解、导致学习信号缺失的问题，在任务无信号时让编码智能体读取 rollout，并重写任务指令、环境、参考解与验证器。其设计包括轨迹引导改写、两级任务记忆、解耦验证和异步任务刷新，以匹配策略能力并保持正确评分。",
+      "why_it_matters_zh": "若该方法有效，可缓解静态任务集导致的 RL 平台期，是 agentic RL 训练环境与数据自适应的重要方向。",
+      "importance_score": 71.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+        "url": "https://huggingface.co/papers/2612.21970",
+        "published_at": "2026-12-13T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "4a645bddec9d85f2"
+      ],
+      "category": "research",
+      "title_zh": "SpillKV：让混合循环-注意力 LLM 以 O(1) GPU 显存处理超长上下文",
+      "summary_zh": "SpillKV 为混合循环-注意力 LLM 设计四层记忆架构：近期 token、固定循环摘要、学习到的逐字片段，以及主机侧完整文本记录。通过冻结预填充阶段的强化学习和缓存状态线索，模型可判断记忆是否仍可用，并在需要时检索主机文本而无需重新计算前缀。在 Qwen3.5-9B 与 Qwen3.6-35B-A3B 上，报告了百万级 token 可恢复遗忘和选择性记忆增强长程智能体的结果。",
+      "why_it_matters_zh": "该方法试图打破 KV 缓存随上下文线性增长的显存瓶颈，对长程智能体和超长上下文推理具有实用价值。",
+      "importance_score": 69.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+        "url": "https://arxiv.org/abs/2612.24831v1",
+        "published_at": "2026-12-15T16:35:52Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "44aab54ba70be4c0"
+      ],
+      "category": "research",
+      "title_zh": "Sage Evolve：基于黑盒动态观测的自演化后训练框架",
+      "summary_zh": "Sage Evolve 1.0 是开源双循环框架，将模型优化与动态能力观测结合；其 Sage Atlas 评估组件独立于训练反馈演化，采用动态题库、能力矩阵、黑盒隔离、因果一致性检查和版本化归档，以减少泄漏与刷榜。应用于 35B MoE（3B 激活）模型后，Sage-Evolve-35B-A3B 在 RULER 128K 达 97.8、MRCR v2 256K 达 95.8。",
+      "why_it_matters_zh": "它把后训练从静态基准驱动转向动态能力缺口发现，可能提升自演化训练的抗过拟合与持续改进能力。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "url": "https://arxiv.org/abs/2612.24800v1",
+        "published_at": "2026-12-15T16:22:24Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "0e5cd0bd56a6d887"
+      ],
+      "category": "research",
+      "title_zh": "DiME：可记忆、可累积改进的生物医学 AI 智能体",
+      "summary_zh": "DiME（Distilled Memory Evolution）智能体将外部记忆与固定语言模型结合，使记忆随经验持续演化和蒸馏；无需重训练模型或正确答案标签即可改进。在 BioMysteryBench 的真实数据开放生物信息学问题上，基于 Claude Opus 5.5 的 DiME 智能体达到 85.6%，高于最佳榜单条目。",
+      "why_it_matters_zh": "它展示了无需微调、通过可演化记忆实现科学智能体持续学习的一条路径，对反馈延迟且噪声较大的科研场景尤为重要。",
+      "importance_score": 67.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+        "url": "https://arxiv.org/abs/2612.24873v1",
+        "published_at": "2026-12-15T16:54:03Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "d29280139782cd5d"
+      ],
+      "category": "models",
+      "title_zh": "NVIDIA 发布 Kumo-Labs 表格语言预测模型",
+      "summary_zh": "NVIDIA 在 Hugging Face 博客发布 Kumo-Labs 表格语言预测模型，将表格上下文学习引入 LLM。",
+      "why_it_matters_zh": "表格数据是企业数据的主要形态之一，该方向尝试让语言模型直接利用表格上下文，具有模型与产品落地价值。",
+      "importance_score": 66.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "published_at": "2026-12-15T18:00:53Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "ad2cdccffc88394e"
+      ],
+      "category": "research",
+      "title_zh": "SWE-Quant：真实量化金融任务上的编码智能体基准",
+      "summary_zh": "SWE-Quant 是基于 PR 的基准，包含 12 家机构量化仓库的 200 个 2026 年真实任务和 26,847 个可执行测试，采用离线 fail-closed 评分与审计契约。对 8 个模型家族的 19 个模型评测显示，最强前沿模型解决率仍低于 60%，且 72.0% 的失败来自静默的量化或回归违规，而一般软件工程错误仅占 9.7%。",
+      "why_it_matters_zh": "它揭示了编码智能体在量化金融场景中的“静默错误”可靠性缺口，为该类高风险代码智能体提供更贴近生产的评测。",
+      "importance_score": 65.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+        "url": "https://huggingface.co/papers/2612.21946",
+        "published_at": "2026-12-13T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-9",
+      "candidate_ids": [
+        "5439b453f4bf6a9b"
+      ],
+      "category": "open-source",
+      "title_zh": "Ash 在 8GB Jetson 上驱动真实机械臂，技能来自仿真学习",
+      "summary_zh": "Hugging Face 博客介绍 Ash 在 8GB Jetson 设备上驱动真实机械臂，相关技能在仿真中学习。",
+      "why_it_matters_zh": "这展示了仿真训练技能向低成本边缘设备真机部署的路径，对开源机器人与 sim-to-real 实践有参考价值。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "published_at": "2026-12-15T15:47:52Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-10",
+      "candidate_ids": [
+        "3988acf60ad24112"
+      ],
+      "category": "models",
+      "title_zh": "IBM Research 发布稳健且领域适配的表格基础模型研究",
+      "summary_zh": "IBM Research 在 Hugging Face 博客发布关于构建稳健且领域适配的表格基础模型的研究。",
+      "why_it_matters_zh": "表格基础模型是结构化数据 AI 的重要方向，稳健性与领域适配直接关系企业场景可用性。",
+      "importance_score": 60.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "published_at": "2026-12-15T15:13:08Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-11",
+      "candidate_ids": [
+        "54e56bd4c29a3577"
+      ],
+      "category": "business",
+      "title_zh": "OpenAI 报告：2026 年企业 AI 使用增长一倍以上，企业间差距扩大",
+      "summary_zh": "OpenAI 报告称，2026 年企业 AI 使用量增长一倍以上，智能体正在各行业扩散；报告同时强调前沿企业与普通企业之间的差距。",
+      "why_it_matters_zh": "该观察反映了企业 AI 从试点走向智能体化部署的趋势，也提示组织能力差距可能进一步拉大。",
+      "importance_score": 58.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "published_at": "2026-12-15T06:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 236,
+    "normalized": 236,
+    "filtered": 190,
+    "ai_candidates": 30,
+    "prompt_chars": 18065,
+    "estimated_input_tokens": 4516,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
