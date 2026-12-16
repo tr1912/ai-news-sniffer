@@ -1,9 +1,9 @@
 {
   "run_id": "2026-12-17-f6392aeb",
   "target_date": "2026-12-17",
-  "status": "published",
+  "status": "notified",
   "created_at": "2026-12-16T20:12:25.842705Z",
-  "updated_at": "2026-12-16T20:13:10.443732Z",
+  "updated_at": "2026-12-16T20:13:13.814429Z",
   "report_path": "reports/2026-12-17.json",
   "report_url": "https://www.happyxiao1435.top/ai-news-sniffer/2026/12/17/",
   "pending_fingerprints": [
@@ -38,6 +38,13 @@
     "f433218c8ba520ee8637aaf2756f6b12d0a2d66682e3f78b6af1cfffa27a1e01",
     "f6115746ce1b33452877c6bbc8dea660ea3c170a5d4450e94697883128dc749d"
   ],
-  "channel_results": [],
+  "channel_results": [
+    {
+      "channel_id": "meow",
+      "success": true,
+      "attempts": 1,
+      "error": null
+    }
+  ],
   "errors": []
 }
