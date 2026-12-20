@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:59:08.061591Z",
+  "run_id": "2026-12-20-e8faea28",
+  "daily_summary_zh": "今日高质量信息主要来自 OpenAI 官方发布与 arXiv 研究：OpenAI 推出支持全双工视频的 GPT-Live-1.2，并披露 Etched 推理加速、人类监督评估与 ChatGPT Intelligent UI 工程架构。开源与开发者侧，llama.cpp 更新 CUDA 量化路径。研究侧聚焦多轮 Agent 的 prefix-cache 抖动、代码语义判别、人机协作失配与 Agent 责任验证；产品与商业侧还包括 ChatGPT 营销插件及 Qodo 的模型效能案例。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "235822988d33a5f6"
+      ],
+      "category": "models",
+      "title_zh": "OpenAI 推出 GPT-Live-1.2，支持全双工视频",
+      "summary_zh": "OpenAI 推出 GPT-Live-1.2，将全双工视频能力带入 ChatGPT 和 OpenAI API；模型可在聆听和实时回应的同时看到用户分享的内容。",
+      "why_it_matters_zh": "实时多模态交互从轮流式走向全双工，是语音与视频 Agent 体验的重要产品节点。",
+      "importance_score": 90.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "published_at": "2026-12-18T08:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "c2abffe7231f706d"
+      ],
+      "category": "inference",
+      "title_zh": "OpenAI 模型在 Etched 芯片上加速推理",
+      "summary_zh": "OpenAI 表示其模型已在 Etched 芯片上加速推理；团队在 28 小时内构建并优化 Kimi-K3 内核，达到估计性能上限的 97%。",
+      "why_it_matters_zh": "展示模型与专用推理芯片协同优化的进展，并为推理成本与硬件多元化提供参考。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "From better models to faster inference with Etched",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "published_at": "2026-12-18T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "556a7ce0a4fb3830"
+      ],
+      "category": "research",
+      "title_zh": "OpenAI 衡量人类对 Agent 介导研究的监督",
+      "summary_zh": "OpenAI 发布研究，衡量人类对 Agent 介导的 AI 研究的监督，追踪 Codex 在设计实验时做出的决策，以及研究人员识别这些决策的频率。",
+      "why_it_matters_zh": "随着 Codex 等 Agent 参与研究流程，可识别性与监督机制成为安全部署的关键问题。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "published_at": "2026-12-18T11:30:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "a08319cc7c2a2880"
+      ],
+      "category": "research",
+      "title_zh": "arXiv 研究揭示多轮 Agent 推理中的 prefix-cache 抖动边界",
+      "summary_zh": "研究指出，多轮 LLM Agent 每轮重发增长上下文并依赖 GPU prefix cache；在 SGLang 与 vLLM 的 FCFS 调度下，超过全未命中吞吐后，短时 200 个会话冲击会触发持续缓存抖动。在达到该状态的运行中，中位会话延迟放大至少 20.8–35.4 倍，未缓存 prefill token 增至 9.5–25.9 倍。论文证明稳定性阈值等于全未命中容量，并讨论并发准入控制。",
+      "why_it_matters_zh": "为 Agent 服务容量规划和缓存准入策略提供稳定性边界，直接影响多轮推理的成本与尾延迟。",
+      "importance_score": 81.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+        "url": "https://arxiv.org/abs/2612.29390v1",
+        "published_at": "2026-12-17T18:50:32Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "cac8107d64c9be6c"
+      ],
+      "category": "products",
+      "title_zh": "OpenAI 披露 ChatGPT Intelligent UI 的工程架构",
+      "summary_zh": "OpenAI 介绍 ChatGPT Intelligent UI 的构建方式：采用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。",
+      "why_it_matters_zh": "揭示 ChatGPT 向结构化、可交互界面扩展的工程路径，影响产品交互与界面生成方式。",
+      "importance_score": 79.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "published_at": "2026-12-18T08:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "1b549d29505a7779"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13548，CUDA MMQ 支持 IQ2_XS 加载时重定量化",
+      "summary_zh": "llama.cpp 发布 b13548，CUDA MMQ 路径在加载时将 IQ2_XS 重定量化为 Q8_0，并补充相应字节排列说明；同时提供多平台构建产物。",
+      "why_it_matters_zh": "持续优化低比特量化模型在 CUDA 上的运行路径，对本地部署和量化推理工具链有直接价值。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13548",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
+        "published_at": "2026-12-20T14:22:49Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "cc147e70e35fbd0b"
+      ],
+      "category": "research",
+      "title_zh": "Google Research 介绍用于快速 AI 原型构建的 Model Specializer",
+      "summary_zh": "Google Research 介绍 Model Specializer，用于突破瓶颈、加速 AI 原型构建，文章归入健康与生物科学方向。",
+      "why_it_matters_zh": "聚焦快速 AI 原型构建，有助于加速健康与生物科学等垂直场景的实验迭代。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "google-research",
+        "source_name": "Google Research Blog",
+        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "published_at": "2026-12-18T16:53:57Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "77ab1d97e4968d5f"
+      ],
+      "category": "research",
+      "title_zh": "codeTLM 通过语义突变学习提升代码正确性判别",
+      "summary_zh": "论文提出 codeTLM，在冻结的 Qwen2.5-Coder-7B 上添加 40.2M 可训练参数，通过语义突变学习训练；在留出问题上，将同生成器的通过/失败判别准确率从 56.8%（冻结余弦）和 50.3%（单体温似然比）提升至 65.2%。",
+      "why_it_matters_zh": "以少量可训练参数和较低 GPU 时数提升代码正确性判别，为代码模型后训练与验证提供新思路。",
+      "importance_score": 73.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+        "url": "https://arxiv.org/abs/2612.29391v1",
+        "published_at": "2026-12-17T18:50:48Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-10",
+      "candidate_ids": [
+        "beef35a495be367e"
+      ],
+      "category": "research",
+      "title_zh": "论文形式化分析 Agentic AI 责任的外部验证边界",
+      "summary_zh": "论文将 Agent、用户和环境建模为结构因果模型，把忠诚与谨慎定义为干预分布属性，并分析外部验证者识别这些属性所需的条件；结论是即使数据无限，仅观察部署系统也不足以完成验证。",
+      "why_it_matters_zh": "为 Agent 责任与对齐的外部审计提供形式化边界，指出仅靠行为观测难以验证忠诚和谨慎。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+        "url": "https://arxiv.org/abs/2612.29395v1",
+        "published_at": "2026-12-17T18:51:12Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 200,
+    "normalized": 200,
+    "filtered": 139,
+    "ai_candidates": 30,
+    "prompt_chars": 11448,
+    "estimated_input_tokens": 2862,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
