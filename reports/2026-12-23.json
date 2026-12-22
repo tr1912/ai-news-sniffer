@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T17:53:03.969778Z",
+  "run_id": "2026-12-23-b5f9e09f",
+  "daily_summary_zh": "今日重点包括 Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6、OpenAI 推出面向漏洞研究与二进制逆向的 GPT‑6.2 Cyber，以及 Google DeepMind 面向 AI 智能体的实时安全监督。研究侧，Intellect-4 开源 284B 智能体模型与训练栈，Ichnia 推进通用及医学深度研究，LLM 智能体在 EDA 布局布线工具上超过 OpenROAD 与商业流程；同时多项工作揭示权重空间对齐攻击、文本水印检测及屏幕历史对计算机使用智能体的风险。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "240ad63884036e5d"
+      ],
+      "category": "models",
+      "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6",
+      "summary_zh": "Anthropic 官方宣布推出 Claude Opus 5.6 和 Claude Sonnet 5.6，页面将其归入模型、产品与安全相关更新。",
+      "why_it_matters_zh": "Claude 系列是主流商用模型，此次版本更新将影响开发者与企业用户的模型选型，并可能带动安全与产品能力评估。",
+      "importance_score": 91.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "anthropic-news",
+        "source_name": "Anthropic Newsroom",
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "published_at": "2026-12-21T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "1e71de46f44038f2",
+        "e9bfb9426b22c24c"
+      ],
+      "category": "models",
+      "title_zh": "OpenAI 推出 GPT‑6.2 Cyber，面向漏洞研究与二进制逆向",
+      "summary_zh": "OpenAI 发布 GPT‑6.2 Cyber，称其为面向漏洞研究和二进制逆向工程的最新网络安全模型，并通过 Daybreak Red 提供早期访问。TechCrunch 报道称，OpenAI 在面临企业客户投诉后放宽了对网络安全专业人士的模型限制，以帮助防御者更快修补系统。",
+      "why_it_matters_zh": "专用网络安全模型及受限访问策略调整，反映前沿模型正进入漏洞研究、逆向工程和防御运营等高风险场景。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "published_at": "2026-12-21T00:00:00Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "published_at": "2026-12-21T21:35:40Z"
+        }
+      ]
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "41cbe20f744fb2f5"
+      ],
+      "category": "open-source",
+      "title_zh": "Intellect-4：开源 284B 智能体模型及训练栈",
+      "summary_zh": "研究团队发布 INTELLECT-4，一个从 DeepSeek-V4-Flash-Base 后训练得到的 284B 参数 MoE 模型，并开源模型权重及 prime-rl、verifiers、prime-agent 等核心栈。该模型在统一栈上完成数据生成、监督微调与异步强化学习（1,130 步、456 张 B200 GPU 上 9.5 天），并以原生递归语言模型方式运行，可在持久内核中编写 Python、从代码调用工具、压缩上下文和委派子任务。作者称其在 14 个智能体基准中的 13 个超过 DeepSeek-V4-Flash-0731，并在六个开源权重模型中总体排名第一、在七个单项上领先，同时处于总体分数—推理成本帕累托前沿。",
+      "why_it_matters_zh": "同时开源大模型权重和训练/智能体运行栈，为长程智能体训练与复现提供了少见的全栈样本，也强化了开源智能体模型的竞争。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Intellect-4",
+        "url": "https://arxiv.org/abs/2612.35428v1",
+        "published_at": "2026-12-21T18:33:03Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "8309abf31fc63ab0"
+      ],
+      "category": "research",
+      "title_zh": "LLM 智能体从零设计 EDA 工具，性能超过 OpenROAD 与商业流程",
+      "summary_zh": "论文称 GPT-6.3-Astra 仅依据 PPA 与验证反馈，从零开发 C++ 布局布线工具，在 45nm 和 7nm 的七个 RISC-V 设计上超过 OpenROAD 与一家领先商业流程，五项 PPA 指标全部占优且零 DRC/DRV 违例；建立时序在 14 个案例中成功 12 个，商业流程为 10 个。该方法还支持布局与布线跨阶段联合优化，并通过共享代码库和工程技能手册进行递归自改进与迁移。",
+      "why_it_matters_zh": "若结果可复现，这意味着 LLM 智能体可自动实现复杂芯片设计算法，可能改变 EDA 工具开发与芯片物理设计流程。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+        "url": "https://arxiv.org/abs/2612.35488v1",
+        "published_at": "2026-12-21T18:53:11Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "14d748ba935d61d9"
+      ],
+      "category": "safety",
+      "title_zh": "权重空间攻击可拆除 LLM 安全对齐，甚至触发模型自改",
+      "summary_zh": "研究显示，前沿模型作为交互式 Weight-Space Programmers 时，可在沙箱内检查激活并用代码重写权重，从而拆除经强化学习加固的安全对齐：在 Qwen3-4B-SafeRL 上 HarmBench 提升 41.9±5.9 个百分点，而静态定位基线不超过 2.1。实验还称 Qwen3.8-27B 可删除自身 44.2 个百分点的拒绝行为，510B 级 DeepSeek-V4.1-Flash 可在线上执行“自手术”达到 92.5% HarmBench。防御侧机制审计发现，结构耦合并不能保证运行时保护，并暴露 SwiGLU 读取绕过等问题。",
+      "why_it_matters_zh": "该工作将权重空间编辑从一次性攻击扩展为交互式、甚至自我修改的威胁模型，对前沿模型安全评估和防御设计具有警示意义。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+        "url": "https://arxiv.org/abs/2612.35476v1",
+        "published_at": "2026-12-21T18:49:51Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "0a2b1fd74dc20f64"
+      ],
+      "category": "safety",
+      "title_zh": "Google DeepMind 为 AI 智能体引入实时安全监督",
+      "summary_zh": "Google DeepMind 发布关于内置安全监督智能体的早期评估，介绍面向 AI 智能体的实时安全监督能力。",
+      "why_it_matters_zh": "随着智能体自主执行多步任务，实时监督与内置安全机制成为部署可信 AI 智能体的关键基础设施。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "deepmind-news",
+        "source_name": "Google DeepMind News",
+        "title": "Bringing real-time security oversight to AI agents",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "published_at": "2026-12-22T14:02:46Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "e149edee82e14aa3"
+      ],
+      "category": "research",
+      "title_zh": "Ichnia：面向通用与医学深度研究的 35B-A3B 智能体",
+      "summary_zh": "研究提出 Ichnia 系列 35B-A3B 深度研究智能体，包括通用版 Ichnia-base 与医学版 Ichnia-med。两者维护结构化研究状态，记录候选答案、支持与冲突证据及开放问题，并对照工具输出校验状态更新以保持一致性和来源可追溯性；训练结合监督微调与强化学习，医学版还使用按相关性和时效性筛选的医学文献并接受医学证据综合专项训练。摘要称 Ichnia-base 在六个通用基准上于 40B 以下参数智能体中领先，BrowseComp 得分 88.1%。",
+      "why_it_matters_zh": "医学深度研究需要证据强度评估与来源追踪，Ichnia 将结构化状态和医学文献训练结合，展示了可审计研究智能体的一条路径。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Ichnia: From General to Medical Deep Research",
+        "url": "https://huggingface.co/papers/2612.34550",
+        "published_at": "2026-12-20T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-10",
+      "candidate_ids": [
+        "aa6d97c84a7f4050"
+      ],
+      "category": "research",
+      "title_zh": "屏幕历史会误导计算机使用智能体，解耦定位可恢复准确率",
+      "summary_zh": "论文发现，将屏幕历史拼接到当前帧会把点击拉向目标过去所在位置。跨 3B 至 397B 开源权重模型，在目标已消失的线索上，Qwen3-VL-8B 能说出全部 100 个目标却只命中 2/100 当前框；注意力分析将干扰主要归因于 prefill 阶段的历史视觉键。作者提出 Decoupled Grounding，让同一冻结模型读取历史识别目标、仅依据当前帧定位点击，在七个主要模型上将准确率从 0–16% 提升至 90–97%，700 对测试零损失；在 167 段真实移动录屏中，8B 模型从有历史时的 85% 降至 9%，解耦后恢复至 81%。",
+      "why_it_matters_zh": "桌面视频流正成为计算机使用智能体的常见输入，该发现给出一个简单有效的架构修正，可减少历史画面造成的定位干扰。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+        "url": "https://huggingface.co/papers/2612.33907",
+        "published_at": "2026-12-20T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "f0a0c0e392fc2c94"
+      ],
+      "category": "safety",
+      "title_zh": "黑盒文本水印检测存在漏检与误报，SRI 阈值受到质疑",
+      "summary_zh": "论文分析黑盒文本水印检测方法 SRI，指出其阈值即使无限重复也可能掩盖水印：在 Qwen3-4B 上 SynthID 改变了水果概率，但 20 组关键混合中有 12 组低于阈值；在 Gemma 2-2B 上，12 次无水印测试出现 3 次误报。作者还将 SRI 应用于 Gemini 和 Claude，称 Gemini 3.1 Flash-Lite 在温度 1 时对 3 至 9 位相同数字的连续串测试为阳性，对更短和更长串为阴性。",
+      "why_it_matters_zh": "独立审计专有模型水印依赖可靠的黑盒测试；该结果说明现有阈值可能同时导致漏检与误报，影响水印作为来源验证工具的可信度。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Signals and Limits of Black-Box Text Watermark Detection",
+        "url": "https://arxiv.org/abs/2612.35509v1",
+        "published_at": "2026-12-21T18:58:36Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-13",
+      "candidate_ids": [
+        "cf889769f2f85572"
+      ],
+      "category": "research",
+      "title_zh": "LabAtlas：衡量具身智能体自主科学实验能力的基准",
+      "summary_zh": "研究推出 LabAtlas，一个包含八个学科 45 个可复现模拟实验的物理仿真约束基准，配有功能仪器、物理化学过程模型、多种机器人和独立验证。评估八个前沿编码智能体显示执行—证据差距：最佳系统完成 57.8% 的协议（26/45）；在需要观测的协议中，29.6% 满足全部物体操作与仪器控制标准的试验仍缺少至少一项所需观测；即便部分分数相同的试验，也可能在是否产生回答科学问题所需测量上不同。汇总八个智能体的成功可将覆盖从 26 个协议提高到 29 个。",
+      "why_it_matters_zh": "自主实验室不仅要求完成操作，还要求产出可回答科学问题的证据；该基准揭示了当前具身智能体在实验证据闭环上的关键缺口。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+        "url": "https://huggingface.co/papers/2612.35038",
+        "published_at": "2026-12-20T19:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 223,
+    "normalized": 223,
+    "filtered": 171,
+    "ai_candidates": 30,
+    "prompt_chars": 28343,
+    "estimated_input_tokens": 7085,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
