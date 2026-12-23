@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T17:46:35.255784Z",
+  "run_id": "2026-12-24-81b02728",
+  "daily_summary_zh": "今日精选以智能体可靠性与效率为主线：编码智能体的安全推理与长程任务基准、MoE 多内存预算复用、多智能体 KV 缓存交接，以及 LLM 对科研方法选择和决策支持的影响。产品侧关注 OpenAI 将 GPT-6.3 Astra 用于金融版 ChatGPT，以及可编辑 AI 动画创作预览。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "6061db496c713c35"
+      ],
+      "category": "research",
+      "title_zh": "PurpAgent：把安全推理整合进编码智能体",
+      "summary_zh": "论文提出 PurpAgent Harness，将安全推理嵌入编码智能体的原始工作轨迹：先把仓库证据转化为明确的安全义务，再指导验证与修复。作者还用合成的编码与安全审查轨迹对模型做互监督微调，得到可同时承担编码和安全审查角色的 PurpAgent 27B。在 SusVibes 上，该框架在七个 LLM 后端上较 mini-SWE-agent 将功能与安全联合通过率（SecPass）提高 2.15-14.52 个百分点，同时总体保持或提升功能通过率（FuncPass）；同一框架内 PurpAgent 27B 达到 36.56% FuncPass 和 17.74% SecPass。",
+      "why_it_matters_zh": "将安全审查嵌入编码轨迹而非事后扫描，可能让智能体在有限执行预算内同时修复功能与安全问题；这对推广自动化软件工程很重要。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+        "url": "https://arxiv.org/abs/2612.37651v1",
+        "published_at": "2026-12-22T18:21:19Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "bd3e9da869f99d75"
+      ],
+      "category": "products",
+      "title_zh": "OpenAI 用 GPT-6.3 Astra 升级金融版 ChatGPT",
+      "summary_zh": "OpenAI 更新面向金融服务的 ChatGPT，接入 GPT-6.3 Astra，带来更强的金融推理、改进的金融搜索、公司筛选工具和扩展的金融数据。",
+      "why_it_matters_zh": "垂直金融产品接入新模型，显示前沿模型正通过专用工具和数据进入高价值专业工作流。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "published_at": "2026-12-22T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "f458fc05b4b47115"
+      ],
+      "category": "research",
+      "title_zh": "DeepSWE-Pro：编码智能体能否完成长程、相互依赖的需求",
+      "summary_zh": "DeepSWE-Pro 是面向长程软件工程的新基准，包含 94 个仓库、22 种编程语言的 227 个原创任务，重点考察相互依赖的需求。其流水线结合自动生成、人工审查和基于执行的验证，每个任务配有原始规格、专门执行环境和细粒度行为验证器，以区分“需求级完成”与“严格任务成功”。与 DeepSWE 相比，它的功能范围更广（8.95 对 6.98 个单位），依赖深度更高（5.17 对 2.98 个单位）。",
+      "why_it_matters_zh": "长程编码智能体常能通过多数功能检查却遗漏相互依赖的需求；该基准细粒度衡量需求完成度，有助于区分“能跑”与“真正完成任务”。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+        "url": "https://arxiv.org/abs/2612.37611v1",
+        "published_at": "2026-12-22T18:06:18Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "18c964e8f9729eed"
+      ],
+      "category": "research",
+      "title_zh": "研究称 LLM 已影响 ICLR 投稿的研究设计与方法选择",
+      "summary_zh": "论文提取 ICLR 2017-2027 全部约 10 万篇投稿的研究构想，追踪研究者工具箱的演变。研究发现，Holm correction 等数十年历史的统计技术在 2027 年出现与智能体 harness 类似的陡增；2027 年有 30% 的工具无法追溯到近期推广论文，作者认为这提示可能由 LLM 推荐。28 个无近期来源的工具在其中 10% 使用它们的论文里是核心贡献。",
+      "why_it_matters_zh": "这对科研评价与方法多样性有直接影响：如果模型普遍推荐某些统计工具，方法选择可能被模型偏好同质化；需要追踪方法来源和模型影响。",
+      "importance_score": 83.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+        "url": "https://arxiv.org/abs/2612.37726v1",
+        "published_at": "2026-12-22T18:55:53Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "6d2a76f0b75a7d87"
+      ],
+      "category": "products",
+      "title_zh": "OpenAI 预览面向艺术家的可编辑 AI 动画创作",
+      "summary_zh": "OpenAI 发布“Animating worlds”预览，展示艺术家如何用 AI 创建并细化完全可编辑的动画。",
+      "why_it_matters_zh": "如果可编辑动画成为产品能力，AI 视频将从一次性生成走向可迭代的创作流程，利好专业内容制作。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "openai-news",
+        "source_name": "OpenAI Newsroom",
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "published_at": "2026-12-23T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "0b1b453e7ed3e3de"
+      ],
+      "category": "research",
+      "title_zh": "Nested-MoE：用一个预训练 MoE 覆盖多档内存预算",
+      "summary_zh": "Nested-MoE 是两阶段框架，将单个预训练 MoE 适配为跨内存预算严格嵌套的完整专家子模型族。第一阶段通过重新校准的专家反向排序，在保留推理闭合的同时跨内存边界移除完整专家；第二阶段用验证器保护的联合蒸馏训练成对子模型，并在较小子模型通过验证时阻断较大子模型在重叠路由专家上的直接权重梯度。论文称在七个多模态 MoE 骨干（Qwen、GLM、DeepSeek）和九个基准上取得更高平均准确率。",
+      "why_it_matters_zh": "一个预训练 MoE 可服务多个内存预算，减少为不同预算重复训练和存储多份模型的需求；对 MoE 在不同硬件上的部署有实用意义。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "url": "https://arxiv.org/abs/2612.37744v1",
+        "published_at": "2026-12-22T18:59:11Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "62a693b02cf58c17"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13665：优化 sm_80 上的 CUDA 批处理选择",
+      "summary_zh": "llama.cpp 发布 b13665。ggml-cuda 在 sm_80 上根据 ne11 分析改用 cuBLAS 替代 MMQ，并以按量化类型设置的 MMQ 批处理上限取代统一的 ne11>=256 阈值：IQ2_XS/IQ2_S/TQ1_0 为 192，Q2_0/Q4_0/Q4_1/Q5_0/Q5_1/Q3_K/Q4_K/IQ1_S/IQ4_XS/IQ4_NL/TQ2_0 为 384，Q1_0 为 512，其余为 256。上限来自从 BF16 量化的 llama-bench pp 扫描。",
+      "why_it_matters_zh": "这类底层调度优化可影响本地 LLM 推理的 CUDA 内核选择与批处理性能，对使用 llama.cpp 的本地部署有直接意义。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13665",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13665",
+        "published_at": "2026-12-23T16:13:34Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-11",
+      "candidate_ids": [
+        "97d83044c1983f8e"
+      ],
+      "category": "research",
+      "title_zh": "研究：在 LLM 决策支持中，情境信息比提示技巧更重要",
+      "summary_zh": "一项完全交叉实验让三个前沿 LLM（2026 年 4 月版本）在三种角色框架、两种情境上下文水平和三种提示技术下回答 20 个专家验证的运营决策场景，共 1,080 条建议按 PrOACT 决策过程质量 0-5 分盲评，25% 双编码。场景差异解释 28% 的方差，高于所有提示与模型选择的 17%；增加约 95 个情境细节词提升 0.77 分，链式思维指令提升 0.44 分（差 0.33，95% CI [0.14,0.52]），并在 19/20 个场景提高均值。丰富简报加普通指令优于基础简报加逐步推理（3.09 对 2.79）。",
+      "why_it_matters_zh": "对管理决策支持而言，补齐情境信息可能比堆叠提示技巧更有效；这为上下文工程和模型选型的优先级提供了实验证据。",
+      "importance_score": 75.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+        "url": "https://huggingface.co/papers/2612.36623",
+        "published_at": "2026-12-21T19:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 222,
+    "normalized": 222,
+    "filtered": 179,
+    "ai_candidates": 30,
+    "prompt_chars": 23649,
+    "estimated_input_tokens": 5912,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
