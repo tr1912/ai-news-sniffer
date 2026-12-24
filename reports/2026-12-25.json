@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T17:35:47.474114Z",
+  "run_id": "2026-12-25-c230c834",
+  "daily_summary_zh": "今日可核验事件集中在智能体系统、流式全模态交互、空间记忆与评测方法，覆盖长时程编排、安全保障、通信效率、研究能力度量和基准泄漏等方向。",
+  "events": [
+    {
+      "id": "event-agent-venus",
+      "candidate_ids": [
+        "7002689b8329308f"
+      ],
+      "category": "models",
+      "title_zh": "Agent-Venus：面向高效智能体的能力—安全前沿",
+      "summary_zh": "论文提出 Agent-Venus 系列本质安全 MoE 智能体（125BA6B 与 35BA3B），覆盖多种 agentic 领域及执行/内容安全；用 tri-engine 递归自我改进循环联合演化可验证环境、执行 harness 和处理审计监督，并通过反事实控制训练风险与授权边界。方法采用三阶段后训练和 256K 上下文多模态栈，覆盖 20 个能力基准。",
+      "why_it_matters_zh": "它尝试在紧凑模型规模上同时推进能力与执行安全，回应安全对齐可能带来的过度拒绝和能力回退问题，对可部署 agent 模型设计有参考意义。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "url": "https://huggingface.co/papers/2612.39625",
+        "published_at": "2026-12-22T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-session-master-kit",
+      "candidate_ids": [
+        "7db0509c3e427e1e"
+      ],
+      "category": "developer-tools",
+      "title_zh": "Session Master Kit：让自主智能体跨会话长期运行的开源协调套件",
+      "summary_zh": "论文发布开源协调套件 Session Master Kit，用一个长期主会话负责规划与评审、多个提供商的 worker 执行修改、一个人做最终决策；任务和问答写入 append-only ledger，并可通过 hook 在交接说明过期时阻止上下文压缩。开发者报告在四个项目中使用，快照时 1,498 项任务完成 1,409 项；两个记录周期中主会话单请求平均上下文从约 380k 降至 185k tokens。",
+      "why_it_matters_zh": "它针对长时程 coding agent 的上下文膨胀与跨会话状态丢失问题，给出可审计的持久化、分层上下文和模型分层方案，对 agent 基础设施有直接参考价值。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+        "url": "https://arxiv.org/abs/2612.39690v1",
+        "published_at": "2026-12-23T18:30:34Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-memor-spatial-memory",
+      "candidate_ids": [
+        "5f93c9f6e78730de"
+      ],
+      "category": "models",
+      "title_zh": "Memor：面向空间智能的可扩展灵活记忆解码",
+      "summary_zh": "论文提出 Memor，让不同空间任务通过各自查询读取同一份 latent scene memory，查询可包括 3D 点、相机射线、语言和带噪 token。相同权重可离线或在线构建记忆；6B 参数时在离线/在线前馈重建上最准确，并在最多 2,048 个视角上无需 bundle adjustment 匹配或超过 SfM。冻结主干后只训练任务解码器，在 4D 跟踪、3D 语言定位、机器人导航和静态/动态新视角合成上可比或优于专用方法；作者表示将发布模型、基准和训练配方。",
+      "why_it_matters_zh": "它把多种空间智能任务统一到共享几何/姿态预训练记忆，并以小规模任务解码器迁移，可能降低机器人、3D 理解和生成任务的重复建模成本。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+        "url": "https://huggingface.co/papers/2612.38632",
+        "published_at": "2026-12-22T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-imagining-streaming-omni",
+      "candidate_ids": [
+        "b2234aa818c0d223"
+      ],
+      "category": "models",
+      "title_zh": "Imagining：用纯文本训练流式全模态交互模型",
+      "summary_zh": "论文提出 Imagining 方法：训练时让模型根据连续文本描述“想象”多模态流，每个 chunk 配对目标回复或静默标记；推理时移除该指令，直接处理真实视频和音频。作者用 36,000 段纯文本对话微调 Qwen3-Omni 的语言组件，将其转为流式全模态交互模型；在六个基准中的五个上优于四个开源 SOIM。",
+      "why_it_matters_zh": "该方法试图绕开稀缺的音视频交互标注数据，为流式 omni 模型的“何时回复/保持静默”训练提供可扩展路径。",
+      "importance_score": 79.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+        "url": "https://huggingface.co/papers/2612.38500",
+        "published_at": "2026-12-22T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-researchtree",
+      "candidate_ids": [
+        "1aa3211499d33de8"
+      ],
+      "category": "research",
+      "title_zh": "ResearchTree：测量语言模型的研究地平线",
+      "summary_zh": "论文提出 ResearchTree，把研究论文转化为从主要结果到原子步骤的自包含问题树，模型独立回答每个问题，评委依据论文推导评分。研究地平线定义为模型期望得分降到一半时的问题规模（原子步骤数）；在 40 篇近期理论论文和十个模型上，最强模型几乎能解出每个原子步骤，但恢复整篇论文的比例低得多。研究地平线从不足一步到约 30 步不等，且不同领域差异数倍；三个最新前沿版本的地平线约每四个月翻倍，deficit 约每八个月减半。",
+      "why_it_matters_zh": "它提供了分解式、可比较的研究能力度量，避免只看单步解题或整篇论文通过率，有助于跟踪模型在真实科研工作流中的进展。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+        "url": "https://arxiv.org/abs/2612.39702v1",
+        "published_at": "2026-12-23T18:35:56Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-video-editing-coding",
+      "candidate_ids": [
+        "5ce4c3487523bacf"
+      ],
+      "category": "developer-tools",
+      "title_zh": "把视频编辑变成 3D 场景代码：面向编码智能体的两循环编辑流程",
+      "summary_zh": "论文提出将视频编辑从像素/潜空间转向可执行的 3D 场景程序：重建 agent 先把源视频提升为可复用的 3D 场景程序，编辑 agent 在内部循环中快速测试、细化场景代码并按需编辑首帧，外部循环根据编辑指令评估生成视频并用视觉反馈继续修订。该方法无需视频编辑训练，目标是支持视角变化、物理约束编辑和多指令编辑，并让错误更可检查。",
+      "why_it_matters_zh": "它把视频编辑接口对齐到现代 LLM coding agent 的原生语言，展示了用程序化 3D 场景降低长时程编辑与可解释性难度的新范式。",
+      "importance_score": 77.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+        "url": "https://huggingface.co/papers/2612.39604",
+        "published_at": "2026-12-22T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-elpac-agent-communication",
+      "candidate_ids": [
+        "fa3cd0225d4f36a3"
+      ],
+      "category": "research",
+      "title_zh": "ELPAC：学习高效的智能体语言协议",
+      "summary_zh": "论文提出轻量框架 ELPAC，从发送方输出长度、接收方处理负担和特定架构的解码效率三个维度优化 agent 间通信。通过课程式反思优化，在不更新模型参数的情况下跨多个任务学习人类可读协议；在五个通信密集任务和五种模型配置上，平均减少 64% 输出 token，同时保持总体任务表现。消融显示接收方推理反馈可改善跨任务泛化或 token 效率，具体取决于模型。",
+      "why_it_matters_zh": "多智能体系统的通信冗余直接转化为推理成本；ELPAC 把协议学习与解码架构效率结合，为降低 agent 协作开销提供了可复用思路。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+        "url": "https://arxiv.org/abs/2612.39676v1",
+        "published_at": "2026-12-23T18:26:43Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-wsdm-community-notes",
+      "candidate_ids": [
+        "0ad7c9c427b2f833"
+      ],
+      "category": "research",
+      "title_zh": "WSDM Cup：面向 Community Notes 的写作智能体",
+      "summary_zh": "论文/竞赛介绍 WSDM Cup “Writing Agents for Community Notes”，关注 AI 笔记写作智能体如何研究潜在误导性帖子、生成带支持链接的笔记并接受社区评分。摘要称，在 X 上展示 Helpful 笔记的帖子中，64% 包含 AI 撰写的 Helpful 笔记，其中 48% 没有人类提案；当存在人类提案时，只有 31% 的此类帖子包含 AI Helpful 笔记。竞赛鼓励研究制约 AI 笔记写作的根本挑战。",
+      "why_it_matters_zh": "众包事实核查正被生成式 AI 规模化改写；该竞赛把研究重点放在证据检索、视角多样性和人机笔记竞争等实际瓶颈上。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "WSDM Cup: Writing Agents for Community Notes",
+        "url": "https://arxiv.org/abs/2612.39668v1",
+        "published_at": "2026-12-23T18:20:43Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [
+    "source llama-cpp-releases failed: SourceFetchError: llama-cpp-releases: GitHub fetch failed",
+    "source transformers-releases failed: SourceFetchError: transformers-releases: GitHub fetch failed",
+    "source vllm-releases failed: SourceFetchError: vllm-releases: GitHub fetch failed"
+  ],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 177,
+    "normalized": 177,
+    "filtered": 170,
+    "ai_candidates": 30,
+    "prompt_chars": 22103,
+    "estimated_input_tokens": 5525,
+    "failed_source_ids": [
+      "llama-cpp-releases",
+      "transformers-releases",
+      "vllm-releases"
+    ],
+    "newly_auto_paused_source_ids": []
+  }
+}
