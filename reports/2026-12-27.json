@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T16:47:36.005611Z",
+  "run_id": "2026-12-27-5bd1ec5b",
+  "daily_summary_zh": "今日入选内容以研究论文和开源推理更新为主。多智能体系统在长期数学研究上取得两项可验证进展：Ramulus 解决平面 Delaunay 三角剖分最坏伸缩因子的长期开放问题，AI 智能体系统给出有限群自同构塔定理的完整 Lean 形式化证明；机器人领域受控对比显示 WAM 在多数任务上优于 VLA；编码代理回归修复、LLM 评判偏差审计、医学异常病例理解与多目标提示优化等研究值得关注；llama.cpp 发布 MoE 主机驻留与 SYCL 推理优化更新。",
+  "events": [
+    {
+      "id": "event-ramulus-multi-agent-research",
+      "candidate_ids": [
+        "21178dff7792ed85"
+      ],
+      "category": "research",
+      "title_zh": "Ramulus 多智能体系统解决近四十年开放的 Delaunay 三角剖分伸缩因子问题",
+      "summary_zh": "Ramulus 用普通程序维护研究主张树，使研究可跨代理、跨研究周期延续。该系统确定平面 Delaunay 三角剖分的最坏情况伸缩因子精确值为 1.5934986...，此前已知下界为 1.5932、上界为 1.5949；论文给出两种证明路径，其中一种经两个研究周期完成。",
+      "why_it_matters_zh": "它展示多智能体系统在长期、开放式数学研究中的持续积累与问题闭环能力，而不仅是单次长会话中的局部推理。",
+      "importance_score": 93.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+        "url": "https://arxiv.org/abs/2612.41435v1",
+        "published_at": "2026-12-24T18:57:07Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-finite-group-lean-proof",
+      "candidate_ids": [
+        "583e26fa141e9342"
+      ],
+      "category": "research",
+      "title_zh": "AI 智能体系统给出有限群自同构塔定理的完整 Lean 形式化证明",
+      "summary_zh": "论文证明：有限群 G 的迭代自同构塔若周期则必为常数，从而否定 Simon Thomas 的提问；核心是有限 p 群的两个不等式。该论证由 AI 智能体系统发现，并产出该定理的完整 Lean 形式化证明，附录描述了实现过程。",
+      "why_it_matters_zh": "这是 AI 代理与形式化验证结合用于纯数学发现和可信证明的标志性案例，增强了自动数学研究的可验证性。",
+      "importance_score": 90.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+        "url": "https://arxiv.org/abs/2612.41408v1",
+        "published_at": "2026-12-24T18:43:56Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-wam-vs-vla-controlled-comparison",
+      "candidate_ids": [
+        "e82d308cbfb06063"
+      ],
+      "category": "research",
+      "title_zh": "受控对比显示 WAM 在多数机器人任务上优于 VLA",
+      "summary_zh": "研究使用 Qwen3-VL-8B 与 Wan2.2-TI2V-5B 两个规模相近的预训练骨干，配合相同设计的 638M 流匹配动作专家，在相同机器人示范和训练计划下训练 Q-VLA 与 W-WAM。W-WAM 在 LIBERO、RoboTwin、RoboCasa 的 114 项任务中胜 62 项、平 20 项，三个基准总体成功率均更高；在 LIBERO-Plus 与 LIBERO-Pro 扰动下分别胜 29/40 和 32/40；四个真实任务标准试验完成率为 78% 对 72%。",
+      "why_it_matters_zh": "该研究控制骨干与数据差异，更清晰地检验世界动作模型与 VLA 路线，对机器人基础模型选型有参考价值。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "url": "https://arxiv.org/abs/2612.41454v1",
+        "published_at": "2026-12-24T18:59:52Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-coding-agent-regression-recovery",
+      "candidate_ids": [
+        "f415db8a98cafdd3"
+      ],
+      "category": "developer-tools",
+      "title_zh": "新基准揭示编码代理在“部分成功”后修复回归仍很困难",
+      "summary_zh": "论文提出 Patch-Conditioned Regression Recovery，要求代理修复已引入的回归且不撤销目标修复；构建 Repair-the-Repair 基准，包含来自 43 个 SWE-bench 议题、经行为验证的 67 个部分成功状态。三个模型家族、两种恢复条件下 Recovery@1 仅为 11.9% 至 23.9%；模型更常保留目标修复但未解决回归。显式说明两项恢复义务可提高回归修复，但对目标保持等影响复杂。",
+      "why_it_matters_zh": "编码代理评估正从“是否最终解决”转向部分成功后的纠错恢复，这是更贴近实际开发可靠性的关键指标。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+        "url": "https://arxiv.org/abs/2612.41320v1",
+        "published_at": "2026-12-24T17:46:25Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-llama-cpp-releases",
+      "candidate_ids": [
+        "e57af68c50cd6bbe",
+        "5de7f1b981142fe5"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布新版本，优化 MoE 主机驻留与 SYCL 内核",
+      "summary_zh": "llama.cpp 发布 b13698 与 b13721。b13698 在 GPU 卸载且 MoE 路由专家驻留主机内存时，跳过启动阶段的整文件 mmap 预取，避免专家在 llama_moe_cache 初始化前被 fault 入页表；b13721 为 Panther Lake 与 Wildcat Lake 启用 SYCL XMX ESIMD 内核。",
+      "why_it_matters_zh": "这是本地与混合推理栈的持续底层优化，可降低 MoE 模型启动和内存管理开销，并扩展 Intel 新平台的加速支持。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13698",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13698",
+        "published_at": "2026-12-24T18:41:59Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "llama-cpp-releases",
+          "source_name": "llama.cpp Releases",
+          "title": "llama.cpp Releases: b13721",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+          "published_at": "2026-12-26T09:58:49Z"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 172,
+    "normalized": 172,
+    "filtered": 127,
+    "ai_candidates": 30,
+    "prompt_chars": 17562,
+    "estimated_input_tokens": 4390,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
