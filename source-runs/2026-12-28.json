@@ -1,0 +1,832 @@
+{
+  "enabled_source_ids": [
+    "openai-news",
+    "anthropic-news",
+    "deepmind-news",
+    "google-research",
+    "microsoft-research",
+    "nvidia-genai",
+    "huggingface-blog",
+    "deepseek-updates",
+    "kimi-platform-blog",
+    "arxiv-ai",
+    "hf-daily-papers",
+    "vllm-releases",
+    "transformers-releases",
+    "llama-cpp-releases",
+    "36kr",
+    "mit-tech-review-ai",
+    "infoq-cn",
+    "qbitai",
+    "techcrunch-ai",
+    "hacker-news"
+  ],
+  "fetched_count": 116,
+  "normalized_count": 116,
+  "filtered_count": 86,
+  "budgeted": {
+    "articles": [
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "url": "https://www.qbitai.com/2026/12/519715.html",
+        "published_at": "2026-12-26T11:41:30Z",
+        "fetched_at": "2026-12-27T17:17:58.604834Z",
+        "language": "unknown",
+        "excerpt": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "量子位的朋友们",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "5c312ef90da48823",
+        "canonical_url": "https://www.qbitai.com/2026/12/519715.html",
+        "normalized_title": "蚂蚁百灵发布 ling 3 3 flash 参数规模不变 智能水平登顶开源 flash 模型榜",
+        "fingerprint": "5c312ef90da488231d9d67aae8aa659c33a241a4884436d64bcc8bdc5a7c621b",
+        "rule_score": 61.0
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-27T11:00:00Z",
+        "fetched_at": "2026-12-27T17:17:56.132133Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "作者： Claudio Masolo",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "c1a9bb2875bbc4bc",
+        "canonical_url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+        "normalized_title": "cloudsmith 发布面向智能体技能治理的 ai 技能注册表",
+        "fingerprint": "c1a9bb2875bbc4bc183fa8edd68bbc546c997a883bea4afa469a528591ee890e",
+        "rule_score": 57.1
+      },
+      {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "source_group": "research",
+        "independence_group": "llama-cpp-releases",
+        "title": "llama.cpp Releases: b13733",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+        "published_at": "2026-12-27T14:53:51Z",
+        "fetched_at": "2026-12-27T17:17:52.643893Z",
+        "language": "unknown",
+        "excerpt": "<details open>\n\nllama : opt-in BF16 activations (`--act-type bf16`) (#33975)\n\n* llama : build the reserve graph in graph_build_reserve, without the scheduler\n\n* llama : add type_act for BF16 activations, used for llama when the devices support it\n\n* llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32\n\n* common : add --act-type\n\n* llama-bench : add -at, --act-type\n\n* llama : qwen35 MTP head in F32 with d2t, BF16 + F32 expert sum in qwen35moe\n\n* llama : BF16 activations for qwen4exp, with the gated delta net, the QSA selection and PLE in F32\n\n* llama : BF16 for the gated delta net layers of qwen35, qwen35moe and qwen4exp, with the gates and the state in F32\n\n* llama : BF16 activations review fixes (device check, host weights, log once, nextn cast, compare script)\n\n* llama : put the BF16 operand first in one llama-graph helper (build_add_act, build_mul_act)\n\n* llama : put the BF16 operand first in the residual adds of llama, qwen35 and qwen35moe\n\n* llama : attention gate through build_mul_act, tag comment on qwen4exp_to_type\n\n* llama : F32 gate and up matmuls instead of casts when an FFN weight needs F32 activations\n\n* llama : no cast of the embeddings w",
+        "categories": [
+          "open-source",
+          "inference"
+        ],
+        "author": "github-actions[bot]",
+        "upstream_urls": [],
+        "raw_metadata": {
+          "release_id": 499664213
+        },
+        "id": "f6f96a0f42b0a466",
+        "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+        "normalized_title": "llama cpp releases b13733",
+        "fingerprint": "f6f96a0f42b0a46655d712c180b377608c68d309f5a1432f06ac425c19590b18",
+        "rule_score": 54.48975
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "url": "https://www.qbitai.com/2026/12/519778.html",
+        "published_at": "2026-12-27T04:32:38Z",
+        "fetched_at": "2026-12-27T17:17:58.604801Z",
+        "language": "unknown",
+        "excerpt": "神经网络只是通向AGI的「脚手架」吗？",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "衡宇",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "9f3d959a45a8b6ca",
+        "canonical_url": "https://www.qbitai.com/2026/12/519778.html",
+        "normalized_title": "237行纯代码干翻神经网络 openai翁家翌颠覆ai圈 常识",
+        "fingerprint": "9f3d959a45a8b6ca83aef2ebec42cd12b648f11fa8e89b9c0da6ef6f8e362548",
+        "rule_score": 54.454388888888886
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+        "url": "https://www.qbitai.com/2026/12/519757.html",
+        "published_at": "2026-12-27T02:15:14Z",
+        "fetched_at": "2026-12-27T17:17:58.604818Z",
+        "language": "unknown",
+        "excerpt": "张量的欧几里得几何",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "衡宇",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "63f53bfbbbc7dc42",
+        "canonical_url": "https://www.qbitai.com/2026/12/519757.html",
+        "normalized_title": "原来openai找到了数学猜想的万能钥匙",
+        "fingerprint": "63f53bfbbbc7dc4217c49bf8eeb189bb10acb22226daaa954db125105515d2c8",
+        "rule_score": 54.22538888888889
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+        "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-27T20:26:01Z",
+        "fetched_at": "2026-12-27T17:17:56.132055Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "飞野",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "d73167d0d82d5aeb",
+        "canonical_url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq",
+        "normalized_title": "openai内部怎么用智能体 一次狂删3万行代码 却有一件事死活不敢放手",
+        "fingerprint": "d73167d0d82d5aebee233acebfdfd5d8182f6db81389f1b3126adb5541718e9c",
+        "rule_score": 54.04336111111111
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+        "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-27T20:21:43Z",
+        "fetched_at": "2026-12-27T17:17:56.132123Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "飞野",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "98dba8459ae7e10c",
+        "canonical_url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
+        "normalized_title": "openai 内部 17 个智能体办了场仙侠婚礼 官方公布失控调查报告",
+        "fingerprint": "98dba8459ae7e10c264983800af0422c34ae07ce582e2c12255262cefc4f323a",
+        "rule_score": 54.03619444444445
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-27T10:00:00Z",
+        "fetched_at": "2026-12-27T17:17:56.132141Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "作者： Adwait Arun Sathe, Saurabh Yergattikar",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "80235cd90f85350b",
+        "canonical_url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+        "normalized_title": "ai agent 查订单为何要看完整客户档案 mcp 服务器的默认返回机制 正在放大隐私泄露风险",
+        "fingerprint": "80235cd90f85350b1f27069e0bdcb4bd108eca2fa0aa2df9cf6d8f263fc7d8bf",
+        "rule_score": 53.0
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "OpenAI要办学校了，年薪270万招六边形校长",
+        "url": "https://www.qbitai.com/2026/12/519708.html",
+        "published_at": "2026-12-26T06:43:31Z",
+        "fetched_at": "2026-12-27T17:17:58.604841Z",
+        "language": "unknown",
+        "excerpt": "OpenAI要办学校了。",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "henry",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "bcafd83f7708bd5c",
+        "canonical_url": "https://www.qbitai.com/2026/12/519708.html",
+        "normalized_title": "openai要办学校了 年薪270万招六边形校长",
+        "fingerprint": "bcafd83f7708bd5c13692ed56712b5a04ecd97243bfab0f7fecf8925c83b6701",
+        "rule_score": 53.0
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+        "url": "https://www.qbitai.com/2026/12/519693.html",
+        "published_at": "2026-12-26T06:40:41Z",
+        "fetched_at": "2026-12-27T17:17:58.604849Z",
+        "language": "unknown",
+        "excerpt": "AI的数据供给，也要拼工业化",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "henry",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "0cb18998a18832db",
+        "canonical_url": "https://www.qbitai.com/2026/12/519693.html",
+        "normalized_title": "下一代agent想要打开世界的大门 得需要这把钥匙",
+        "fingerprint": "0cb18998a18832db059a428505fe0cc6a2810a7299c5f3f7027a802f8cb82594",
+        "rule_score": 53.0
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+        "url": "https://www.qbitai.com/2026/12/519794.html",
+        "published_at": "2026-12-27T04:35:02Z",
+        "fetched_at": "2026-12-27T17:17:58.604748Z",
+        "language": "unknown",
+        "excerpt": "AI正式进入许愿创作时代",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "衡宇",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "15a770b901191ed7",
+        "canonical_url": "https://www.qbitai.com/2026/12/519794.html",
+        "normalized_title": "模幻2026 鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+        "fingerprint": "15a770b901191ed77ced4c2c7345afde30a7b47c25a8ce7345d4ffe7f698ead0",
+        "rule_score": 50.45838888888889
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+        "url": "https://www.qbitai.com/2026/12/519770.html",
+        "published_at": "2026-12-27T02:20:08Z",
+        "fetched_at": "2026-12-27T17:17:58.604810Z",
+        "language": "unknown",
+        "excerpt": "终极目标是亲手下架Claude Code",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "衡宇",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "4f56ad051388c551",
+        "canonical_url": "https://www.qbitai.com/2026/12/519770.html",
+        "normalized_title": "暴论 claude code之父 多agent没涌现 rag不如纯文本 好框架都在狂删harness",
+        "fingerprint": "4f56ad051388c551716de181a729e6f4ab2994bd88e457d0d582fda3682196a0",
+        "rule_score": 50.233555555555554
+      },
+      {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "source_group": "media",
+        "independence_group": "qbitai",
+        "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+        "url": "https://www.qbitai.com/2026/12/519737.html",
+        "published_at": "2026-12-26T13:50:45Z",
+        "fetched_at": "2026-12-27T17:17:58.604826Z",
+        "language": "unknown",
+        "excerpt": "一场AI之外的创业潮，已悄然展开",
+        "categories": [
+          "models",
+          "products",
+          "business"
+        ],
+        "author": "梦瑶",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "8d0c357a6654d01a",
+        "canonical_url": "https://www.qbitai.com/2026/12/519737.html",
+        "normalized_title": "旧时代密码告危 量子计算创业投资已经抢起来了",
+        "fingerprint": "8d0c357a6654d01a48df6f741723cb9427a13eda8398cb4f50fa6ecd86fcef90",
+        "rule_score": 49.0
+      },
+      {
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_group": "media",
+        "independence_group": "techcrunch-ai",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "published_at": "2026-12-26T21:30:32Z",
+        "fetched_at": "2026-12-27T17:17:58.670888Z",
+        "language": "unknown",
+        "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "categories": [
+          "business",
+          "products"
+        ],
+        "author": "Anthony Ha",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "27e3d72d2bc8ff99",
+        "canonical_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "normalized_title": "north korean crypto hacks are reportedly powered by ai and social engineering",
+        "fingerprint": "27e3d72d2bc8ff990bd3496874d42aa4fca359600a5061a829467a327097e84f",
+        "rule_score": 44.75088888888889
+      },
+      {
+        "source_id": "techcrunch-ai",
+        "source_name": "TechCrunch AI",
+        "source_group": "media",
+        "independence_group": "techcrunch-ai",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "published_at": "2026-12-26T18:25:12Z",
+        "fetched_at": "2026-12-27T17:17:58.670943Z",
+        "language": "unknown",
+        "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "categories": [
+          "business",
+          "products"
+        ],
+        "author": "Anthony Ha",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "26032fbe217b8a37",
+        "canonical_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+        "normalized_title": "study finds ai chatbots abandon safe medical advice when users push back",
+        "fingerprint": "26032fbe217b8a373de5c0cd943a197524b7c272acd3286e3d341e6a606afa24",
+        "rule_score": 44.442
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-26T11:00:00Z",
+        "fetched_at": "2026-12-27T17:17:56.132163Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "作者：Daniel Curtis",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "76d2887640ccb621",
+        "canonical_url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
+        "normalized_title": "pixel 一款用于开发可在终端内运行的像素级精准图形化应用的 react 工具包",
+        "fingerprint": "76d2887640ccb621a00fa529394b99f4806150fcf55888cde06ab3d1aa728b80",
+        "rule_score": 43.0
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+        "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-25T17:53:17Z",
+        "fetched_at": "2026-12-27T17:17:56.132191Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "王玮",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "1d94555f9263e41b",
+        "canonical_url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB",
+        "normalized_title": "37 万人每天用 quick 亚马逊真的变快了吗",
+        "fingerprint": "1d94555f9263e41b91eb74efcdc53b9ec3c02a421b76226ec29a1c66293030c5",
+        "rule_score": 43.0
+      },
+      {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "source_group": "media",
+        "independence_group": "infoq-cn",
+        "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
+        "url": "https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-25T16:00:00Z",
+        "fetched_at": "2026-12-27T17:17:56.132225Z",
+        "language": "unknown",
+        "excerpt": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+        "categories": [
+          "developer-tools",
+          "products",
+          "business"
+        ],
+        "author": "极客时间企业版",
+        "upstream_urls": [],
+        "raw_metadata": {},
+        "id": "fa256c4d0f16bffa",
+        "canonical_url": "https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv",
+        "normalized_title": "场景挖出来了 下一步怎么变成能用的软件 从一句业务想法到跑通一个工作台 下",
+        "fingerprint": "fa256c4d0f16bffaf93a5e468f6c3c7814c3383343a7c5c651423c13a7d16862",
+        "rule_score": 43.0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "AI's Next Big Thing Is a Silicon Valley Secret",
+        "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy",
+        "published_at": "2026-12-27T15:11:11Z",
+        "fetched_at": "2026-12-27T17:18:04.215311Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "seanoconnor60",
+        "upstream_urls": [
+          "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy"
+        ],
+        "raw_metadata": {
+          "hn_id": 51074622,
+          "score": 6
+        },
+        "id": "c3765adee6b2118a",
+        "canonical_url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy",
+        "normalized_title": "ai s next big thing is a silicon valley secret",
+        "fingerprint": "c3765adee6b2118a54df3505282e0f8d83478d202a05824acce2b31af4387b88",
+        "rule_score": 39.51863888888889
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "published_at": "2026-12-27T13:29:24Z",
+        "fetched_at": "2026-12-27T17:17:58.951458Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "acossta",
+        "upstream_urls": [
+          "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        ],
+        "raw_metadata": {
+          "hn_id": 51073598,
+          "score": 135
+        },
+        "id": "342f2118db0f0d57",
+        "canonical_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "normalized_title": "nvidia s ai chips use 6 9 of world euv capacity up from 1 in 2023",
+        "fingerprint": "342f2118db0f0d57e19fbd3dba2346b0d91e6b0734abca0eec0733016daa251e",
+        "rule_score": 39.349
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "published_at": "2026-12-27T09:16:39Z",
+        "fetched_at": "2026-12-27T17:17:59.506521Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "DeepLogin",
+        "upstream_urls": [
+          "https://www.nippon.com/en/articles/-/58275"
+        ],
+        "raw_metadata": {
+          "hn_id": 51072023,
+          "score": 347
+        },
+        "id": "45461bb40ebf6dd0",
+        "canonical_url": "https://www.nippon.com/en/articles/-/58275",
+        "normalized_title": "japan s word of the year is gyurareru a term for losing your job to ai",
+        "fingerprint": "45461bb40ebf6dd0415abca0dc38d7c899d7869a10fb5beb1b97ce9e91d858e3",
+        "rule_score": 38.92775
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+        "published_at": "2026-12-27T09:10:31Z",
+        "fetched_at": "2026-12-27T17:18:05.140077Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "VorpalWay",
+        "upstream_urls": [
+          "https://www.youtube.com/watch?v=ILOnf8ZRgcY"
+        ],
+        "raw_metadata": {
+          "hn_id": 51071978,
+          "score": 25
+        },
+        "id": "96ec7e4470e9c959",
+        "canonical_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+        "normalized_title": "playstation s new policy allows ai training on player data and no opt out video",
+        "fingerprint": "96ec7e4470e9c959faa74d3f1caf959e177a74a2c574d1a3e31fb0ccc9d5b527",
+        "rule_score": 38.91752777777778
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "published_at": "2026-12-27T04:46:00Z",
+        "fetched_at": "2026-12-27T17:17:59.968943Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "peter_d_sherman",
+        "upstream_urls": [
+          "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        ],
+        "raw_metadata": {
+          "hn_id": 51070459,
+          "score": 107
+        },
+        "id": "e1a690e0055e0046",
+        "canonical_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "normalized_title": "intel gpu d270 software ready for evolving ai models",
+        "fingerprint": "e1a690e0055e00461c9677817090cac32f4ad4dc8aaebea0644e23c4202d386b",
+        "rule_score": 38.47666666666667
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "OSAI Defense",
+        "url": "https://osaidefense.org/",
+        "published_at": "2026-12-27T04:16:32Z",
+        "fetched_at": "2026-12-27T17:18:01.420713Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "simonpure",
+        "upstream_urls": [
+          "https://osaidefense.org/"
+        ],
+        "raw_metadata": {
+          "hn_id": 51070257,
+          "score": 154
+        },
+        "id": "fffb818709347a54",
+        "canonical_url": "https://osaidefense.org/",
+        "normalized_title": "osai defense",
+        "fingerprint": "fffb818709347a54a068ae5efa2b4fe3e26c786ee2099ee72b8b23b50912e14d",
+        "rule_score": 38.42755555555556
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+        "url": "https://github.com/MuhammadSadiyev/zllm",
+        "published_at": "2026-12-26T20:11:08Z",
+        "fetched_at": "2026-12-27T17:18:04.374118Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "xabarquti",
+        "upstream_urls": [
+          "https://github.com/MuhammadSadiyev/zllm"
+        ],
+        "raw_metadata": {
+          "hn_id": 51066020,
+          "score": 28
+        },
+        "id": "62c2e5ff2d152071",
+        "canonical_url": "https://github.com/MuhammadSadiyev/zllm",
+        "normalized_title": "zllm cpu gpu and nvme acceleration primitives for local llms apache 2 0",
+        "fingerprint": "62c2e5ff2d152071f7588e452e313c15444f4453f6bddc89c4b01795d9b1db43",
+        "rule_score": 37.61855555555555
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "published_at": "2026-12-26T17:35:31Z",
+        "fetched_at": "2026-12-27T17:18:00.740023Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "acossta",
+        "upstream_urls": [
+          "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+        ],
+        "raw_metadata": {
+          "hn_id": 51063954,
+          "score": 212
+        },
+        "id": "17793380ff264747",
+        "canonical_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "normalized_title": "proxmox ve flaw lets container console users run commands as root on the host",
+        "fingerprint": "17793380ff2647476c032e080e526c415b1e862f146943fc9307ba33ce2028d3",
+        "rule_score": 37.35919444444444
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "published_at": "2026-12-26T16:19:19Z",
+        "fetched_at": "2026-12-27T17:18:00.178353Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "ksec",
+        "upstream_urls": [
+          "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        ],
+        "raw_metadata": {
+          "hn_id": 51062875,
+          "score": 1131
+        },
+        "id": "7d80dadcd59c5d61",
+        "canonical_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "normalized_title": "frontier ai arrives in laptop sized open models approximately 11 months later",
+        "fingerprint": "7d80dadcd59c5d6194be748b9f01bc581e87b2ab263eedf5de49c4798022bdbe",
+        "rule_score": 37.232194444444445
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "published_at": "2026-12-26T06:21:09Z",
+        "fetched_at": "2026-12-27T17:18:04.163721Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "surprisetalk",
+        "upstream_urls": [
+          "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+        ],
+        "raw_metadata": {
+          "hn_id": 51058031,
+          "score": 215
+        },
+        "id": "f69b6b4de71f5316",
+        "canonical_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "normalized_title": "abandonment of safe medical advice by llms under patient resistance",
+        "fingerprint": "f69b6b4de71f5316a484918a841d7b4b6510d6e0f814f9cb740e8f92072da926",
+        "rule_score": 37.0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+        "published_at": "2026-12-26T06:07:48Z",
+        "fetched_at": "2026-12-27T17:18:00.503653Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "geox",
+        "upstream_urls": [
+          "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+        ],
+        "raw_metadata": {
+          "hn_id": 51057952,
+          "score": 260
+        },
+        "id": "1cb0c070fbb426fd",
+        "canonical_url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece",
+        "normalized_title": "pebble mosaic found at the school where aristotle taught alexander the great",
+        "fingerprint": "1cb0c070fbb426fd89f5c5ee160742acda8357d8d0ae0aca13a6adcb83a28d05",
+        "rule_score": 37.0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "source_group": "community",
+        "independence_group": "hacker-news",
+        "title": "CosyAI: Cooperative Self-Hosting",
+        "url": "https://cosyai.org/cooperative-self-hosting/",
+        "published_at": "2026-12-25T19:23:56Z",
+        "fetched_at": "2026-12-27T17:18:01.678859Z",
+        "language": "unknown",
+        "excerpt": "",
+        "categories": [
+          "products",
+          "developer-tools"
+        ],
+        "author": "layer8",
+        "upstream_urls": [
+          "https://cosyai.org/cooperative-self-hosting/"
+        ],
+        "raw_metadata": {
+          "hn_id": 51052870,
+          "score": 156
+        },
+        "id": "f3c7e41aa81c1e89",
+        "canonical_url": "https://cosyai.org/cooperative-self-hosting",
+        "normalized_title": "cosyai cooperative self hosting",
+        "fingerprint": "f3c7e41aa81c1e89f7d7fe79ae9dda5a4ea06a92338c6ab0e54a34e2083ee88f",
+        "rule_score": 37.0
+      }
+    ],
+    "prompt_chars": 4805,
+    "estimated_input_tokens": 1201
+  },
+  "failures": {},
+  "newly_auto_paused_source_ids": []
+}

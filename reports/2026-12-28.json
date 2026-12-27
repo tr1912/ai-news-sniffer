@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T17:17:38.943709Z",
+  "run_id": "2026-12-28-d4aad9c2",
+  "daily_summary_zh": "今日AI领域动态：llama.cpp 发布 b13733：新增可选 BF16 激活支持。",
+  "events": [
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "f6f96a0f42b0a466"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13733：新增可选 BF16 激活支持",
+      "summary_zh": "llama.cpp 发布 b13733 版本，新增可选的 BF16 激活（--act-type bf16），覆盖 llama、qwen35/qwen35moe、qwen4exp 等模型路径，其中 gated delta net、门控与状态、部分矩阵乘与专家汇总等保持 F32；common 与 llama-bench 同步增加 --act-type / -at 参数。",
+      "why_it_matters_zh": "BF16 激活属于本地推理栈的关键底层优化，可在支持的设备上降低显存占用和带宽压力，同时通过对精度敏感层保持 F32 来控制质量损失，直接影响端侧与本地部署的性能上限。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13733",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+        "published_at": "2026-12-27T14:53:51Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 116,
+    "normalized": 116,
+    "filtered": 86,
+    "ai_candidates": 30,
+    "prompt_chars": 4805,
+    "estimated_input_tokens": 1201,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
