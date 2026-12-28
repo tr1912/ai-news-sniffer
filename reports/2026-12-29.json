@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T21:24:23.131444Z",
+  "run_id": "2026-12-29-ce4c25f6",
+  "daily_summary_zh": "今日AI领域动态：谷歌为 Gemini 增加密码分析安全护栏，限制相关能力滥用；360 披露“打金”攻击并发布金融行业 AI 安全防护方案；llama.cpp 发布 b13760：CUDA 量化 MoE MMQ 流水线优化。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "061b4951a97eb3b8",
+        "331983c0f06e49bf",
+        "5e66d1d8bd35c145"
+      ],
+      "category": "models",
+      "title_zh": "谷歌为 Gemini 增加密码分析安全护栏，限制相关能力滥用",
+      "summary_zh": "Google DeepMind 官方博客称，已为 Gemini 增加专门的密码分析安全防护，防止模型被用于削弱密码学。TechCrunch 报道谷歌确认加装护栏；量子位称 Gemini 对触碰相关红线的数学/密码分析请求会直接拒答。",
+      "why_it_matters_zh": "前沿模型的密码分析能力具有明显双用途风险。谷歌主动限制能力而非仅依赖输出过滤，反映了头部模型厂商在安全治理与能力开放之间的取舍，也可能影响安全研究和开发者使用。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "deepmind-news",
+        "source_name": "Google DeepMind News",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "published_at": "2026-12-27T14:50:31Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "published_at": "2026-12-27T19:32:22Z"
+        },
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+          "url": "https://www.qbitai.com/2026/12/519945.html",
+          "published_at": "2026-12-28T07:32:44Z"
+        }
+      ]
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "6c7fa0e42f50b807",
+        "4faddaa821070698"
+      ],
+      "category": "business",
+      "title_zh": "360 披露“打金”攻击并发布金融行业 AI 安全防护方案",
+      "summary_zh": "量子位报道，360 首次起底“打金”攻击，并发布金融行业专项 AI 安全防护方案，称企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。TechCrunch 报道亚太地区年终处于高网络安全警戒，疑似 AI 辅助攻击波及中国支付行业，并伴随多起数据泄露。",
+      "why_it_matters_zh": "AI 辅助攻击正在压缩金融企业的检测与响应窗口。支付和金融基础设施是高价值目标，此类攻击披露与专项防护方案将推动金融行业加快部署 AI 安全监测、应急处置和供应链审计能力。",
+      "importance_score": 72.0,
+      "confirmation_status": "cross_confirmed",
+      "primary_source": {
+        "source_id": "qbitai",
+        "source_name": "量子位",
+        "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+        "url": "https://www.qbitai.com/2026/12/519893.html",
+        "published_at": "2026-12-28T03:59:39Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "published_at": "2026-12-27T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "83a21d982cc08c08"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13760：CUDA 量化 MoE MMQ 流水线优化",
+      "summary_zh": "llama.cpp 发布 b13760，更新重点包括 CUDA 上量化 MoE 的 MMQ 流水线优化（PR #34310），并同步提供 macOS/iOS、Linux 等平台构建产物。",
+      "why_it_matters_zh": "MoE 模型在本地和边缘部署中越来越常见，CUDA 量化推理优化可提升开源模型在消费级与工作站 GPU 上的吞吐和部署效率，对本地推理生态具有直接价值。",
+      "importance_score": 64.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13760",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
+        "published_at": "2026-12-28T20:46:08Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 141,
+    "normalized": 141,
+    "filtered": 104,
+    "ai_candidates": 30,
+    "prompt_chars": 5413,
+    "estimated_input_tokens": 1353,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
