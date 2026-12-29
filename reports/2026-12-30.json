@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T18:38:05.923532Z",
+  "run_id": "2026-12-30-c9c92bf1",
+  "daily_summary_zh": "今日研究进展集中在三条主线：一是实时全双工语音对话模型开源化，LLaDA3.0-Live 与 OMNIVIA 分别给出 MoE Thinker+流式 Talker 的完整方案，支持打断、附和与语音克隆；二是推理与长上下文优化，FastRSI 面向生产引擎做秒级代际重建，LEND 与 DSparse 分别用目标模型注意力头读取 KV 缓存来支撑百万级上下文的并行投机解码；三是 Agent 安全与可审计性，AgentBounds 指出依赖 Agent 自选证据的运行时防护存在系统性漏放，RL Can Be Unscrambled 则展示了从权重检查点还原真实奖励信号的可行路径。此外 CUDA 到昇腾的自动内核迁移基准 C2A-Kernel-Bench 反映出算力适配正成为可量化评测对象。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "4865eb4431d30095"
+      ],
+      "category": "models",
+      "title_zh": "LLaDA3.0-Live：开源实时全双工语音对话模型",
+      "summary_zh": "论文介绍 LLaDA3.0-Live，一个开源的全双工语音到语音模型，由流式音频编码器、7.9B 参数 MoE 语言主干 Thinker（激活 1.3B）与流式音频解码器 Talker 组成。模型将感知、生成与委派对齐在统一因果时间轴上，可处理停顿、附和与打断；对搜索、电脑操作等 Agent 类委派任务，模型把对话与后台执行、信息整合解耦。为降低延迟，Thinker 在同一主干上联合优化自回归与块扩散目标以实现自投机解码，Talker 首帧延迟约 10ms，并可控制韵律、情绪、方言与副语言特征。论文报告其在 Artificial Analysis Intelligence Index 对话动态基准上得分 94.3（600ms 打断、990ms 恢复延迟），Full-Duplex-Bench v3 得分 53，流式语音合成质量超过 GPT-Realtime-2。",
+      "why_it_matters_zh": "全双工语音交互长期受限于延迟、打断处理与对话中调用外部能力的耦合。LLaDA3.0-Live 把 MoE 思考主干与流式说话器分开、再用自投机解码压缩延迟，是开源社区在实时语音 Agent 方向上较完整的工程与评测样本，也为“边聊边委派后台任务”的产品形态提供了参考实现。",
+      "importance_score": 88.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "url": "https://huggingface.co/papers/2612.44721",
+        "published_at": "2026-12-27T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "de720c69c76b5328"
+      ],
+      "category": "inference",
+      "title_zh": "FastRSI：不改生产推理引擎的闭环自优化系统",
+      "summary_zh": "论文提出 FastRSI，一个面向未修改生产推理引擎的可插拔闭环优化系统，通过五方法适配器接入、无需 fork。其运行时替换的是引擎代际（调度器、内存池与已捕获 CUDA 图）而非 worker 进程，基于常驻 worker、通信器与权重重建引擎代，在 SGLang 压测套件上耗时 4.4–8.8 秒，在 511GB MoE 上为 13.6–30.2 秒；不兼容的修改则走 worker-group 替换路径，配合预 CUDA 暂存与权重库复用。系统内部性能模型 RevaFX 在虚拟时钟上重放引擎未修改的 Python 调度器，用 FX 容量检查与候选排序替代吞吐否决；被提升的产物再由全新上游进程认证。",
+      "why_it_matters_zh": "推理引擎的内核、调度器与显存池调优通常要付出分钟级冷启动和权重重载代价，限制了编码 Agent 的试验次数。FastRSI 把“改引擎—验证—回滚”的时间压到秒级并保持上游兼容，若能落地，将显著改变推理服务的自动化调优与持续迭代方式。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+        "url": "https://arxiv.org/abs/2612.45300v1",
+        "published_at": "2026-12-28T18:20:44Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "97028ab95073e959"
+      ],
+      "category": "research",
+      "title_zh": "AgentBounds：防止 Agent 越权操作，证据不能由 Agent 自己挑",
+      "summary_zh": "论文研究 LLM Agent 的“越界动作”问题，即工具调用在能力层面被允许、却违反任务级授权约束，可能由对抗操纵或自发越权引起。作者指出，若策略防护依赖 Agent 自行选取的证据，证据不完整或选择性呈现时，即便规则写得正确也可能放行未授权操作，并从“授权可观测性”角度做了实证测量。提出的 AgentBounds 是模型无关、不含 LLM 的入侵检测与防护系统，结合独立证据获取、以任务为条件的授权判断与不确定性感知的执行策略。在确认性研究中，正常客户会话里有 36% 的退款调用属于未授权；在 286 组配对意图上，依赖 Agent 自选证据的 ToolGuard 风格防护，其不安全放行比例比 AgentBounds 高 13.3 个百分点（95% CI 7.6–19.6）。",
+      "why_it_matters_zh": "Agent 上生产后的主要风险之一不是模型不会调工具，而是调了不该调的工具。该工作把“谁来证明这次调用被授权”变成可测量的问题，说明仅靠 Agent 自述上下文做护栏存在结构性盲区，对支付、退款、运维等高风险工具链的安全设计有直接借鉴意义。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+        "url": "https://arxiv.org/abs/2612.45306v1",
+        "published_at": "2026-12-28T18:23:32Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "90249556e4d7f1a0"
+      ],
+      "category": "models",
+      "title_zh": "OMNIVIA：开源俄语全模态实时全双工对话系统",
+      "summary_zh": "技术报告介绍 OMNIVIA，一个开源的实时全双工全模态（omni-modal）对话系统。系统采用串联式架构：外部语言模型作为 Thinker 负责准备回答、分析视频流或调用外部工具，3B 参数的全双工语音模型 Talker 则继续与用户交互，可同时听与说、用简短附和维持对话，并以 80ms 控制步长响应打断。该设计使助手在不重新训练语音模型的前提下扩展智力能力，并支持从音频样本进行声音克隆。训练 Talker 时构建了两套大规模数据流水线，分别用于标注自然对话与合成带附和、打断的全双工对话；对话动态优化采用基于 GRPO 的强化学习方法与帧级奖励分配，提升了主动倾听准确率并缩短打断响应时间，另结合 INT8 量化与流式推理优化。",
+      "why_it_matters_zh": "与需要联合训练的单体语音大模型相比，串联式 Thinker/Talker 把“聪明”和“实时”两个约束解耦，降低了升级语言能力的成本。该报告同时开源系统与技术路径，为俄语及多语种实时语音助手提供了可复现的替代方案。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "OMNIVIA Technical Report",
+        "url": "https://huggingface.co/papers/2612.45296",
+        "published_at": "2026-12-27T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "0fb225a2cbd3e5e2"
+      ],
+      "category": "inference",
+      "title_zh": "LEND：百万级上下文投机解码只需目标模型一组注意力头",
+      "summary_zh": "论文观察到，目标模型已经读完整段输入，其某一组注意力头可以在生成时替起草器“阅读”：从 4K 到 1M token，这组头主要关注包含答案的句子。据此提出的 LEND（learn near, borrow far）让起草层只关注最近 token，并通过冻结的上述注意力头副本读取目标模型的 KV 缓存来借用远距上下文。DFlash、DSpark 等并行起草器的训练流程保持不变，只需以该组头作为远距读取器、KV 缓存保持固定大小，仅在最长 4K token 输入上训练的模型即可处理最长 1M 的输入。在 Qwen3.5-4B 上，LendSpark 在 32K–1M 的 20 个长输入集合上平均每步接受 4.91 个 token，对比 DSpark 的 1.87 与长上下文训练版本的 3.73，在约 1M 时仍有 3.97–4.31。",
+      "why_it_matters_zh": "长上下文投机解码通常要么付出长上下文训练成本，要么在滑动窗口下丢掉关键远程证据。LEND 复用目标模型已有 KV 与少量注意力头，实现“短训练、长推理”和固定缓存占用，对降低长文档与长代码场景的推理成本具有实用价值。",
+      "importance_score": 74.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+        "url": "https://huggingface.co/papers/2612.45079",
+        "published_at": "2026-12-27T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "322f2c63fe68faf8"
+      ],
+      "category": "research",
+      "title_zh": "C2A-Kernel-Bench：CUDA 到昇腾的内核持续演化基准",
+      "summary_zh": "论文提出 C2A-Kernel-Bench，用于评测跨架构内核迁移中的“持续内核演化”能力。基准包含 115 个真实任务，Agent 从上游 CUDA 或 Triton 源码出发，迁移并在华为昇腾 910B3 NPU 上优化内核。作者指出，从 NVIDIA 的统一 SIMT 执行模型转向达芬奇架构的解耦矩阵与向量流水线、显式片上内存管理与跨流水线同步，需要深度算法重构而非语法翻译；该基准以可测量的迁移时间、正确性与加速比，考察 Agent 在时间约束下依据硬件反馈持续改进优化策略的能力。",
+      "why_it_matters_zh": "国产算力适配的瓶颈常在于内核层而非框架层。把 CUDA→昇腾迁移做成带客观指标的基准，使编码 Agent 的能力评估从“能否生成代码”走向“能否在目标硬件上迭代到可用性能”，也给出了衡量国产算力软件生态成熟度的量化抓手。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+        "url": "https://huggingface.co/papers/2612.44332",
+        "published_at": "2026-12-27T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "5e5f824eead7dd2e"
+      ],
+      "category": "inference",
+      "title_zh": "DSparse：用目标模型 KV 缓存做稀疏检索的长上下文并行投机解码",
+      "summary_zh": "论文针对并行投机起草器在长序列下的隐状态缓存与注意力开销问题。作者发现目标模型中少量注意力头会优先关注那些后续 token 与即将生成续写相匹配的位置，且该信号在起草开始前即可获得。据此提出的 DSparse 在局部隐状态条件之外，从目标模型已有的 KV 缓存中做稀疏检索：离线选出四个注意力头定位连续 KV 片段，并将检索到的 key 的旋转位置与即将起草的槽位对齐，使每个起草层同时关注局部上下文与每轮至多 32 条检索条目。在三个目标模型上，DSparse 相比 DFlash 2 将贪心平均接受长度提升 14.9%–21.2%，单请求解码加速 11.5%–19.2%（在六个长上下文集合上取平均）。",
+      "why_it_matters_zh": "并行投机解码在长上下文下受限于起草器对历史的访问方式：全量缓存太贵，滑动窗口又会漏掉重复出现的前文段落。DSparse 以极少注意力头加少量检索条目换取远距信息，属于低改造成本的推理提速路线。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.45354v1",
+        "published_at": "2026-12-28T18:48:13Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-8",
+      "candidate_ids": [
+        "ee60c1ac0107a8bd"
+      ],
+      "category": "research",
+      "title_zh": "RoPE-Filter：用频率带选择增益筛选长上下文训练数据",
+      "summary_zh": "论文提出频率带选择增益（FSG）这一按距离分辨的度量，用于量化各 RoPE 频带在给定相对距离上区分被关注 key 与其他 key 的贡献。在多个 LLM 上，作者发现低频带在长距离上持续呈现主导性 FSG，且低频活跃区与高频区的分界线可近似由 RoPE 配置与距离尺度预测。基于此提出的 RoPE-Filter，在长程交互中仅削弱注意力 logits 的低频贡献，并以相对原始结果的预测损伤程度来进行长上下文数据选择；论文认为该做法可替代单纯加长训练序列的数据构造方式。",
+      "why_it_matters_zh": "上下文窗口扩展的瓶颈已从“能不能跑长序列”转向“训练数据是否真有长程依赖”。该工作把 RoPE 频带行为与数据筛选直接挂钩，为长上下文继续预训练提供了一种低成本、模型可解释的取样判据。",
+      "importance_score": 66.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+        "url": "https://arxiv.org/abs/2612.45342v1",
+        "published_at": "2026-12-28T18:43:22Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-13",
+      "candidate_ids": [
+        "f5d83e779e478c1c",
+        "c22198e06c53e267"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 连续发布：新增 K-EXAONE 的 MTP 支持与 jinja loop.changed",
+      "summary_zh": "llama.cpp 发布 b13799 与 b13805 两个版本：b13799 为 K-EXAONE 模型新增 MTP（多 token 预测）支持；b13805 在 jinja 模板支持中加入 loop.changed 并附测试。版本照例提供 macOS Apple Silicon、iOS XCFramework、Linux x64/arm64 与 s390x 等预编译包，其中 macOS arm64 的 KleidiAI 构建处于禁用状态。",
+      "why_it_matters_zh": "llama.cpp 是本地与边缘推理的重要开源基座，MTP 支持意味着新的模型族可以在消费级硬件上获得推测解码式加速，模板引擎补齐 loop.changed 也减少自定义聊天模板的兼容性问题。这类合入对开源推理生态是渐进但覆盖面广的改进。",
+      "importance_score": 57.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13799",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799",
+        "published_at": "2026-12-29T11:36:00Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "llama-cpp-releases",
+          "source_name": "llama.cpp Releases",
+          "title": "llama.cpp Releases: b13805",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
+          "published_at": "2026-12-29T16:46:01Z"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 198,
+    "normalized": 198,
+    "filtered": 152,
+    "ai_candidates": 30,
+    "prompt_chars": 29226,
+    "estimated_input_tokens": 7306,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
