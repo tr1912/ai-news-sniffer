@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T23:14:02.621458Z",
+  "run_id": "2026-12-31-bff669f5",
+  "daily_summary_zh": "今日候选以研究工作为主体，焦点集中在推理效率与智能体系统：EchoCUA 用历史响应复用与截图投机为电脑使用型智能体做无损加速，ZeroLattice 把 95B 模型与 2M 上下文压进单张 32GB 消费级显卡，Bifocal、LossSlice、MemGist 分别从长上下文 KV、训练位置稀疏更新与自主混合记忆切入智能体训练/推理瓶颈。产业侧，HyperCLOVA X OMNI 给出可执行策略控制的实时服务智能体模型与成本数据；报道层面，Anthropic 客户端为识别账号倒卖而加入的检测机制及其对开源作者的封禁做法引发信任争议（两家独立媒体均有报道）。另有两篇安全与评测研究值得关注：去中心化推理中的单层“木马工人”可同时规避激活监控并篡改生成代码；针对“评测感知”的基准在加入表层语域对照后显示其可能测的并非共享的心理现象。llama.cpp 连发两版，修复 Anthropic /v1/messages 流式内容块生命周期并扩展 jinja 语义。",
+  "events": [
+    {
+      "id": "event-echocua",
+      "candidate_ids": [
+        "71c7ada61c407446"
+      ],
+      "category": "research",
+      "title_zh": "EchoCUA：对 token 与截图做无损投机，加速电脑使用型智能体",
+      "summary_zh": "该论文指出电脑使用型智能体（CUA）在多模态 LLM 调用与动作后等待界面更新之间交替，存在解码输出重复、固定动作后延迟与 GPU 闲置等问题。EchoCUA 的做法是：解码阶段把从历史响应中检索到的候选续写与轻量草稿模型的候选合并为一棵投机树，并在单次前向中验证；动作之后则用自适应视觉稳定化快速释放截图，同时并发预填共享上下文并在候选截图上启动投机推理。在 OSWorld 与 MobileWorld 上，相较自回归基线取得 1.55x–3.09x 解码加速、端到端任务时间降低 39.7%–53.8%，同时保持任务成功率。",
+      "why_it_matters_zh": "把“动作后等待界面更新”这段原本被浪费的空窗期转化为投机推理窗口，且强调无损，直接针对 CUA 部署中最痛的延迟与算力利用率问题，思路可迁移到其他带环境交互的智能体系统。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+        "url": "https://arxiv.org/abs/2612.47105v1",
+        "published_at": "2026-12-29T18:18:49Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-zerolattice",
+      "candidate_ids": [
+        "a07f8da950298399"
+      ],
+      "category": "research",
+      "title_zh": "ZeroLattice：在单张 32GB RTX 5090 上运行 95B 模型与 2M 上下文",
+      "summary_zh": "论文指出 Mistral 5 Nano 为 95.2B 参数模型，原生 4-bit 需约 58GB 显存，接近 32GB 消费卡的容量两倍，权重溢出到系统内存时速度会跌至 3.3 tok/s；同时每 token 读取的字节中有 87.7% 来自非 MoE 部分，Python 开销、KV 缓存增长与循环状态回滚也令 GPU 空等。ZeroLattice 是一个 C++20/CUDA 独立引擎，在 420W 功耗上限、无主机权重卸载的前提下把模型整体驻留显存，组合了混合精度压缩、双流执行、快速词表筛选、带 Linux 大页与 NVMe 分层的 2-bit 稀疏 KV 压缩，以及带精确循环回滚的压缩投机草稿模型。作者报告解码 320–333 tok/s（相对 llama.cpp 1.58–1.64x）、预填 10k tok/s、比特精确代码编辑 1,830 tok/s、单卡 2M token 上下文驻留；公开基准上 AIME 2025 93.33%、LiveCodeBench v6 89.33%，SWE-bench Verified 首轮 39/50、重试后 41/50。",
+      "why_it_matters_zh": "若能复现，这会改变本地与边缘推理的容量边界：超大模型加密长上下文的瓶颈不再由显存容量决定，而转向内存带宽与调度工程，对个人开发者和私有化部署的成本结构影响显著。",
+      "importance_score": 85.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+        "url": "https://arxiv.org/abs/2612.47041v1",
+        "published_at": "2026-12-29T17:50:29Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-hyperclova-omni",
+      "candidate_ids": [
+        "6a5ea6aff571db0d"
+      ],
+      "category": "research",
+      "title_zh": "HyperCLOVA X OMNI：面向真实服务、可控可负担的多模态智能体模型",
+      "summary_zh": "论文发布 HyperCLOVA X OMNI，输入文本、图像、视频、音频，输出文本与工具调用，采用高效 MoE 架构与视觉输入。在包含 24 个韩国在线网站、692 项任务的内部基准 K-OnlineWebArena 上，视觉模式完成率 88.3%，与对比中最好的商业 API 模型相差 3.9 个百分点；按 GPU 租用价折算单任务成本 0.46 美分，为六个被测模型中最低。作者称其在同类开源模型中于 12 项韩语基准中的 10 项、10 项工具调用基准中的 6 项取得最高分。可控性方面，作者指出提示词内写策略对十个被测模型都不够，因此把控制做进运行系统与 harness：先陈述请求事实可将策略遵循率从 34.4% 提升至 47.2%；harness 还支持由该模型牵头多个 worker，用于长视频摘要、多无人机搜索等场景。",
+      "why_it_matters_zh": "它同时给出可执行的成本数据与合规控制经验，尤其是“仅靠 prompt 内策略不足以约束模型”这一结论，对在真实业务中部署智能体的团队具有直接参考价值。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+        "url": "https://huggingface.co/papers/2612.43893",
+        "published_at": "2026-12-28T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-anthropic-client-tracking",
+      "candidate_ids": [
+        "0a31e567c3c1d60a",
+        "6ae56765618c81fa"
+      ],
+      "category": "policy",
+      "title_zh": "Anthropic 客户端反账号倒卖检测机制与封禁开源作者引发争议",
+      "summary_zh": "InfoQ 报道称，为识别账号倒卖，Anthropic 在客户端内加入了检测机制，被相关报道形容为“间谍软件”，并提及 OpenAI 也曾有过类似想法。量子位同期报道则以“白嫖开源工具后封禁作者”为切入点批评该公司，并提到 AlphaFold2 作者对 Claude 可能泄密的质疑，文中还出现用户转向 DeepSeek 的说法。以上均为媒体报道与外部质疑，未见厂商就细节公开说明。",
+      "why_it_matters_zh": "客户端本地检测与反滥用、反账号共享的边界，已成为企业级 AI 工具的信任议题：开发者对隐私与可审计性的敏感度上升，可能影响 Claude 的采用与迁移决策。",
+      "importance_score": 74.0,
+      "confirmation_status": "cross_confirmed",
+      "primary_source": {
+        "source_id": "infoq-cn",
+        "source_name": "InfoQ 中文",
+        "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+        "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+        "published_at": "2026-12-30T11:04:22Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+          "url": "https://www.qbitai.com/2026/12/520049.html",
+          "published_at": "2026-12-29T09:20:50Z"
+        }
+      ]
+    },
+    {
+      "id": "event-bifocal-long-context-spec",
+      "candidate_ids": [
+        "a67efead9152d31b"
+      ],
+      "category": "research",
+      "title_zh": "Bifocal：为长上下文投机解码解耦“近私有”与“远共享”KV 草稿",
+      "summary_zh": "长上下文场景下，投机解码的接受率依赖远距离上下文，形成内存与上下文的取舍：O(1) 滑窗草稿模型丢弃长程证据，而全历史草稿模型维持 O(L) KV 缓存，会挤占并发 GPU 请求或需要卸载到主机内存。Bifocal 保留 O(1) 的私有环保存近邻 token，同时用目标模型的一层作为无参数选择器，直接从目标缓存读取远处 KV；对多头潜在注意力（MLA）目标，MLA 版 Bifocal 让近远状态共享同一压缩布局；针对 GQA 目标，提出 BIFOCAL-ANCHOR，用目标 KV 基上的学习局部残差对齐近远子空间，避免单一 softmax 下远端注意力被“饿死”。论文在 128K token 设置下给出结果（原文摘要在此处截断）。",
+      "why_it_matters_zh": "长上下文智能体训练与推理的 KV 显存开销会制约并发与成本，该工作给出了不牺牲长程证据的草稿层设计，并区分 MLA 与 GQA 两类目标架构。",
+      "importance_score": 73.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.47059v1",
+        "published_at": "2026-12-29T17:56:38Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-robota-pd",
+      "candidate_ids": [
+        "a93f8e861a94bdd9"
+      ],
+      "category": "research",
+      "title_zh": "Robota-PD：用特权蒸馏压缩推理长度并降低机器人智能体 RL 训练成本",
+      "summary_zh": "论文针对机器人使用型智能体中视觉语言模型思考链过长、强化学习昂贵的两个成本点，提出纯 RL 内的特权蒸馏：学生与冻结教师来自同一 VLM 家族且从同一状态出发，教师持有更高推理强度或仿真器真值等特权，只通过奖励与优势影响学生。Robota-PD-Fast 的结果是 LIBERO 低推理强度成功率从 13.3% 升至 46.3%，零样本 RoboDojo 从 17.7% 升至 29.3%，且每轮思考 token 减少 2.5–2.7 倍；Robota-PD-Lite 仅用 RGB 输入，在 LIBERO 三套任务上以 4k+ GPU 小时达到 72.7%（对比 RL 训练的 PEAR 以 13k+ 小时达到 73.6%），四套任务以 6k+ 小时达到 71.3%（PEAR 为 74.4%，20k+ 小时），并将 PEAR 在真实图像上的三维定位误差从 3.30 cm 降到 2.85 cm，同时保持基座模型通用能力。",
+      "why_it_matters_zh": "训练算力是具身智能体的核心瓶颈，该工作把同等性能所需 GPU 小时压到约三分之一量级，且不需要 3D 真值感知输入即可逼近，对机器人 RL 迭代节奏有实际意义。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+        "url": "https://huggingface.co/papers/2612.46308",
+        "published_at": "2026-12-28T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-llamacpp-releases",
+      "candidate_ids": [
+        "1c0dd67cc711891f",
+        "348b54184c7b2629"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 连发两版：修复 Anthropic /v1/messages 流式内容块生命周期与 jinja 语义",
+      "summary_zh": "llama.cpp 发布 b13843，服务器端修复 Anthropic /v1/messages 的流式内容块（content block）生命周期问题，并补充了 gpt-oss 的 text-before-thinking 与延迟最终 flush 测试覆盖；同版本提供 macOS Apple Silicon（arm64）、iOS XCFramework、Ubuntu x64/arm64 与 s390x 等预编译产物，其中 macOS 的 KleidiAI 构建仍标注为禁用。此前版本 b13797 则让 jinja 的 join 支持任意类型条目（包含 none 与布尔值）。",
+      "why_it_matters_zh": "本地推理服务端对 Anthropic 流式协议的正确兼容，决定了大量 agent 框架与客户端能否零改动接入本地模型；模板语义修复也影响模型提示词渲染的可靠性。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13843",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+        "published_at": "2026-12-30T22:52:57Z"
+      },
+      "related_sources": [
+        {
+          "source_id": "llama-cpp-releases",
+          "source_name": "llama.cpp Releases",
+          "title": "llama.cpp Releases: b13797",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797",
+          "published_at": "2026-12-29T10:59:05Z"
+        }
+      ]
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 202,
+    "normalized": 202,
+    "filtered": 168,
+    "ai_candidates": 30,
+    "prompt_chars": 23412,
+    "estimated_input_tokens": 5853,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
