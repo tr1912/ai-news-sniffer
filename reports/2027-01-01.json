@@ -1,0 +1,142 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T18:29:58.950582Z",
+  "run_id": "2027-01-01-8b9fb7ac",
+  "daily_summary_zh": "今日候选以研究论文和开源推理更新为主。工程侧最值得关注的是 llama.cpp v1.3.0 大版本发布，覆盖模型适配、MoE 缓存、稀疏 KV、服务化与调度；研究侧集中在 computer-use/GUI 智能体、具身世界模型、长时程音视频生成，以及 MoE 路由、机器遗忘和 LLM 科研数据核验等基础问题。另有多个媒体单源融资/产品稿因缺少官方或独立第二来源未纳入。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "5b35799652981d37"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 v1.3.0，扩展模型支持与服务化推理能力",
+      "summary_zh": "llama.cpp 发布 v1.3.0，新增 Aion Instruct、Quark、Mistral NemoChonk Nano/Flash、GLM-5.4、MiniCPM-o 5.5、Granite Docling V2、Glimmer 1.5 与 HY4 Flash DFly2 支持；扩展 MoE 缓存到磁盘后端主机层，加入预热与自动适配、BF16 激活、稀疏 KV offload、持久化服务端 prompt 缓存；引入 llama serve、共享前缀/抢占调度、多模态与服务器 API、专用 BPE 预分词正则引擎，并将 ggml 更新至 v1.4.0。",
+      "why_it_matters_zh": "这是本地推理主线项目的一次大版本更新，覆盖模型适配、MoE/长上下文内存管理、服务化与调度，直接影响开发者部署和吞吐成本。",
+      "importance_score": 90.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: v1.3.0",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+        "published_at": "2026-12-31T14:33:09Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "92a74052c00972c0"
+      ],
+      "category": "research",
+      "title_zh": "Youtu-VL-GUI：仅靠屏幕、鼠标和键盘的紧凑 GUI 智能体",
+      "summary_zh": "Youtu-VL-GUI 提出一种仅依赖 GUI 的紧凑型 computer-use agent，通过截图、鼠标和键盘操作 macOS、Windows 和 Ubuntu。论文称其用程序可验证结果构建任务，对已验证演示的选定轮次做监督微调，并在真实桌面上用强化学习和前缀树分配轮次级信用。",
+      "why_it_matters_zh": "在开源模型 GUI-only 控制仍落后闭源系统的背景下，该工作探索不依赖 shell/API、可由用户观察和打断的屏幕操作路线，对通用桌面智能体有参考价值。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+        "url": "https://huggingface.co/papers/2612.48633",
+        "published_at": "2026-12-29T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "c2699c0c26002b6b"
+      ],
+      "category": "research",
+      "title_zh": "SkyCUA：双速架构降低 computer-use agent 实时响应延迟",
+      "summary_zh": "SkyCUA 提出双速 computer-use agent 框架：在共享冻结骨干上学习直接动作预测，同时保留显式推理；用 thinking slots 和结构化头实现单次前向点击，将慢教师动作前隐状态蒸馏到快速动作槽，并在困难步骤路由到冻结模型生成短计划。论文称在桌面、网页和移动网页任务上降低推理时间，并在多数多步基准上优于原生推理。",
+      "why_it_matters_zh": "实时性是 GUI 智能体落地关键瓶颈；该工作把快慢路径结合，代表从“先思考再点击”向低延迟执行架构的演进。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "url": "https://huggingface.co/papers/2612.48821",
+        "published_at": "2026-12-29T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "e4381a91aaec8dcb"
+      ],
+      "category": "research",
+      "title_zh": "Omni Agents' Last Exam：长时程专业音视频智能体基准",
+      "summary_zh": "Omni Agents' Last Exam（OmniALE）发布 88 个长时程专业音视频任务，覆盖 8 个领域，要求声音与视觉共同参与并交付可生产成果。智能体在统一 GPU 环境中使用专业媒体软件和 24 个本地专家模型；主端验证器通过完整性检查、工程重渲染、确定性指标和多模态评判评分。论文称三轮 17 个前沿模型-框架配置中，最高 Claude Opus 5.6 平均仅 62.34/100，70.5% 的零分来自交付缺失或验证门失败。",
+      "why_it_matters_zh": "该基准把多模态智能体评估从问答/隔离编辑推进到真实专业工作流，暴露交付与验证环节的短板，对 agent benchmark 设计有影响。",
+      "importance_score": 81.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "Omni Agents' Last Exam",
+        "url": "https://huggingface.co/papers/2612.48994",
+        "published_at": "2026-12-29T19:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "d48576d1fb91c222"
+      ],
+      "category": "research",
+      "title_zh": "研究指出 MoE Switch 负载均衡损失可能奖励“死专家”",
+      "summary_zh": "论文指出 Switch 辅助负载均衡损失 L_sw = N Σ f_i P_i 的最小值并非通常认为的 1；其严格下确界为 N/⌊(N+1)^2/4⌋ = (4+o(1))/N（N≥3），可由把 token 均匀路由到约一半专家、其余专家闲置来逼近。作者还证明极端硬负载向量必须趋近这一“半死”族，并在 Switch Transformer、Qwen、DeepSeek、LLM-jp、Trinity、Marco 的层中观察到归一化损失低于 1。",
+      "why_it_matters_zh": "这挑战了 MoE 训练中广泛使用的负载均衡正则的理论假设，提示该损失可能奖励“死专家”，对路由设计和监控有直接影响。",
+      "importance_score": 80.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+        "url": "https://arxiv.org/abs/2612.49105v1",
+        "published_at": "2026-12-30T18:47:31Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "ad688edd885b61d9"
+      ],
+      "category": "research",
+      "title_zh": "VisionCoder：用可执行仿真代码强化多模态模型物理理解",
+      "summary_zh": "VisionCoder 提出 Code as Generator 范式：多模态 LLM 从视频重建可交互 3D 对象为可执行仿真程序，并在物理引擎中验证可行性、外观和动力学。作者构建 VisionCoder-Sim（6,311 个交互对象、1,309 个类别），从 Qwen4-35B-A3B 经自举 SFT 和 agentic RL 训练，冻结视觉编码器和投影器；论文称仅在单对象重建上训练后可零样本迁移到三个未见任务。",
+      "why_it_matters_zh": "用可执行代码和物理引擎提供可验证监督，为多模态模型补足物理交互理解提供了可扩展路线，减少对机器人轨迹和人工标签的依赖。",
+      "importance_score": 78.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+        "url": "https://huggingface.co/papers/2612.48731",
+        "published_at": "2026-12-29T19:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 190,
+    "normalized": 190,
+    "filtered": 160,
+    "ai_candidates": 30,
+    "prompt_chars": 29490,
+    "estimated_input_tokens": 7372,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
