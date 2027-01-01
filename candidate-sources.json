@@ -240,6 +240,21 @@
     "enabled": false
   },
   {
+    "domain": "37signals.com",
+    "sample_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "sample_title": "We exposed customer account details on December 30",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "380kv.eu",
     "sample_url": "https://380kv.eu/",
     "sample_title": "Europe's Electricity, Live",
@@ -545,6 +560,21 @@
     "sample_title": "AI is giving everyone the same advice",
     "first_seen_at": "2026-11-22T16:00:00Z",
     "last_seen_at": "2026-11-22T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "aaddrick.com",
+    "sample_url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "sample_title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -1730,6 +1760,21 @@
     "sample_title": "Kolibri: A Sovereign Open-Weight Model",
     "first_seen_at": "2026-10-03T16:00:00Z",
     "last_seen_at": "2026-10-04T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "alexalejandre.com",
+    "sample_url": "https://alexalejandre.com/interviews/doug-moen/",
+    "sample_title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -4546,10 +4591,10 @@
   },
   {
     "domain": "awfulaitools.com",
-    "sample_url": "https://awfulaitools.com/blog",
-    "sample_title": "Most frontier labs are tracking you, and you cannot stop them",
+    "sample_url": "https://awfulaitools.com/blog2",
+    "sample_title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
     "first_seen_at": "2027-01-01T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -5595,6 +5640,21 @@
     "enabled": false
   },
   {
+    "domain": "bigwide.net",
+    "sample_url": "https://bigwide.net/",
+    "sample_title": "Show HN: Big Wide – A social network built on RSS",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "bigwords.page",
     "sample_url": "https://bigwords.page/",
     "sample_title": "Show HN: Bigwords.page – Turn any screen into a sign. The URL is the app",
@@ -6376,10 +6436,10 @@
   },
   {
     "domain": "blog.coredump.cx",
-    "sample_url": "https://blog.coredump.cx/p/lets-make-a-theremin",
-    "sample_title": "Let's Make a Theremin",
+    "sample_url": "https://blog.coredump.cx/p/the-rest-is-noise",
+    "sample_title": "The Rest Is Noise",
     "first_seen_at": "2026-08-26T16:00:00Z",
-    "last_seen_at": "2026-12-09T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -10710,6 +10770,21 @@
     "enabled": false
   },
   {
+    "domain": "charemza.name",
+    "sample_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "sample_title": "localhost has automatic subdomains",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "chargingnear.me",
     "sample_url": "https://chargingnear.me/data",
     "sample_title": "Only 16% of U.S. fast-charging stations meet federal NEVI standards (open data)",
@@ -11930,6 +12005,21 @@
     "sample_title": "Codefloe Is a Professionally Hosted Public Git Forge",
     "first_seen_at": "2026-08-25T16:00:00Z",
     "last_seen_at": "2026-08-25T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "codemanship.wordpress.com",
+    "sample_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "sample_title": "What if the bottleneck is software demand, not supply?",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -14250,6 +14340,21 @@
     "enabled": false
   },
   {
+    "domain": "dave.cheney.net",
+    "sample_url": "https://dave.cheney.net/tinygo-m68k/",
+    "sample_title": "TinyGo on a Macintosh Plus",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "dave.recoil.org",
     "sample_url": "https://dave.recoil.org/docker-has-always-used-microvms/",
     "sample_title": "Docker has always used microVMs (well since 2016)",
@@ -16125,6 +16230,21 @@
     "enabled": false
   },
   {
+    "domain": "doctorsensei.com",
+    "sample_url": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
+    "sample_title": "Rambling About Solar Flux Cycles",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "dogbench.ai",
     "sample_url": "https://dogbench.ai/",
     "sample_title": "DoGBench: The first user-facing docs generation benchmark. No model scores >50%",
@@ -16384,7 +16504,7 @@
     "sample_url": "https://dr-knz.net/ha/",
     "sample_title": "Home Assistant, beyond the light switch",
     "first_seen_at": "2027-01-01T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -18571,10 +18691,10 @@
   },
   {
     "domain": "etbe.coker.com.au",
-    "sample_url": "https://etbe.coker.com.au/2026/12/09/meaning-replacing-software/",
-    "sample_title": "The Meaning of Replacing Software",
+    "sample_url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "sample_title": "6K Monitors",
     "first_seen_at": "2026-07-26T16:00:00Z",
-    "last_seen_at": "2026-12-11T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -18947,9 +19067,9 @@
   {
     "domain": "f-droid.org",
     "sample_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-    "sample_title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "sample_title": "Chromium is in F-Droid",
     "first_seen_at": "2026-09-24T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -19070,6 +19190,21 @@
     "sample_title": "Show HN: Fakeipedia – Wikipedia for worlds that don't exist",
     "first_seen_at": "2026-10-17T16:00:00Z",
     "last_seen_at": "2026-10-17T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "faroutmagazine.co.uk",
+    "sample_url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+    "sample_title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -19310,6 +19445,21 @@
     "sample_title": "Nix Quiz",
     "first_seen_at": "2026-12-11T16:00:00Z",
     "last_seen_at": "2026-12-11T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "fil-c.org",
+    "sample_url": "https://fil-c.org/forks",
+    "sample_title": "Fil-C Forks",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -19625,6 +19775,21 @@
     "sample_title": "Show HN: Floe – an open-source plugin for sample libraries – CLAP/VST3/AU",
     "first_seen_at": "2026-09-01T16:00:00Z",
     "last_seen_at": "2026-09-01T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "floodlightnews.org",
+    "sample_url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "sample_title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -19955,6 +20120,21 @@
     "sample_title": "Why your local LLM feels dumber than it is",
     "first_seen_at": "2026-08-23T16:00:00Z",
     "last_seen_at": "2026-08-24T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "forum.paradoxplaza.com",
+    "sample_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "sample_title": "Crusader Kings III and AI Use",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -21030,6 +21210,21 @@
     "enabled": false
   },
   {
+    "domain": "gavin.carothers.name",
+    "sample_url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "sample_title": "Keeping SSH keys off my laptop",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "gavinray97.github.io",
     "sample_url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
     "sample_title": "Lean is cool, but have you heard of Dafny?",
@@ -21364,7 +21559,7 @@
     "sample_url": "https://ghuntley.com/quine/",
     "sample_title": "9,502 programming languages in one self-reproducing loop",
     "first_seen_at": "2026-10-12T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -23370,6 +23565,21 @@
     "enabled": false
   },
   {
+    "domain": "henrygetz.github.io",
+    "sample_url": "https://henrygetz.github.io/PhotoBomb3D/",
+    "sample_title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "herdr.dev",
     "sample_url": "https://herdr.dev/blog/connecting-the-machines/",
     "sample_title": "Connecting the machines",
@@ -23690,6 +23900,21 @@
     "sample_title": "Show HN: HackerChurn – which SaaS tools HN wants to cancel",
     "first_seen_at": "2026-11-04T16:00:00Z",
     "last_seen_at": "2026-11-04T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "historyproblems.com",
+    "sample_url": "https://historyproblems.com/about",
+    "sample_title": "Open Problems in History",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -27675,6 +27900,21 @@
     "enabled": false
   },
   {
+    "domain": "juliptic.github.io",
+    "sample_url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "sample_title": "Welp, my thesis problem is probably solved now",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "julius383.github.io",
     "sample_url": "https://julius383.github.io/PageSieve/",
     "sample_title": "Show HN: PageSieve, a web scraping browser extension",
@@ -28190,6 +28430,21 @@
     "sample_title": "A/I shuts down",
     "first_seen_at": "2026-09-08T16:00:00Z",
     "last_seen_at": "2026-09-08T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "keithbradnam.com",
+    "sample_url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "sample_title": "Humans will walk on the Moon again before HS2 is finished",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -31171,10 +31426,10 @@
   },
   {
     "domain": "lucumr.pocoo.org",
-    "sample_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-    "sample_title": "A Language for Nobody",
+    "sample_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "sample_title": "Agents Don't Hallucinate",
     "first_seen_at": "2026-07-25T16:00:00Z",
-    "last_seen_at": "2026-12-14T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -31354,7 +31609,7 @@
     "sample_url": "https://lwn.net/Articles/1117144/",
     "sample_title": "Niri 26.12 Released",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -32045,6 +32300,21 @@
     "sample_title": "Manus will return to operating as an independent company",
     "first_seen_at": "2026-08-12T16:00:00Z",
     "last_seen_at": "2026-08-12T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "manycopies.org",
+    "sample_url": "https://manycopies.org/",
+    "sample_title": "Many Copies: Distributed Anna's Archive",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -33526,10 +33796,10 @@
   },
   {
     "domain": "microsoft.github.io",
-    "sample_url": "https://microsoft.github.io/FreeHand/",
-    "sample_title": "FreeHand",
+    "sample_url": "https://microsoft.github.io/TRELLIS.3/",
+    "sample_title": "TRELLIS.3",
     "first_seen_at": "2026-08-01T16:00:00Z",
-    "last_seen_at": "2026-12-06T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -34279,7 +34549,7 @@
     "sample_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "sample_title": "ChatGPT Desktop uploads local code with training and analytics off",
     "first_seen_at": "2027-01-01T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -34460,6 +34730,21 @@
     "sample_title": "Advent of NT4",
     "first_seen_at": "2026-08-26T16:00:00Z",
     "last_seen_at": "2026-12-15T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "mpl.mpg.de",
+    "sample_url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
+    "sample_title": "New center for light-based artificial intelligence",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -36424,7 +36709,7 @@
     "sample_url": "https://nimony.org/version_6_0_0.html",
     "sample_title": "Nimony 6.0.0 – The final evolution of Nim",
     "first_seen_at": "2026-11-18T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -44445,6 +44730,21 @@
     "enabled": false
   },
   {
+    "domain": "river.ai",
+    "sample_url": "https://river.ai/river-1-base",
+    "sample_title": "River-1-Base: 2.66T-parameter open-weight model",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "riverdiff.pages.dev",
     "sample_url": "https://riverdiff.pages.dev/",
     "sample_title": "Riverdiff brings the visual side-by-side diff of GNOME Meld to the browser",
@@ -45810,6 +46110,21 @@
     "enabled": false
   },
   {
+    "domain": "scitechdaily.com",
+    "sample_url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "sample_title": "Squid reveal a different evolutionary route to complex nervous systems",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "scottaaronson.blog",
     "sample_url": "https://scottaaronson.blog/?p=10405",
     "sample_title": "Cryptanalytic result from Anthropic: paper title leaked",
@@ -46635,6 +46950,21 @@
     "enabled": false
   },
   {
+    "domain": "shellzine.net",
+    "sample_url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "sample_title": "Chongqing on Cyberpunk 35mm",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "shi-yan.github.io",
     "sample_url": "https://shi-yan.github.io/webgpuunleashed/",
     "sample_title": "WebGPU Unleashed: A Practical Tutorial",
@@ -46681,10 +47011,10 @@
   },
   {
     "domain": "shkspr.mobi",
-    "sample_url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-    "sample_title": "Your family should have a shared two-factor authentication code",
+    "sample_url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+    "sample_title": "My ears are getting worse and disk space is getting more expensive",
     "first_seen_at": "2026-08-19T16:00:00Z",
-    "last_seen_at": "2026-12-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -47955,6 +48285,21 @@
     "enabled": false
   },
   {
+    "domain": "spacexsi.com",
+    "sample_url": "https://spacexsi.com/news/grok-5",
+    "sample_title": "Grok 5",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "spaf.cerias.purdue.edu",
     "sample_url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
     "sample_title": "The vulnerability flood is 40 years of technical debt [pdf]",
@@ -48380,6 +48725,21 @@
     "sample_title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
     "first_seen_at": "2026-10-27T16:00:00Z",
     "last_seen_at": "2026-11-26T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "standardebooks.org",
+    "sample_url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "sample_title": "Public Domain Day 2027 in Literature",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -50325,6 +50685,21 @@
     "enabled": false
   },
   {
+    "domain": "t5k.org",
+    "sample_url": "https://t5k.org/curios/page.php?number_id=6053386",
+    "sample_title": "Happy Super Prime 2027 New Year to All",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "tabbyml.github.io",
     "sample_url": "https://tabbyml.github.io/weight-space-playground/",
     "sample_title": "Show HN: Watch weight-space programming in action with WebGPU",
@@ -51379,7 +51754,7 @@
     "sample_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
     "sample_title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
     "first_seen_at": "2027-01-01T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -51560,6 +51935,21 @@
     "sample_title": "My first and last telegram was from Rebecca West",
     "first_seen_at": "2026-07-27T16:00:00Z",
     "last_seen_at": "2026-11-08T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "thelastshelf.org",
+    "sample_url": "https://thelastshelf.org/",
+    "sample_title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -51856,10 +52246,10 @@
   },
   {
     "domain": "thereader.mitpress.mit.edu",
-    "sample_url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
-    "sample_title": "The life and times of \"Colorless green ideas sleep furiously\" (2010)",
+    "sample_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "sample_title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
     "first_seen_at": "2026-07-31T16:00:00Z",
-    "last_seen_at": "2026-12-09T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -51905,6 +52295,21 @@
     "sample_title": "Air Theremin – A browser theremin you play by waving at your webcam",
     "first_seen_at": "2026-08-19T16:00:00Z",
     "last_seen_at": "2026-08-21T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "theshadowedarchive.substack.com",
+    "sample_url": "https://theshadowedarchive.substack.com/p/an-existential-guide-to-fighting",
+    "sample_title": "An Existential Guide To: Fighting the Phone and Getting Your Life Back",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -52215,6 +52620,21 @@
     "enabled": false
   },
   {
+    "domain": "thrl.ing",
+    "sample_url": "https://thrl.ing/",
+    "sample_title": "Alternative Firmware for Oasis Mini Sand Tables",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "tianxingwu.github.io",
     "sample_url": "https://tianxingwu.github.io/pages/WorldFlow/",
     "sample_title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
@@ -52415,6 +52835,21 @@
     "sample_title": "Explain it to me like I'm ten",
     "first_seen_at": "2026-08-24T16:00:00Z",
     "last_seen_at": "2026-08-24T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "timjansen.id",
+    "sample_url": "https://timjansen.id/p/feed/post/21",
+    "sample_title": "The frustrations of Show HN in the AI age",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -53776,10 +54211,10 @@
   },
   {
     "domain": "twitter.com",
-    "sample_url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-    "sample_title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "sample_url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "sample_title": "SpaceX takes ownership of all inputs to Grok",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -55290,6 +55725,21 @@
     "enabled": false
   },
   {
+    "domain": "vitez.me",
+    "sample_url": "https://vitez.me/functor-applicative-monad",
+    "sample_title": "Functor, Applicative, Monad",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "vithushansylvester.com",
     "sample_url": "https://vithushansylvester.com/writing/the-real-impact-of-ai-on-tech-jobs",
     "sample_title": "AI didn't cause the tech jobs bust, but it explains why there's no recovery",
@@ -55310,6 +55760,21 @@
     "sample_title": "Open Music Theory",
     "first_seen_at": "2026-12-07T16:00:00Z",
     "last_seen_at": "2026-12-07T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "vivianvoss.net",
+    "sample_url": "https://vivianvoss.net/blog/freebsd-2038",
+    "sample_title": "FreeBSD Is Ready for 2038",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -57660,6 +58125,21 @@
     "enabled": false
   },
   {
+    "domain": "www.argeliuslabs.com",
+    "sample_url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+    "sample_title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "www.argmin.net",
     "sample_url": "https://www.argmin.net/p/cryptopocalypse",
     "sample_title": "Cryptopocalypse",
@@ -57796,10 +58276,10 @@
   },
   {
     "domain": "www.autodidacts.io",
-    "sample_url": "https://www.autodidacts.io/vibecoding-isnt-as-fun-as-writing-code-by-hand/",
-    "sample_title": "Vibecoding isn't as fun as writing code by hand",
+    "sample_url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "sample_title": "The Joy of Kintsugi",
     "first_seen_at": "2026-10-07T16:00:00Z",
-    "last_seen_at": "2026-10-07T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -58594,7 +59074,7 @@
     "sample_url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
     "sample_title": "Performance Prompts",
     "first_seen_at": "2027-01-01T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -63721,10 +64201,10 @@
   },
   {
     "domain": "www.henrikkarlsson.xyz",
-    "sample_url": "https://www.henrikkarlsson.xyz/p/music",
-    "sample_title": "How is music possible",
+    "sample_url": "https://www.henrikkarlsson.xyz/p/boredom",
+    "sample_title": "Bliss lies on the other side of boredom",
     "first_seen_at": "2026-08-16T16:00:00Z",
-    "last_seen_at": "2026-10-25T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -65100,6 +65580,21 @@
     "enabled": false
   },
   {
+    "domain": "www.jonglage.net",
+    "sample_url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "sample_title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "www.joshka.net",
     "sample_url": "https://www.joshka.net/cell-borders/",
     "sample_title": "Terminal borders that don't cost a cell",
@@ -65806,10 +66301,10 @@
   },
   {
     "domain": "www.lesswrong.com",
-    "sample_url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "sample_title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "sample_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "sample_title": "Newer Claude seems more willing to implement user tracking",
     "first_seen_at": "2026-07-27T16:00:00Z",
-    "last_seen_at": "2026-12-28T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -67231,10 +67726,10 @@
   },
   {
     "domain": "www.motherjones.com",
-    "sample_url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-    "sample_title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
+    "sample_url": "https://www.motherjones.com/environment/2026/12/the-epa-is-about-to-make-decades-of-environmental-history-vanish/",
+    "sample_title": "The EPA Is About to Make Decades of Environmental History Vanish",
     "first_seen_at": "2026-08-24T16:00:00Z",
-    "last_seen_at": "2026-11-21T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -69001,10 +69496,10 @@
   },
   {
     "domain": "www.os2museum.com",
-    "sample_url": "http://www.os2museum.com/wp/thinkpad-i9990303-error-catch-22/",
-    "sample_title": "ThinkPad I9990303 Error Catch-22",
+    "sample_url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "sample_title": "How not to release historic source code (2024)",
     "first_seen_at": "2026-08-23T16:00:00Z",
-    "last_seen_at": "2026-10-22T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -70306,10 +70801,10 @@
   },
   {
     "domain": "www.quantamagazine.org",
-    "sample_url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
-    "sample_title": "Marjorie Rice’s Secret Pentagons (2017)",
+    "sample_url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+    "sample_title": "As AI Closed in on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
     "first_seen_at": "2026-07-31T16:00:00Z",
-    "last_seen_at": "2026-12-31T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -71145,6 +71640,21 @@
     "enabled": false
   },
   {
+    "domain": "www.rose-hulman.edu",
+    "sample_url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "sample_title": "The $25B Eigenvector (2006) [pdf]",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
     "domain": "www.rswebsols.com",
     "sample_url": "https://www.rswebsols.com/news/meta-and-microsoft-take-steps-to-reduce-employee-usage-of-claude-ai/",
     "sample_title": "Meta and Microsoft take steps to reduce employee usage of Claude AI",
@@ -71506,10 +72016,10 @@
   },
   {
     "domain": "www.science.org",
-    "sample_url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-    "sample_title": "Springer Nature websites offline for days after cyberattack",
+    "sample_url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "sample_title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-12-30T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -71521,10 +72031,10 @@
   },
   {
     "domain": "www.sciencealert.com",
-    "sample_url": "https://www.sciencealert.com/a-lost-schrdinger-manuscript-reveals-a-surprising-twist-in-quantum-physics",
-    "sample_title": "A lost Schrödinger manuscript reveals a twist in quantum physics",
+    "sample_url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+    "sample_title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
     "first_seen_at": "2026-07-28T16:00:00Z",
-    "last_seen_at": "2026-10-23T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -73591,10 +74101,10 @@
   },
   {
     "domain": "www.theguardian.com",
-    "sample_url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-    "sample_title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+    "sample_url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
+    "sample_title": "The Bomb-Maker next door",
     "first_seen_at": "2026-07-24T16:00:00Z",
-    "last_seen_at": "2026-12-31T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -75721,10 +76231,10 @@
   },
   {
     "domain": "www.youtube.com",
-    "sample_url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-    "sample_title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+    "sample_url": "https://www.youtube.com/watch?v=evstzzv_ZjU",
+    "sample_title": "If Coding Is Solved, Why Does It Suck Now? [video]",
     "first_seen_at": "2026-07-25T16:00:00Z",
-    "last_seen_at": "2026-12-31T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -75934,7 +76444,7 @@
     "sample_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
     "sample_title": "\"Good Enough\" Local Inference on Mac",
     "first_seen_at": "2027-01-01T16:00:00Z",
-    "last_seen_at": "2027-01-01T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -76291,10 +76801,10 @@
   },
   {
     "domain": "xusheng.dev",
-    "sample_url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
-    "sample_title": "Windows 11 is collecting data on which coding agents and developer tools you use",
+    "sample_url": "https://xusheng.dev/posts/atsc3-hackrf/",
+    "sample_title": "Dumping ATSC 3.0 keys and watching encrypted NextGen TV with a HackRF (almost)",
     "first_seen_at": "2026-08-25T16:00:00Z",
-    "last_seen_at": "2026-11-18T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],
@@ -76685,6 +77195,21 @@
     "sample_title": "Malleable computing, Emacs, and you",
     "first_seen_at": "2026-07-24T16:00:00Z",
     "last_seen_at": "2026-07-24T16:00:00Z",
+    "referring_source_ids": [
+      "hacker-news"
+    ],
+    "suggested_group": "official",
+    "suggested_kind": "html_whitelist",
+    "reason": "Referenced by an enabled media or community source",
+    "risk": "Requires ownership, access-policy, and parser review",
+    "enabled": false
+  },
+  {
+    "domain": "yuri.is",
+    "sample_url": "https://yuri.is/not-julia/",
+    "sample_title": "I no longer recommend Julia",
+    "first_seen_at": "2027-01-02T16:00:00Z",
+    "last_seen_at": "2027-01-02T16:00:00Z",
     "referring_source_ids": [
       "hacker-news"
     ],

@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T18:45:53.414911Z",
+  "run_id": "2027-01-02-74cd643b",
+  "daily_summary_zh": "今日重点集中在智能体记忆、上下文压缩、多模态状态追踪与开放工具链。Peacodec 展示智能体自动发现压缩器；SuperMem 与 OmniPlex-RL 推进长期记忆和原生多模态强化学习；PersonalOSWorld 与 Silent Influence 揭示持久个人智能体和代理间上下文影响的新评测问题；llama.cpp 与 Agentic Resource Discovery 提供开放推理工具和开放数据连接更新。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "e96503c24fc9d48d"
+      ],
+      "category": "research",
+      "title_zh": "Peacodec：用 AI 智能体自动发现压缩器",
+      "summary_zh": "论文提出开源工具 Peacodec，让 AI 智能体根据目标模态的示例数据、率保真度设定和时间预算自动发现专家级压缩器。其多会话递归自我改进流程可在不持续膨胀输入上下文的情况下积累知识。在九个数据集、五种率保真度设定和四个智能体上，最佳压缩器在每项任务上均优于最强基线，单次运行约 3 小时、成本约 10 美元；在感知数据上降低 NMSE 6.5–27.9 dB，在科学数据上降低码率 13.5–75.8%，并超过 JPEG XL、Opus 等专家设计编解码器。",
+      "why_it_matters_zh": "它把“压缩器设计”本身交给智能体自动搜索，且开源、低成本并在多模态数据上超过人工专家编解码器，可能显著降低大规模数据集存储与传输门槛。",
+      "importance_score": 92.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Peacodec: Automatic Compressor Discovery with AI",
+        "url": "https://arxiv.org/abs/2612.51042v1",
+        "published_at": "2026-12-31T18:08:57Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "5b2e3be8153a71a4"
+      ],
+      "category": "research",
+      "title_zh": "SuperMem：面向 LLM 智能体的全模态超图记忆",
+      "summary_zh": "论文提出 SuperMem，一种全模态原生超图记忆：将每个单元的文字与原生媒体绑定在第一层超边中，再将单元嵌套为第二层情节超边，且不增加额外 LLM 调用。其联合跨模态召回按每个查询的中位数给予各模态贡献，并返回带原始媒体的完整单元；保守整合机制合并重复项、替代修订项而不删除单元。在九个文本、多模态和全模态基准、13 个记忆基线和三种冻结骨干上，平均表现最佳，较最强基线平均高 9.5 分。",
+      "why_it_matters_zh": "长期记忆需要同时处理文本、图像、音频和视频；SuperMem 将超图结构与原生媒体保留结合，为全模态智能体记忆提供可公开复现的强基线。",
+      "importance_score": 89.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+        "url": "https://arxiv.org/abs/2612.51000v1",
+        "published_at": "2026-12-31T17:52:14Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "7c313dc3c7169610"
+      ],
+      "category": "research",
+      "title_zh": "OmniPlex-RL：原生全模态智能体强化学习的上下文压缩",
+      "summary_zh": "论文提出 OmniPlex-RL，通过单次 rollout 强化学习训练原生全模态智能体。它引入分段机制，在上下文窗口填满前压缩上下文；将每次观察存入全模态超图记忆，并保存可重新打开原始媒体的调用；每个分段作为独立样本，并按模态维护移动批次基线。在十二个文本、多模态和全模态基准（其中五个未参与训练）上均领先，平均 F1 为 27.0，比八个基线中最强系统高 4.5 分。",
+      "why_it_matters_zh": "该方法同时处理窗口饱和、压缩导致证据丢失和跨折叠信用分配问题，为长程全模态智能体强化学习提供了新的训练框架。",
+      "importance_score": 87.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.50992v1",
+        "published_at": "2026-12-31T17:49:27Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "4a13c1f0aca5295c"
+      ],
+      "category": "research",
+      "title_zh": "PersonalOSWorld：真实计算机环境中的持久个人智能体基准",
+      "summary_zh": "论文推出 PersonalOSWorld，用于评估在真实计算机环境中长期运行的个人智能体。基准包含 46 个持久个人世界，每个世界预置约一年、跨 12 个以上桌面与网页应用的演化历史；共 102 个多会话任务，每个任务跨越 4–8 个会话且不提供人工记忆捷径。智能体直接操作真实图形界面，并与模拟澄清、延迟响应和社会压力等行为的非全知用户模拟器交互。八个前沿多模态模型中，最强系统 GPT-6.3 Astra 的子任务通过率为 64.7%，总任务通过率仅为 24.5%。",
+      "why_it_matters_zh": "现有基准多测试单会话 GUI 或抽象个人数据，PersonalOSWorld 把跨应用历史、多会话任务、授权与安全约束放在一起，暴露持久个人智能体的明显能力缺口。",
+      "importance_score": 86.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+        "url": "https://arxiv.org/abs/2612.51073v1",
+        "published_at": "2026-12-31T18:23:48Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-6",
+      "candidate_ids": [
+        "b77c4627a95a63de"
+      ],
+      "category": "open-source",
+      "title_zh": "Agentic Resource Discovery 1.0 与 Banyan：连接智能体与开放数据",
+      "summary_zh": "Hugging Face 博客发布 Agentic Resource Discovery 1.0 与 Banyan，主题是让智能体连接全球开放数据。候选摘要未提供更多技术细节。",
+      "why_it_matters_zh": "开放数据发现与接入是智能体工具链的重要基础设施；官方博客发布的新版本和 Banyan 可能影响智能体访问开放数据的方式。",
+      "importance_score": 84.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "huggingface-blog",
+        "source_name": "Hugging Face Blog",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "published_at": "2026-12-31T00:00:00Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-7",
+      "candidate_ids": [
+        "d73ff2d4ee4349a7"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13888：修正 Jinja 字符串按字符计数",
+      "summary_zh": "llama.cpp 发布 b13888，主要修改 Jinja 模板中的字符串长度、索引、切片和循环逻辑，从按字节计数改为按字符计数，并简化 UTF-8 字符辅助函数。该版本同时提供 macOS、iOS 和 Linux 等平台构建。",
+      "why_it_matters_zh": "按字符而非字节处理模板字符串可改善非 ASCII 文本下的 Jinja 兼容性与正确性，对依赖 llama.cpp 部署模型的开发者有直接价值。",
+      "importance_score": 82.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13888",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+        "published_at": "2027-01-01T18:38:31Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-10",
+      "candidate_ids": [
+        "4d97b509aac55c55"
+      ],
+      "category": "research",
+      "title_zh": "DreamOne：仅靠视频“做梦”实现自我改进的世界—动作模型",
+      "summary_zh": "论文提出 DreamOne，一个测试时自我改进框架，利用统一世界—动作模型的视频生成与理解能力进行自奖励式“视频做梦”。针对未见任务，模型生成想象未来轨迹，并用视频理解评估和选择成功 rollout，再将这些视频用于测试时微调，无需额外动作示范或物理交互。模拟和真实 Franka 操作实验显示，该方法提升了对未见任务的泛化能力。",
+      "why_it_matters_zh": "它利用更易评估的视频想象替代真实动作试错，为机器人策略测试时适应和泛化提供了无需额外动作数据的新路径。",
+      "importance_score": 79.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "hf-daily-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "url": "https://huggingface.co/papers/2612.51192",
+        "published_at": "2026-12-30T19:00:00Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 172,
+    "normalized": 172,
+    "filtered": 134,
+    "ai_candidates": 30,
+    "prompt_chars": 30330,
+    "estimated_input_tokens": 7582,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
