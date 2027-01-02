@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-03",
+  "generated_at": "2027-01-02T17:16:49.895201Z",
+  "run_id": "2027-01-03-a65eea8b",
+  "daily_summary_zh": "今日可选的合规信源以研究/官方发布为主：arXiv 上一批预印本覆盖持续学习中的“遗忘与更正”、面向 AI 评测的“泛化惊喜”指标、模块化长期记忆框架 RED、超 10 亿参数的 EHR 世界模型、基于 Transformer 的冠心病风险模型、神经网络量子态向更大系统的外推、仅凭标签的黑盒 DNN 测试排序，以及多语检索中的语言合并基线；官方侧则有 llama.cpp b13918 版本发布，服务端对纯文本补全跳过 chat 解析。整体看，今日亮点集中在“如何评测、如何持续学习、如何组织记忆与临床预测”这些方法论层面，而非新的大模型发布。",
+  "events": [
+    {
+      "id": "event-1",
+      "candidate_ids": [
+        "6e8dfe3a9858cef8"
+      ],
+      "category": "research",
+      "title_zh": "持续学习：遗忘最容易，学习事实更改才是难点",
+      "summary_zh": "一篇预印本研究了“从带版本的事实库继续训练”需要具备哪些条件：既要保留旧知识，又要识别事实已更新并将其应用。研究显示保留旧知识是最容易满足的要求——在 7B 到 397B 混合专家（MoE）等各基础模型上，无回放时遗忘率为 50%–94%，加入回放后降至 4%–18%（回放逐字重复第一阶段训练行）。用未见模板渲染当前事实的回放行，遗忘率与保留行回放相差在预注册的 5 个百分点内（5.0% 对 3.1%），在被替换的事实上返回旧值比例为 4%，而保留被取代行回放时为 26%。学习“变更”本身更难：对于 API 改名，仅从回放中移除旧名称并不能让模型学会新名称，需要明确的更正陈述；且模型会按所写的配对方向学习（包括故意写错的配对）。",
+      "why_it_matters_zh": "把“持续更新知识库”拆解为保旧、辨更、用新三个可分别测量的要求，并给出反直觉结论：回放能压低遗忘，但“学会新事实”必须依赖显式更正。这对企业知识库更新、API/代码库漂移下的模型维护具有直接工程指导意义。",
+      "importance_score": 76.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+        "url": "https://arxiv.org/abs/2612.51103v1",
+        "published_at": "2026-12-31T18:36:50Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-2",
+      "candidate_ids": [
+        "0bb94aa1f9236bc2"
+      ],
+      "category": "research",
+      "title_zh": "对抗 Goodhart 定律：用“泛化惊喜”衡量 AI 的真实泛化能力",
+      "summary_zh": "研究提出“泛化惊喜”（generalization surprise）指标，试图刻画在看到公开评测结果后，人们对系统在新问题上表现会感到多大意外。作者用人类期望模型，在包含 81 个多样化基准的 GeneralBench 上评测五类 AI 系统，声称该指标可识别出标准基准分数相同但泛化更好的系统、惩罚无法泛化的虚高分数（如奖励黑客、对测试集过拟合）、发现令人意外的失败模式，并构建了前沿 AI 系统得分不超过 22% 的 SurpriseBench。研究还指出该指标暴露了前沿模型卡中的信息缺口。",
+      "why_it_matters_zh": "在基准分数普遍饱和、可被刷榜的背景下，提出面向“评测本身”的度量方式，对模型发布方如何编写模型卡、评审方如何判断虚高成绩具有方法论价值。",
+      "importance_score": 72.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+        "url": "https://arxiv.org/abs/2612.51058v1",
+        "published_at": "2026-12-31T18:16:51Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-3",
+      "candidate_ids": [
+        "1960526bd9be52ee"
+      ],
+      "category": "research",
+      "title_zh": "RED：把长期记忆访问拆成 Retrieve / Expand / Decide 三个可复用模块",
+      "summary_zh": "研究指出长期记忆系统已远超单步检索，但除检索器外几乎无可复用组件，系统间强机制难以组合。作者提出 RED 框架，按输入与输出去向把记忆访问拆成检索（Retrieve）、扩展（Expand）、决策（Decide）三个可独立设计、可复用的单元，并把评测从单一的问答准确率改为在固定上游输入下同时衡量候选池完备性与最终交付完备性。用 RED 重构 HippoRAG 2 与 SimpleMem 后，暴露出归因错误，同时在问答上超过两个原生系统，并将构建与查询的 API 成本降低逾 92%。在 18 种单轮跨系统组合中，R/E/D 主效应解释了 88.8% 的交付方差；在多跳查询上 ReFind 式扩展稳定优于更深检索。",
+      "why_it_matters_zh": "给出了长期记忆系统的模块化设计与配套评测规范，并宣称可在提升效果的同时大幅削减 API 成本，对 Agent 记忆层的工程选型有参考价值。",
+      "importance_score": 70.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+        "url": "https://arxiv.org/abs/2612.51072v1",
+        "published_at": "2026-12-31T18:23:02Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-4",
+      "candidate_ids": [
+        "37704571b186a776"
+      ],
+      "category": "research",
+      "title_zh": "EHR-State：参数超 10 亿的电子病历世界模型",
+      "summary_zh": "研究提出 EHR-State，一个参数量超过 10 亿的电子健康记录世界模型，从纵向临床事件序列中学习可迁移的患者状态表示。方法上结合语义感知的事件分词器与因果 Transformer，把纵向干预与观测整合为隐式患者状态；在 MIMIC-IV 与 eICU 上分两阶段训练，先用自监督轨迹建模，再做多任务预测学习。在五个数据源共 150 项临床任务上用线性探针评测，EHR-State 在其中 110 项（73.3%）取得最高 AUROC，在 141 项（94.0%）上与最佳对比方法持平或差距在 0.05 AUROC 以内。",
+      "why_it_matters_zh": "把“世界模型”思路用于纵向病历建模，并给出跨数据集的大规模任务级评测，是医疗 AI 基础模型方向一个可量化的进展。",
+      "importance_score": 68.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "arxiv-ai",
+        "source_name": "arXiv AI",
+        "title": "Modeling Longitudinal Patient States with an EHR World Model",
+        "url": "https://arxiv.org/abs/2612.51114v1",
+        "published_at": "2026-12-31T18:39:54Z"
+      },
+      "related_sources": []
+    },
+    {
+      "id": "event-5",
+      "candidate_ids": [
+        "74bbcbbab0707fc1"
+      ],
+      "category": "open-source",
+      "title_zh": "llama.cpp 发布 b13918：纯文本补全跳过 chat 解析",
+      "summary_zh": "llama.cpp 发布版本 b13918，主要改动是服务端对纯文本补全（普通与流式）跳过 chat 解析。该版本同时提供 macOS Apple Silicon（arm64）二进制、iOS XCFramework，以及 Ubuntu x64、arm64、24.04/26.04 s390x 等构建产物；其中启用 KleidiAI 的 macOS Apple Silicon 构建被标记为禁用。",
+      "why_it_matters_zh": "本地推理最常用的开源引擎持续迭代服务端行为，纯文本补全路径跳过 chat 解析可避免非对话场景被模板解析干扰，对自建推理服务的开发者是可直接落地的兼容性修正。",
+      "importance_score": 62.0,
+      "confirmation_status": "primary_confirmed",
+      "primary_source": {
+        "source_id": "llama-cpp-releases",
+        "source_name": "llama.cpp Releases",
+        "title": "llama.cpp Releases: b13918",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13918",
+        "published_at": "2027-01-02T16:52:32Z"
+      },
+      "related_sources": []
+    }
+  ],
+  "degraded": false,
+  "warnings": [],
+  "report_url": null,
+  "source_coverage": {
+    "enabled": 20,
+    "fetched": 155,
+    "normalized": 155,
+    "filtered": 101,
+    "ai_candidates": 30,
+    "prompt_chars": 16939,
+    "estimated_input_tokens": 4234,
+    "failed_source_ids": [],
+    "newly_auto_paused_source_ids": []
+  }
+}
